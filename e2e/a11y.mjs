@@ -13,7 +13,7 @@ import { chromium } from "playwright";
 import fs from "node:fs";
 import path from "node:path";
 import { createRequire } from "node:module";
-import { OUT, API, TG_ID, tapSetDone, VIEWPORTS, makeScenario,
+import { OUT, API, TG_ID, tapSetDone, VIEWPORTS, makeScenario, catalog,
          HOME, PREMIUM, STRENGTH, PROG_LIST, PROG_DETAIL, SOCIAL, FEED, WN_NET, SOCIAL_SETTINGS } from "./harness.mjs";
 
 const require = createRequire(import.meta.url);
@@ -41,6 +41,10 @@ const userRoute = (body, status = 200) => async (page) => {
 };
 const NO_CONSENT = { id: 1, telegram_id: TG_ID, first_name: "Игорь", profile_complete: true, lang: "ru", consents: {}, ai_requests_today: 0 };
 
+// Архив запланированных и форма повтора
+const PLAN_ARCHIVE = { planned: [], archive: [{ id: 501, title: "Всё тело — возврат в зал", planned_datetime: "2026-10-03T05:00:00", status: "missed" }] };
+const PLAN_501 = { id: 501, title: "Всё тело — возврат в зал", planned_datetime: "2026-10-03T05:00:00", status: "missed",
+  exercises: [{ ...catalog[0], order: 1, ai_tip: "Лопатки сведены" }, { ...catalog[1], order: 2, ai_tip: null }] };
 const SCREENS = [
   ["home", { tab: "menu", screen: null, net: N({ home: HOME, premium: PREMIUM }) }, p => p.getByText("Каталог", { exact: true }).waitFor()],
   ["more", { tab: "menu", screen: "more", net: N({ premium: PREMIUM }) }, p => p.getByText("Правила использования").first().waitFor()],
@@ -77,6 +81,9 @@ const SCREENS = [
   ["consent_gate", { tab: "menu", screen: null, before: userRoute(NO_CONSENT) }, p => p.getByText(/СОГЛАС/i).first().waitFor()],
   ["onboarding", { tab: "menu", screen: null, before: userRoute({ detail: "nf" }, 404) }, p => p.waitForTimeout(800)],
   ["whats_new", { tab: "menu", screen: null, net: WN_NET() }, p => p.getByRole("dialog").waitFor()],
+  ["planned_archive", { tab: "workout", screen: null, net: N({ planned: PLAN_ARCHIVE }) }, p => p.getByText("АРХИВ ЗАПЛАНИРОВАННЫХ").waitFor()],
+  ["planned_repeat", { tab: "menu", screen: "planned_detail", params: { pwId: 501, readOnly: true, repeat: true }, net: N({ planned: PLAN_ARCHIVE, plannedDetail: { 501: PLAN_501 } }) },
+    p => p.getByText("ПОВТОРИТЬ ТРЕНИРОВКУ").waitFor()],
 ];
 
 const results = [];

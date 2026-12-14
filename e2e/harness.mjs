@@ -309,6 +309,14 @@ export async function setup(page, { lang = "ru", ls = null, setFails = false, cu
       }
       const lm = p.match(/^\/social\/\d+\/feed\/(\d+)\/like$/);
       if (lm) { (net.likes = net.likes || []).push(+lm[1]); return json(route, { ok: true, liked: true, likes: 3 }); }
+      if (p === `/planned/${TG_ID}` && req.method() === "POST") {
+        (net.plannedPosts = net.plannedPosts || []).push(JSON.parse(req.postData() || "{}"));
+        if (net.plannedPostFail) return json(route, { detail: "fail" }, 500);
+        return json(route, { ok: true, id: 900 });
+      }
+      if (p === `/planned/${TG_ID}`) { net.plannedGets = (net.plannedGets || 0) + 1; return json(route, net.planned || { planned: [], archive: [] }); }
+      const pdm = p.match(/^\/planned\/\d+\/(\d+)$/);
+      if (pdm && req.method() === "GET") return json(route, (net.plannedDetail || {})[pdm[1]] || { exercises: [], title: "—", status: "error" });
       if (p === `/programs/${TG_ID}`) return json(route, net.programs || { programs: [], active: null });
       if (p.startsWith(`/programs/${TG_ID}/`) && p.endsWith("/start") && req.method() === "POST") {
         (net.progStart = net.progStart || []).push(p);
