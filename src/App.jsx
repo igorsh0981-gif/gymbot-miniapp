@@ -5867,10 +5867,15 @@ function AddCustomExerciseInline({tgId,muscleGroups,onAdded}){
 
 
 // ── SportEditModal ────────────────────────────────────────────────────────────
+const groupTile=on=>({minWidth:0,padding:"6px 2px",borderRadius:12,cursor:"pointer",
+  background:on?C.accent:C.card,border:`0.5px solid ${on?C.accent:C.border}`,color:on?C.bg:C.text,
+  display:"flex",flexDirection:"column",alignItems:"center",gap:4});
+const groupTileLabel={maxWidth:"100%",fontSize:10,lineHeight:1.15,textAlign:"center",overflowWrap:"anywhere"};
 function AddExerciseDuringWorkout({allExercises,muscleGroups,tgId,onAdd}){
   const [open,setOpen]=useState(false);
   const [search,setSearch]=useState("");
   const [groupId,setGroupId]=useState(null);
+  const allLabel=t("all_btn").charAt(0)+t("all_btn").slice(1).toLowerCase();
 
   const filtered=(allExercises||[]).filter(e=>
     (!groupId||e.muscle_group_id===groupId)&&
@@ -5898,17 +5903,22 @@ function AddExerciseDuringWorkout({allExercises,muscleGroups,tgId,onAdd}){
         style={{width:"100%",background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,
           padding:"8px 12px",color:C.text,fontSize:12,outline:"none",
           boxSizing:"border-box",marginBottom:8}}/>
-      <div style={{display:"flex",gap:4,overflowX:"auto",paddingBottom:4,marginBottom:8}}>
-        <button onClick={()=>setGroupId(null)} aria-pressed={!groupId}
-          style={{flexShrink:0,padding:"4px 10px",borderRadius:12,fontSize:10,cursor:"pointer",
-            background:!groupId?C.accent:C.card,border:`0.5px solid ${!groupId?C.accent:C.border}`,
-            color:!groupId?C.bg:C.muted,fontFamily:"monospace"}}>{t("all_btn")}</button>
+      {/* Группы мышц — плитками в 5 колонок: «Все» и 9 групп видны сразу, без прокрутки
+          вбок, а картинка крупная и подписана — попасть пальцем легко и в зале */}
+      <div style={{display:"grid",gridTemplateColumns:"repeat(5,minmax(0,1fr))",gap:6,marginBottom:10}}>
+        <button onClick={()=>setGroupId(null)} aria-pressed={!groupId} style={groupTile(!groupId)}>
+          <svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" fill="currentColor">
+            <rect x="10" y="10" width="10.5" height="10.5" rx="2.5"/><rect x="23.5" y="10" width="10.5" height="10.5" rx="2.5"/>
+            <rect x="10" y="23.5" width="10.5" height="10.5" rx="2.5"/><rect x="23.5" y="23.5" width="10.5" height="10.5" rx="2.5"/>
+          </svg>
+          {/* «Все», а не «ВСЕ»: как подписи групп, и BARCHASI прописными не влезает в плитку */}
+          <span style={groupTileLabel}>{allLabel}</span>
+        </button>
         {(muscleGroups||[]).map(g=>(
-          <button key={g.id} onClick={()=>setGroupId(groupId===g.id?null:g.id)} aria-pressed={groupId===g.id} aria-label={tField(g,"name")}
-            style={{flexShrink:0,padding:"4px 10px",borderRadius:12,fontSize:10,cursor:"pointer",
-              background:groupId===g.id?C.accent:C.card,border:`0.5px solid ${groupId===g.id?C.accent:C.border}`,
-              color:groupId===g.id?C.bg:C.muted,fontFamily:"monospace",display:"inline-flex",alignItems:"center",gap:4}}>
-            {g.icon_url?<img src={g.icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3}}/>:g.emoji}
+          <button key={g.id} onClick={()=>setGroupId(groupId===g.id?null:g.id)} aria-pressed={groupId===g.id} style={groupTile(groupId===g.id)}>
+            {g.icon_url?<img src={g.icon_url} alt="" style={{width:44,height:44,objectFit:"cover",borderRadius:8}}/>
+              :<span aria-hidden="true" style={{width:44,height:44,display:"flex",alignItems:"center",justifyContent:"center",fontSize:28,lineHeight:1}}>{g.emoji}</span>}
+            <span style={groupTileLabel}>{tField(g,"name")}</span>
           </button>
         ))}
       </div>
@@ -9241,8 +9251,8 @@ function CatalogScreen({exercises,muscleGroups,onNav}){
     </div>}
     <input value={search} onChange={e=>setSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"monospace",letterSpacing:1,boxSizing:"border-box",marginBottom:12,outline:"none"}}/>
     <div style={{display:"flex",gap:6,overflowX:"auto",paddingBottom:8,marginBottom:12}}>
-      <button onClick={()=>setActiveGroup(null)} aria-pressed={!activeGroup} style={{flexShrink:0,padding:"6px 12px",borderRadius:20,background:!activeGroup?C.accent:C.card,color:!activeGroup?C.bg:C.muted,border:`0.5px solid ${!activeGroup?C.accent:C.border}`,fontSize:11,fontFamily:"monospace",cursor:"pointer",fontWeight:700}}>{t("all_btn")}</button>
-      {muscleGroups?.map(g=><button key={g.id} onClick={()=>setActiveGroup(g.id===activeGroup?null:g.id)} aria-pressed={activeGroup===g.id} style={{flexShrink:0,padding:"6px 12px",borderRadius:20,background:activeGroup===g.id?C.accent:C.card,color:activeGroup===g.id?C.bg:C.muted,border:`0.5px solid ${activeGroup===g.id?C.accent:C.border}`,fontSize:11,fontFamily:"monospace",cursor:"pointer",display:"inline-flex",alignItems:"center",gap:5}}>{g.icon_url?<img src={g.icon_url} alt="" style={{width:16,height:16,objectFit:"cover",borderRadius:3}}/>:g.emoji} {(tField(g,"name")).toUpperCase()}</button>)}
+      <button onClick={()=>setActiveGroup(null)} aria-pressed={!activeGroup} style={{flexShrink:0,minHeight:44,padding:"6px 16px",borderRadius:22,background:!activeGroup?C.accent:C.card,color:!activeGroup?C.bg:C.muted,border:`0.5px solid ${!activeGroup?C.accent:C.border}`,fontSize:11,fontFamily:"monospace",cursor:"pointer",fontWeight:700}}>{t("all_btn")}</button>
+      {muscleGroups?.map(g=><button key={g.id} onClick={()=>setActiveGroup(g.id===activeGroup?null:g.id)} aria-pressed={activeGroup===g.id} style={{flexShrink:0,minHeight:44,padding:"6px 14px 6px 8px",borderRadius:22,background:activeGroup===g.id?C.accent:C.card,color:activeGroup===g.id?C.bg:C.muted,border:`0.5px solid ${activeGroup===g.id?C.accent:C.border}`,fontSize:11,fontFamily:"monospace",cursor:"pointer",display:"inline-flex",alignItems:"center",gap:8}}>{g.icon_url?<img src={g.icon_url} alt="" style={{width:30,height:30,objectFit:"cover",borderRadius:8}}/>:<span aria-hidden="true" style={{fontSize:20,lineHeight:1}}>{g.emoji}</span>}{(tField(g,"name")).toUpperCase()}</button>)}
     </div>
     <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{filtered.length}  {t("exercises_label")}</div>
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>

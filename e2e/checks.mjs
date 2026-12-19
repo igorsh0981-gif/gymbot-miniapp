@@ -149,6 +149,10 @@ export const CHECKS = {
     eq("те же упражнения", r.ids, [101, 102]), eq("без привязки к архивной", r.planned, null), eq("совет тренера", r.tip, "Лопатки сведены, локти под 45°"), eq("ничего не создано", r.posts, [])),
   "88_planned_repeat_error_uz": r => all(eq("ошибка", r.alert, "Saqlab bo‘lmadi — aloqani tekshirib, qayta urinib ko‘ring."), eq("запрос был", r.posts, 1), eq("форма осталась", r.still, 1), eq("без прокрутки вбок", r.overflow, false)),
   "89_whats_new_repeat_slide": r => all(eq("один новый слайд", r.only, 1), eq("заголовок", r.title, "Повтор из архива"), eq("отметка", r.posts, ["2026-12-14"]), eq("закрыта", r.dialog, 0)),
+  // группы мышц: «Все» + 9, крупные, целиком на экране, подписи не обрезаны, фильтр работает
+  ...Object.fromEntries(["ru", "uz", "kz"].map(l => ["90_add_exercise_groups_" + l, r => all(eq("плиток", r.n, 10), eq("строк в «Все»", r.allLines, 1), eq("мельче 44", r.small, 0), eq("картинка мельче 44", r.icons, 0),
+    eq("за краем экрана", r.outside, 0), eq("обрезана подпись", r.cut, 0), eq("упражнений всего", r.before, 4), eq("в группе «Спина»", r.back, 1), eq("выбрана", r.pressed, "true"))])),
+  "91_catalog_group_chips": r => all(r.h >= 44 ? [] : [`высота ${r.h}`], eq("картинка", r.icon, 30)),
   "71_referral_pending": r => all(eq("ждёт тренировки", r.pending, 1), eq("начислено", r.plus, 1), eq("шаг 2", r.step, 1)),
   "66_friend_nudge_errors": r => all(eq("окно осталось", r.stillOpen, 1), eq("пустой — нельзя", r.disabled, true), eq("запросы", r.nudges, [3, 5])),
 };

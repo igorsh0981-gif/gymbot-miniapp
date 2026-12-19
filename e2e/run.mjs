@@ -830,6 +830,35 @@ await scenario("89_whats_new_repeat_slide", VIEWPORTS[1], { tab: "menu", screen:
   await page.getByRole("button", { name: "↻ Повторить: Всё тело — возврат в зал" }).waitFor({ timeout: 4000 });
   return { only, title, posts: net.wnPosts || [], dialog: await page.getByRole("dialog").count() };
 });
+// ── Выбор группы мышц в «Добавить упражнение»: все 9 групп видны сразу, плитки крупные ──
+const GROUPS_9 = [["Грудные мышцы", "Ko‘krak mushaklari", "Кеуде бұлшықеттері"], ["Спина", "Orqa", "Арқа"], ["Плечи", "Yelkalar", "Иықтар"], ["Бицепс", "Biceps", "Бицепс"],
+  ["Трицепс", "Triceps", "Трицепс"], ["Ноги", "Oyoqlar", "Аяқтар"], ["Пресс", "Press", "Пресс"], ["Ягодицы", "Dumba", "Бөксе"], ["Кардио", "Kardio", "Кардио"]]
+  .map(([name, name_uz, name_kz], i) => ({ ...groups[0], id: i + 1, name, name_uz, name_kz, ...(i === 8 ? { icon_url: null, emoji: "❤️‍🔥" } : {}) }));
+const withGroups = async (page) => page.route(/\/api\/exercises\?/, r => r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" },
+  body: JSON.stringify({ exercises: [...catalog, { ...catalog[0], id: 201, name: "Тяга верхнего блока", name_uz: "Tortish", name_kz: "Тарту", muscle_group_id: 2, group_name: "Спина" }], muscle_groups: GROUPS_9 }) }));
+const ADD_OPEN = { ru: /ДОБАВИТЬ УПРАЖНЕНИЕ/i, uz: /MASHQ QO'SHISH/i, kz: /ЖАТТЫҒУ ҚОСУ/i };
+for (const [vp, lang] of [[VIEWPORTS[0], "ru"], [VIEWPORTS[0], "uz"], [VIEWPORTS[0], "kz"], [VIEWPORTS[2], "ru"]]) {
+  await scenario(`90_add_exercise_groups_${lang}`, vp, { lang, before: withGroups }, async (page) => {
+    await page.getByRole("button", { name: ADD_OPEN[lang] }).click();
+    const tiles = page.locator("button[aria-pressed]").filter({ has: page.locator("img, span") });
+    await tiles.nth(9).waitFor({ timeout: 4000 });
+    await tiles.first().evaluate(b => b.parentElement.parentElement.scrollIntoView({ block: "start" }));
+    const m = await tiles.evaluateAll(bs => bs.map(b => { const r = b.getBoundingClientRect(), i = b.querySelector("img")?.getBoundingClientRect(), l = b.lastElementChild;
+      return { w: r.width, h: r.height, icon: i ? i.width : null, inside: r.left >= 0 && r.right <= window.innerWidth, cut: l.scrollWidth > l.clientWidth + 1 }; }));
+    const list = tiles.first().locator("xpath=../following-sibling::div[1]").getByRole("button");
+    const before = await list.count();
+    await tiles.nth(2).click();
+    const back = await list.count(), pressed = await tiles.nth(2).getAttribute("aria-pressed");
+    const allLines = await tiles.first().evaluate(b => Math.round(b.lastElementChild.getBoundingClientRect().height / 11.5));
+    return { n: m.length, allLines, small: m.filter(x => x.w < 44 || x.h < 44).length, icons: m.filter(x => x.icon !== null && x.icon < 44).length,
+      outside: m.filter(x => !x.inside).length, cut: m.filter(x => x.cut).length, before, back, pressed };
+  });
+}
+await scenario("91_catalog_group_chips", VIEWPORTS[0], { tab: "catalog", screen: null, before: withGroups }, async (page) => {
+  const chest = page.getByRole("button", { name: "ГРУДНЫЕ МЫШЦЫ", exact: true });
+  await chest.waitFor({ timeout: 5000 });
+  return { h: (await chest.boundingBox()).height, icon: (await chest.locator("img").boundingBox()).width };
+});
 
 await browser.close();
 fs.writeFileSync(path.join(OUT, "results.json"), JSON.stringify(results, null, 2));
