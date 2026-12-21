@@ -859,6 +859,41 @@ await scenario("91_catalog_group_chips", VIEWPORTS[0], { tab: "catalog", screen:
   await chest.waitFor({ timeout: 5000 });
   return { h: (await chest.boundingBox()).height, icon: (await chest.locator("img").boundingBox()).width };
 });
+// ── Архив тренировок: в заголовке — упражнения на языке приложения, а не статус ──
+const ARCH_EX = (name, en, uz, kz) => ({ name, name_en: en, name_uz: uz, name_kz: kz });
+const ARCHIVE = { workouts: [
+  { id: 31, date: "2026-12-21T02:30:00", status: "active", workout_type: "active", sets_count: 15, total_volume: 6300, exercises_count: 6,
+    exercises: [ARCH_EX("Жим штанги лёжа", "Barbell Bench Press", "Shtanga bilan jim", "Штанга жиму"), ARCH_EX("Разводка в тренажёре «Бабочка»", "Pec Deck Fly", "Pec-deck trenajori", "Пек-дек тренажері"),
+      ARCH_EX("Жим на скамье Скотта", null, null, null), ARCH_EX("Тяга верхнего блока", "Lat Pulldown", "Yuqori blok tortish", "Жоғарғы блок тартуы"),
+      ARCH_EX("Отжимания на брусьях", "Dips", "Brusda otjimaniya", "Брустағы отжимания"), ARCH_EX("Пуловер с гантелью", "Dumbbell Pullover", "Gantel pulover", "Гантель пуловері")] },
+  { id: 30, date: "2026-12-18T02:30:00", status: "finished", workout_type: "finished", sets_count: 19, total_volume: 14200, exercises_count: 2,
+    exercises: [ARCH_EX("Приседания со штангой", "Barbell Squat", "Shtanga bilan o‘tirib-turish", "Штангамен отырып-тұру"), ARCH_EX("Становая тяга", "Deadlift", "Stanovaya tortish", "Өлі тарту")] },
+  { id: 29, date: "2026-12-16T02:30:00", status: "finished", workout_type: "finished", sets_count: 0, total_volume: 0 } ] };
+const withArchive = async (page) => page.route(new RegExp(`/api/workouts/${TG_ID}$`), r => r.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*" }, body: JSON.stringify(ARCHIVE) }));
+const ARCH_TAB = { ru: "📋 АРХИВ", uz: null, kz: null };
+for (const [vp, lang, words] of [[VIEWPORTS[0], "ru", ["Жим штанги лёжа", "Разводка в тренажёре «Бабочка»", "Жим на скамье Скотта", "Тяга верхнего блока", "+ ещё 2", "НЕ ЗАВЕРШЕНА", "Приседания со штангой", "Становая тяга", "Тренировка"]],
+                                 [VIEWPORTS[0], "kz", ["Штанга жиму", "Пек-дек тренажері", "Жим на скамье Скотта", "+ тағы 2", "АЯҚТАЛМАҒАН", "Өлі тарту"]],
+                                 [VIEWPORTS[2], "uz", ["Shtanga bilan jim", "Pec-deck trenajori", "+ yana 2 ta", "TUGALLANMAGAN", "Stanovaya tortish"]]]) {
+  await scenario(`92_archive_exercise_names_${lang}`, vp, { lang, tab: "workout", screen: null, before: withArchive }, async (page) => {
+    await page.locator("button[aria-pressed]").nth(2).click();
+    await page.getByText(words[0], { exact: true }).waitFor({ timeout: 5000 });
+    const found = {};
+    for (const w of words) found[w] = await page.getByText(w, { exact: true }).count();
+    const raw = await page.getByText(/^(active|finished)$/).count();
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
+    return { missing: words.filter(w => !found[w]), hidden: await page.getByText("Отжимания на брусьях", { exact: true }).count(), raw, overflow };
+  });
+}
+// ── Поиск по надписи на тренажёре: английское название находит упражнение и в русском приложении ──
+const PEC = { ...catalog[0], id: 701, name: "Разводка в тренажёре «Бабочка»", name_en: "Pec Deck Fly", name_uz: "Pec-deck trenajori", name_kz: "Пек-дек тренажері" };
+await scenario("93_search_by_machine_label", VIEWPORTS[0], { before: async (page) => page.route(/\/api\/exercises\?/, r => r.fulfill({ status: 200, contentType: "application/json",
+  headers: { "access-control-allow-origin": "*" }, body: JSON.stringify({ exercises: [...catalog, PEC], muscle_groups: groups }) })) }, async (page) => {
+  await page.getByRole("button", { name: /ДОБАВИТЬ УПРАЖНЕНИЕ/i }).click();
+  const box = page.getByPlaceholder("Поиск...");
+  const hits = async (q) => { await box.fill(q); await page.waitForTimeout(150);
+    return page.locator("button", { hasText: "Разводка в тренажёре «Бабочка»" }).count(); };
+  return { pec: await hits("PEC DECK"), ru: await hits("бабочка"), kz: await hits("пек-дек"), none: await hits("pectoralis xyz") };
+});
 
 await browser.close();
 fs.writeFileSync(path.join(OUT, "results.json"), JSON.stringify(results, null, 2));

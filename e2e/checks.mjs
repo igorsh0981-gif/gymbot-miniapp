@@ -153,6 +153,10 @@ export const CHECKS = {
   ...Object.fromEntries(["ru", "uz", "kz"].map(l => ["90_add_exercise_groups_" + l, r => all(eq("плиток", r.n, 10), eq("строк в «Все»", r.allLines, 1), eq("мельче 44", r.small, 0), eq("картинка мельче 44", r.icons, 0),
     eq("за краем экрана", r.outside, 0), eq("обрезана подпись", r.cut, 0), eq("упражнений всего", r.before, 4), eq("в группе «Спина»", r.back, 1), eq("выбрана", r.pressed, "true"))])),
   "91_catalog_group_chips": r => all(r.h >= 44 ? [] : [`высота ${r.h}`], eq("картинка", r.icon, 30)),
+  // архив: упражнения вместо «active»/«finished», не больше 4 строк, статус на языке приложения
+  ...Object.fromEntries(["ru", "kz", "uz"].map(l => ["92_archive_exercise_names_" + l, r => all(eq("не видно", r.missing, []), eq("5-е упражнение скрыто", r.hidden, 0),
+    eq("сырой статус", r.raw, 0), eq("без прокрутки вбок", r.overflow, false))])),
+  "93_search_by_machine_label": r => all(eq("PEC DECK", r.pec, 1), eq("бабочка", r.ru, 1), eq("пек-дек", r.kz, 1), eq("мимо", r.none, 0)),
   "71_referral_pending": r => all(eq("ждёт тренировки", r.pending, 1), eq("начислено", r.plus, 1), eq("шаг 2", r.step, 1)),
   "66_friend_nudge_errors": r => all(eq("окно осталось", r.stillOpen, 1), eq("пустой — нельзя", r.disabled, true), eq("запросы", r.nudges, [3, 5])),
 };

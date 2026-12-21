@@ -1176,7 +1176,7 @@ const T = {
     wh_plan:"ПЛАН",
     wh_srednyaya:"Средняя",
     wh_vysokaya:"Высокая",
-    wh_zavershena:"✓ ЗАВЕРШЕНА",
+    wh_zavershena:"✓ ЗАВЕРШЕНА", wh_ne_zavershena:"НЕ ЗАВЕРШЕНА", wh_more_ex:"+ ещё {n}",
     // Карточка тренировки
     wd_ph:"ПХ",
     // Лидерборд
@@ -2054,7 +2054,7 @@ const T = {
     wh_plan:"PLAN",
     wh_srednyaya:"Medium",
     wh_vysokaya:"High",
-    wh_zavershena:"✓ COMPLETED",
+    wh_zavershena:"✓ COMPLETED", wh_ne_zavershena:"NOT FINISHED", wh_more_ex:"+ {n} more",
     // Карточка тренировки
     wd_ph:"SET",
     // Лидерборд
@@ -2952,7 +2952,7 @@ const T = {
     wh_plan:"REJA",
     wh_srednyaya:"O‘rtacha",
     wh_vysokaya:"Yuqori",
-    wh_zavershena:"✓ YAKUNLANDI",
+    wh_zavershena:"✓ YAKUNLANDI", wh_ne_zavershena:"TUGALLANMAGAN", wh_more_ex:"+ yana {n} ta",
     // Карточка тренировки
     wd_ph:"SET",
     // Лидерборд
@@ -3850,7 +3850,7 @@ const T = {
     wh_plan:"ЖОСПАР",
     wh_srednyaya:"Орташа",
     wh_vysokaya:"Жоғары",
-    wh_zavershena:"✓ АЯҚТАЛДЫ",
+    wh_zavershena:"✓ АЯҚТАЛДЫ", wh_ne_zavershena:"АЯҚТАЛМАҒАН", wh_more_ex:"+ тағы {n}",
     // Карточка тренировки
     wd_ph:"СЕТ",
     // Лидерборд
@@ -4233,6 +4233,14 @@ function trGroupName(name) {
   if (!name) return name || "";
   const g = _mgByRu.get(String(name).trim().toLowerCase());
   return (g && tField(g, "name")) || name;
+}
+
+// Поиск упражнения — по названию на всех четырёх языках: на тренажёрах надписи
+// по-английски (PEC DECK, LEG PRESS), и их набирают как есть при любом языке.
+function exMatchesSearch(e, q) {
+  const s = (q || "").trim().toLowerCase();
+  if (!s) return true;
+  return [e?.name, e?.name_en, e?.name_uz, e?.name_kz].some(n => n && String(n).toLowerCase().includes(s));
 }
 
 // Локализованное название группы мышц
@@ -5879,7 +5887,7 @@ function AddExerciseDuringWorkout({allExercises,muscleGroups,tgId,onAdd}){
 
   const filtered=(allExercises||[]).filter(e=>
     (!groupId||e.muscle_group_id===groupId)&&
-    (!search||(e.name.toLowerCase().includes(search.toLowerCase())||(tField(e,"name")||"").toLowerCase().includes(search.toLowerCase())))
+    exMatchesSearch(e,search)
   ).slice(0,20);
 
   if(!open)return(
@@ -6082,6 +6090,7 @@ function AddCustomProductForm({onAdded}){
 
 // ── AddExerciseDuringWorkout ──────────────────────────────────────────────────
 
+const ARCHIVE_EX_SHOWN=4;
 function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0}){
   const [activeTab,setActiveTab]=useState("planned");
   const [planned,setPlanned]=useState(null);
@@ -6154,20 +6163,30 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0}){
       workouts.length===0
         ?<Card><div style={{textAlign:"center",padding:"20px 0"}}><div style={{fontSize:32,marginBottom:8}}>◎</div><div style={{color:C.muted}}>{t("no_workouts_yet")}</div></div></Card>
         :<div style={{display:"flex",flexDirection:"column",gap:10}}>
-          {workouts.map(w=><Card key={w.id} onClick={()=>onNav("workout_detail",{workoutId:w.id})}>
-            <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
-              <div>
+          {workouts.map(w=>{
+            // Заголовок карточки — сами упражнения (раньше был статус «active»/«finished»):
+            // по ним тренировку и узнают. Четыре строки, остальное числом.
+            const exs=(w.exercises||[]).map(x=>tField(x,"name")||trEx(x.name)).filter(Boolean);
+            const shown=exs.slice(0,ARCHIVE_EX_SHOWN), more=Math.max(w.exercises_count||0,exs.length)-shown.length;
+            return <Card key={w.id} onClick={()=>onNav("workout_detail",{workoutId:w.id})}>
+            <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:12}}>
+              <div style={{minWidth:0,flex:1}}>
                 <Kicker>{utcToLocal(w.date||w.started_at)?.toLocaleDateString(dateLocale(),{day:"numeric",month:"short"})||"—"}</Kicker>
-                <div style={{fontWeight:600,fontSize:15,color:C.text}}>{w.workout_type==="completed"?t("workout_type"):w.workout_type||t("workout_type")}</div>
+                {shown.length
+                  ?<div style={{display:"flex",flexDirection:"column",gap:4,marginTop:2}}>
+                    {shown.map((n,i)=><div key={i} style={{fontWeight:600,fontSize:15,lineHeight:1.25,color:C.text,overflowWrap:"anywhere"}}>{n}</div>)}
+                    {more>0&&<div style={{fontSize:12,color:C.muted}}>{t("wh_more_ex").replace("{n}",more)}</div>}
+                  </div>
+                  :<div style={{fontWeight:600,fontSize:15,color:C.text}}>{t("workout_type")}</div>}
               </div>
-              <div style={{textAlign:"right"}}><Mono>{w.sets_count||0}</Mono><span style={{fontSize:11,color:C.muted}}> {t("sets_short2")}</span></div>
+              <div style={{textAlign:"right",flexShrink:0}}><Mono>{w.sets_count||0}</Mono><span style={{fontSize:11,color:C.muted}}> {t("sets_short2")}</span></div>
             </div>
             <div style={{borderTop:`0.5px solid ${C.border}`,marginTop:10,paddingTop:10,display:"flex",gap:20}}>
               <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("tonnage_section")}</div><Mono>{Math.round((w.total_volume||0)/1000*10)/10}</Mono><span style={{fontSize:11,color:C.muted}}> {t("u_t")}</span></div>
-              <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("status_section")}</div><span style={{fontSize:12,fontFamily:"monospace",color:w.status==="finished"?C.success:C.muted}}>{w.status==="finished"?t("wh_zavershena"):w.status||"—"}</span></div>
+              <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("status_section")}</div><span style={{fontSize:12,fontFamily:"monospace",color:w.status==="finished"?C.success:w.status==="active"?C.warn:C.muted}}>{w.status==="finished"?t("wh_zavershena"):w.status==="active"?t("wh_ne_zavershena"):w.status||"—"}</span></div>
             </div>
             <div style={{marginTop:8,fontSize:11,color:C.accent,fontFamily:"monospace"}}>{t("open_plan")}</div>
-          </Card>)}
+          </Card>;})}
         </div>
     )}
 
@@ -7969,7 +7988,7 @@ function PlanWorkoutScreen({tgId,exercises,muscleGroups,onBack}){
   const [search,setSearch]=useState("");
   const [viewEx,setViewEx]=useState(null); // просмотр карточки
 
-  const filtered=(exercises||[]).filter(e=>(selGroups.size===0||selGroups.has(e.muscle_group_id))&&(!search||(e.name.toLowerCase().includes(search.toLowerCase())||(tField(e,"name")||"").toLowerCase().includes(search.toLowerCase()))));
+  const filtered=(exercises||[]).filter(e=>(selGroups.size===0||selGroups.has(e.muscle_group_id))&&exMatchesSearch(e,search));
   const toggle=ex=>setSelExs(prev=>prev.find(e=>e.id===ex.id)?prev.filter(e=>e.id!==ex.id):[...prev,ex]);
 
   async function save(){
@@ -9188,7 +9207,7 @@ function CatalogScreen({exercises,muscleGroups,onNav}){
   const [search,setSearch]=useState("");
   const [selected,setSelected]=useState(null);
   const selectedFull=useExerciseText(selected);
-  const filtered=(exercises||[]).filter(e=>(!activeGroup||e.muscle_group_id===activeGroup)&&(!search||(e.name.toLowerCase().includes(search.toLowerCase())||(tField(e,"name")||"").toLowerCase().includes(search.toLowerCase()))));
+  const filtered=(exercises||[]).filter(e=>(!activeGroup||e.muscle_group_id===activeGroup)&&exMatchesSearch(e,search));
 
   // Предзагрузка фото видимой выборки — прогреваем кэш браузера ДО того как карточки
   // реально отрендерятся, чтобы изображения не "выскакивали" по одному при скролле.
