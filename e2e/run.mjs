@@ -734,6 +734,21 @@ await scenario("76_progress_week_multi", VIEWPORTS[0], { tab: "progress", screen
            sun: (await cell("вс")).split("\n"), tue: (await cell("вт")).split("\n") };
 });
 
+// ── Шкала недели на «Главной» и в «Прогрессе»: видно, что было и в какой день; зал и спорт за один день — оба ──
+const WEEK_MULTI = { done: 3, target: 4, sport_count: 3, days: [
+  WEEK_DAY(0, { gym: true, gym_count: 1 }), WEEK_DAY(1, { sport: true, sport_type: "crossfit", sport_types: ["crossfit"] }), WEEK_DAY(2, {}),
+  WEEK_DAY(3, { gym: true, gym_count: 1, sport: true, sport_type: "padel", sport_types: ["padel"] }),
+  WEEK_DAY(4, { gym: true, gym_count: 2, sport: true, sport_type: "swimming", sport_types: ["swimming", "tennis"] }), WEEK_DAY(5, {}), WEEK_DAY(6, {}) ] };
+const dayCells = (page) => page.evaluate(() => [...document.querySelectorAll("[data-day-item]")].reduce((o, e) => {
+  const wd = e.parentElement.firstElementChild.textContent; (o[wd] ||= []).push(e.textContent); if (e.scrollWidth > e.clientWidth) o.cut = (o.cut || []).concat(e.textContent); return o; }, {}));
+for (const [n, tab, lang] of [["106_home_week_multi", "menu", "ru"], ["107_progress_week_named", "progress", "ru"], ["108_home_week_uz", "menu", "uz"], ["109_home_week_kz", "menu", "kz"], ["110_home_week_en", "menu", "en"]])
+  await scenario(n, VIEWPORTS[0], { tab, screen: null, lang, before: foodRoutes([], WEEK), net: { setMode: "ok", setBodies: [], counts: {}, home: { ...HOME, week: WEEK_MULTI } } }, async (page) => {
+    await page.locator("[data-day-item]").first().waitFor({ timeout: 5000 });
+    // название плитки не заходит под кнопку
+    const under = await page.evaluate(() => [...document.querySelectorAll("[data-tile-label]")].filter(e => e.getBoundingClientRect().right > e.parentElement.parentElement.querySelector("button").getBoundingClientRect().left).map(e => e.textContent));
+    return { days: await dayCells(page), under };
+  });
+
 // ── «Что нового»: значок на главном экране — кнопка открывает окно Telegram ──
 await scenario("77_whats_new_home_screen", VIEWPORTS[0], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-10-25d", new_user: false } } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });

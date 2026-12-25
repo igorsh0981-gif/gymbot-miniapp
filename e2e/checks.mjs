@@ -102,6 +102,11 @@ export const CHECKS = {
   "103_home_water_tap": r => eq("пятый стакан", r.sent, [["water", { glasses: 5 }]]),
   "104_progress_week": r => all(eq("блок недели", r.block, 1), eq("среднее без пустых дней", r.avg, 1), eq("зал ниже", r.gym, 1)),
   "105_progress_week_old_api": r => all(eq("без блока", r.block, 0), eq("зал на месте", r.gym, 1)),
+  "106_home_week_multi": r => all(eq("дни", r.days, { "пн": ["зал"], "вт": ["кросс."], "чт": ["зал", "падел"], "пт": ["зал ×2", "плав.", "теннис"] }), eq("под кнопкой", r.under, [])),
+  "107_progress_week_named": r => eq("дни", r.days, { "пн": ["зал"], "вт": ["кросс."], "чт": ["зал", "падел"], "пт": ["зал ×2", "плав.", "теннис"] }),
+  "108_home_week_uz": r => all(eq("дней с занятиями", Object.keys(r.days).filter(k => k !== "cut").length, 4), eq("без обрезки", r.days.cut, undefined), eq("под кнопкой", r.under, [])),
+  "109_home_week_kz": r => all(eq("дней с занятиями", Object.keys(r.days).filter(k => k !== "cut").length, 4), eq("без обрезки", r.days.cut, undefined), eq("под кнопкой", r.under, [])),
+  "110_home_week_en": r => all(eq("дней с занятиями", Object.keys(r.days).filter(k => k !== "cut").length, 4), eq("без обрезки", r.days.cut, undefined), eq("под кнопкой", r.under, [])),
   // «Что нового»: 5 слайдов (с Premium), кнопки «Далее»/«Готово», отметка на сервере и в телефоне, Назад Telegram закрывает,
   // кнопка слайда открывает функцию, второй раз не спрашиваем, поверх ссылки не показываем, пункт в «Сервисах»
   "58_whats_new_tour": r => all(eq("первый слайд", r.first, 1), eq("уровни", r.levels, 1), eq("Назад Telegram", r.bb, true),

@@ -1126,14 +1126,14 @@ const T = {
     sps_beg:"бег",
     sps_boks:"бокс",
     sps_futbol:"футбол",
-    sps_gandbol:"гандбол",
-    sps_krossfit:"кроссфит",
+    sps_gandbol:"ганд.",
+    sps_krossfit:"кросс.",
     sps_lyzhi:"лыжи",
-    sps_n_tennis:"н.теннис",
+    sps_n_tennis:"н.тенн",
     sps_padel:"падел",
-    sps_pilates:"пилатес",
+    sps_pilates:"пилат.",
     sps_plav:"плав.",
-    sps_skalolaz:"скалолаз.",
+    sps_skalolaz:"скалы",
     sps_tennis:"теннис",
     sps_velo:"вело",
     sps_voley:"волей",
@@ -2005,7 +2005,7 @@ const T = {
     sps_beg:"run",
     sps_boks:"boxing",
     sps_futbol:"football",
-    sps_gandbol:"handball",
+    sps_gandbol:"handb.",
     sps_krossfit:"crossfit",
     sps_lyzhi:"ski",
     sps_n_tennis:"t.tennis",
@@ -2904,10 +2904,10 @@ const T = {
     sps_beg:"yugur.",
     sps_boks:"boks",
     sps_futbol:"futbol",
-    sps_gandbol:"gandbol",
+    sps_gandbol:"gandb.",
     sps_krossfit:"krossfit",
     sps_lyzhi:"chang‘i",
-    sps_n_tennis:"st.tennis",
+    sps_n_tennis:"st.ten.",
     sps_padel:"padel",
     sps_pilates:"pilates",
     sps_plav:"suzish",
@@ -3803,12 +3803,12 @@ const T = {
     sps_beg:"жүгіру",
     sps_boks:"бокс",
     sps_futbol:"футбол",
-    sps_gandbol:"гандбол",
-    sps_krossfit:"кроссфит",
+    sps_gandbol:"ганд.",
+    sps_krossfit:"кросс.",
     sps_lyzhi:"шаңғы",
-    sps_n_tennis:"ү.теннис",
+    sps_n_tennis:"ү.тен.",
     sps_padel:"падел",
-    sps_pilates:"пилатес",
+    sps_pilates:"пилат.",
     sps_plav:"жүзу",
     sps_skalolaz:"өрмел.",
     sps_tennis:"теннис",
@@ -4376,11 +4376,11 @@ function OfflineScreen({onRetry}){
 /** Плитка дня на главной: значение, полоска цели и кнопка записи в одно касание. */
 function DayTile({icon,label,value,unit,sub,pct=null,color=C.accent,onOpen,onAdd,addIcon="plus",addLabel}){
   return <div style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:12,padding:"10px 10px 14px 12px",display:"flex",flexDirection:"column",gap:8,minWidth:0}}>
-    <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:6}}>
-      <div {...pressable(onOpen)} style={{display:"flex",alignItems:"center",gap:7,minHeight:44,flex:1,minWidth:0,cursor:"pointer"}}>
-        <Icon name={icon} size={19} color={color}/><span style={{fontSize:14,color:C.text}}>{label}</span>
+    <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:4,margin:"0 -4px 0 -3px"}}>
+      <div {...pressable(onOpen)} style={{display:"flex",alignItems:"center",gap:5,minHeight:44,flex:1,minWidth:0,cursor:"pointer"}}>
+        <Icon name={icon} size={17} color={color}/><span data-tile-label="" style={{fontSize:13,letterSpacing:-0.1,color:C.text}}>{label}</span>
       </div>
-      <button onClick={onAdd} aria-label={addLabel} style={{width:44,height:44,flexShrink:0,borderRadius:10,border:"none",background:"#303030",color:C.text,display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}><Icon name={addIcon} size={21} color={C.text}/></button>
+      <button onClick={onAdd} aria-label={addLabel} style={{width:40,height:44,flexShrink:0,borderRadius:10,border:"none",background:"#303030",color:C.text,display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}><Icon name={addIcon} size={21} color={C.text}/></button>
     </div>
     <div {...pressable(onOpen)} style={{cursor:"pointer",minWidth:0}}>
       {value!=null
@@ -5054,15 +5054,7 @@ function MenuScreen({user,onNav,activeWorkout=false}){
         {week.target?`${week.done} ${t("home_of")} ${week.target} ${t("home_this_week")}`:`${week.done||0} ${t("home_this_week")}`}
         {week.sport_count>0?` · ${t("home_sport")} ${week.sport_count}`:""}
       </div>
-      <div style={{display:"flex",gap:6}}>
-        {[t("prog_pn"),t("prog_vt"),t("prog_sr"),t("prog_cht"),t("prog_pt"),t("prog_sb"),t("prog_vs")].map((wd,i)=>{
-          const d=(week.days||[])[i]||{};const on=d.gym||d.sport;
-          return <div key={i} aria-label={`${wd}${on?" ✓":""}`} style={{flex:1,height:34,borderRadius:8,display:"flex",alignItems:"center",justifyContent:"center",
-            background:on?"rgba(200,255,0,0.16)":C.card,border:`${d.is_today?1.5:0.5}px solid ${d.is_today?"#FFFFFF":on?"rgba(200,255,0,0.5)":C.border}`}}>
-            {on?<Icon name={d.gym?"gym":"run"} size={17}/>:<span style={{fontSize:12,color:d.is_today?C.text:C.muted}}>{wd}</span>}
-          </div>;
-        })}
-      </div>
+      <WeekDays days={week.days}/>
     </div>
 
     {card&&<Card accent style={{marginBottom:12}}>
@@ -8391,6 +8383,24 @@ function weekDayLabels(d){
   return out;
 }
 
+/** Неделя Пн–Вс: день виден всегда, под ним каждое занятие своей строкой —
+ *  зал залит, спорт в рамке. Одна на «Главной» и в «Прогрессе». */
+function WeekDays({days}){
+  const wds=[t("prog_pn"),t("prog_vt"),t("prog_sr"),t("prog_cht"),t("prog_pt"),t("prog_sb"),t("prog_vs")];
+  return <div style={{display:"grid",gridTemplateColumns:"repeat(7,minmax(0,1fr))",gap:3}}>
+    {wds.map((wd,i)=>{
+      const d=(days||[])[i]||{};const labels=weekDayLabels(d);
+      return <div key={i} style={{minWidth:0,minHeight:34,borderRadius:8,padding:"7px 1px 2px",textAlign:"center",background:C.card,
+        border:`${d.is_today?1.5:0.5}px solid ${d.is_today?"#FFFFFF":labels.length?"rgba(200,255,0,0.5)":C.border}`}}>
+        <div style={{fontSize:12,lineHeight:"16px",color:d.is_today||labels.length?C.text:C.muted,marginBottom:4}}>{wd}</div>
+        {labels.map((l,j)=>{const gym=j===0&&d.gym;return <div key={j} data-day-item="" style={{fontSize:11,lineHeight:"16px",fontWeight:gym?500:400,letterSpacing:-0.2,
+          borderRadius:4,marginBottom:3,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap",
+          background:gym?C.accent:"transparent",color:gym?C.bg:C.accent,boxShadow:gym?"none":"inset 0 0 0 1px rgba(200,255,0,0.4)"}}>{l}</div>;})}
+      </div>;
+    })}
+  </div>;
+}
+
 function sportLabel(code){
   if(!code)return null;
   const k=SPORT_SHORT_KEYS[code];
@@ -9146,12 +9156,12 @@ function ProgressScreen({stats,tgId,onNav}){
         return <>{rows.map(x=><div key={x.icon} style={{marginBottom:14}}>
           <div style={{display:"flex",alignItems:"center",gap:8,marginBottom:6}}><Icon name={x.icon} size={18} color={x.c}/><span style={{fontSize:14,color:C.text}}>{x.l}</span>
             <span style={{marginLeft:"auto",fontSize:13,color:C.muted}}>{x.has?x.cap:t("v2_noentries")}</span></div>
-          <div role="img" aria-label={`${x.l}: ${x.has?x.cap:t("v2_noentries")}`} style={{display:"grid",gridTemplateColumns:"repeat(7,1fr)",gap:5}}>
+          {x.icon==="bolt"&&week?.days?<div style={{margin:"0 -10px"}}><WeekDays days={week.days}/></div>:<div role="img" aria-label={`${x.l}: ${x.has?x.cap:t("v2_noentries")}`} style={{display:"grid",gridTemplateColumns:"repeat(7,1fr)",gap:3,margin:"0 -10px"}}>
             {wk.days.map((d,i)=><div key={i} style={{height:30,borderRadius:6,overflow:"hidden",background:d.future?"#262626":"#333333",display:"flex",alignItems:"flex-end"}}>
               <div style={{width:"100%",height:`${Math.min(100,Math.round(100*x.f(d)))}%`,background:x.c}}/></div>)}
-          </div>
+          </div>}
         </div>)}
-        <div style={{display:"grid",gridTemplateColumns:"repeat(7,1fr)",gap:5,textAlign:"center",fontSize:12,color:C.muted}}>{[t("prog_pn"),t("prog_vt"),t("prog_sr"),t("prog_cht"),t("prog_pt"),t("prog_sb"),t("prog_vs")].map(x=><span key={x}>{x}</span>)}</div></>;
+        <div style={{display:"grid",gridTemplateColumns:"repeat(7,1fr)",gap:3,margin:"0 -10px",textAlign:"center",fontSize:12,color:C.muted}}>{[t("prog_pn"),t("prog_vt"),t("prog_sr"),t("prog_cht"),t("prog_pt"),t("prog_sb"),t("prog_vs")].map(x=><span key={x}>{x}</span>)}</div></>;
       })()}
     </Card>}
 
