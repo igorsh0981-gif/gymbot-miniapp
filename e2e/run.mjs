@@ -535,7 +535,7 @@ await scenario("60_whats_new_swipe_and_back", VIEWPORTS[2], { tab: "menu", scree
   await page.waitForTimeout(300);
   return { kicker, afterLeft, afterRight, dialogAfterBack: await page.getByRole("dialog").count(), posts: net.wnPosts || [] };
 });
-await scenario("61_whats_new_not_again", VIEWPORTS[1], { tab: "menu", screen: null, ls: { gymbot_wn_seen_123456789: "2026-12-26" }, net: WN_NET() }, async (page, net) => {
+await scenario("61_whats_new_not_again", VIEWPORTS[1], { tab: "menu", screen: null, ls: { gymbot_wn_seen_123456789: "2026-12-25b" }, net: WN_NET() }, async (page, net) => {
   await page.waitForTimeout(800);
   return { gets: net.wnGets || 0, dialog: await page.getByRole("dialog").count() };
 });

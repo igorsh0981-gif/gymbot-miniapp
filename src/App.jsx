@@ -12153,7 +12153,7 @@ function AchievementsScreen({tgId,onBack}){
 // (since = версия выкладки) и WN_VERSION = эта версия. Правки и исправления
 // ошибок слайдов не получают. Кто видел прошлую подборку, увидит только новые
 // слайды; новичок и «Сервисы» → «Что нового» — все.
-const WN_VERSION="2026-12-26";
+const WN_VERSION="2026-12-25b";
 const wnKey=tgId=>`gymbot_wn_seen_${tgId||0}`;
 function wnLocalSeen(tgId){try{return localStorage.getItem(wnKey(tgId))||"";}catch{return "";}}
 function wnStoreSeen(tgId,v){try{localStorage.setItem(wnKey(tgId),v);}catch{}}
@@ -12194,9 +12194,9 @@ function whatsNewSlides(prem,hs){
   s.push({key:"history_repeat",icon:"↻",title:t("wn_hrep_t"),text:t("wn_hrep_d"),
     points:[t("wn_hrep_1"),t("wn_hrep_2"),t("wn_hrep_3")],cta:t("wn_rep_b"),go:"workout_archive",since:"2026-12-25"});
   s.push({key:"quick_food",icon:"💧",title:t("wn_qf_t"),text:t("wn_qf_d"),
-    points:[t("wn_qf_1"),t("wn_qf_2"),t("wn_qf_3")],cta:t("wn_qf_b"),go:"nutrition",since:"2026-12-26"});
+    points:[t("wn_qf_1"),t("wn_qf_2"),t("wn_qf_3")],cta:t("wn_qf_b"),go:"nutrition",since:"2026-12-25b"});
   s.push({key:"whole_week",icon:"📊",title:t("wn_ww_t"),text:t("wn_ww_d"),
-    points:[t("wn_ww_1"),t("wn_ww_2"),t("wn_ww_3")],cta:t("wn_ww_b"),go:"progress",since:"2026-12-26"});
+    points:[t("wn_ww_1"),t("wn_ww_2"),t("wn_ww_3")],cta:t("wn_ww_b"),go:"progress",since:"2026-12-25b"});
   if(premOn&&!prem.active){
     const pk=prem.perks||{};
     const points=[];
