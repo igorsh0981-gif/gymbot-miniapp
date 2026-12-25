@@ -1176,7 +1176,8 @@ const T = {
     wh_plan:"ПЛАН",
     wh_srednyaya:"Средняя",
     wh_vysokaya:"Высокая",
-    wh_zavershena:"✓ ЗАВЕРШЕНА", wh_ne_zavershena:"НЕ ЗАВЕРШЕНА", wh_more_ex:"+ ещё {n}",
+    wh_zavershena:"✓ ЗАВЕРШЕНА", wh_ne_zavershena:"НЕ ЗАВЕРШЕНА", wh_more_ex:"+ ещё {n}", wd_rep_custom:"В план не попадут свои упражнения: {names}. Добавите их во время тренировки.",
+    wn_hrep_t:"Повтор прошлой тренировки", wn_hrep_d:"Любую тренировку из архива можно повторить: те же упражнения, веса подставятся из прошлого раза.", wn_hrep_1:"Тренировки → Архив → «↻ Повторить»", wn_hrep_2:"Начните сейчас или запланируйте на другой день", wn_hrep_3:"Та же кнопка — внутри тренировки, в «Открыть состав»",
     // Карточка тренировки
     wd_ph:"ПХ",
     // Лидерборд
@@ -2054,7 +2055,8 @@ const T = {
     wh_plan:"PLAN",
     wh_srednyaya:"Medium",
     wh_vysokaya:"High",
-    wh_zavershena:"✓ COMPLETED", wh_ne_zavershena:"NOT FINISHED", wh_more_ex:"+ {n} more",
+    wh_zavershena:"✓ COMPLETED", wh_ne_zavershena:"NOT FINISHED", wh_more_ex:"+ {n} more", wd_rep_custom:"Your own exercises won't go into the plan: {names}. Add them during the workout.",
+    wn_hrep_t:"Repeat a past workout", wn_hrep_d:"Repeat any workout from the archive: the same exercises, with weights filled in from last time.", wn_hrep_1:"Workouts → Archive → “↻ Repeat”", wn_hrep_2:"Start now or schedule it for another day", wn_hrep_3:"The same button is inside the workout, under “Open plan”",
     // Карточка тренировки
     wd_ph:"SET",
     // Лидерборд
@@ -2952,7 +2954,8 @@ const T = {
     wh_plan:"REJA",
     wh_srednyaya:"O‘rtacha",
     wh_vysokaya:"Yuqori",
-    wh_zavershena:"✓ YAKUNLANDI", wh_ne_zavershena:"TUGALLANMAGAN", wh_more_ex:"+ yana {n} ta",
+    wh_zavershena:"✓ YAKUNLANDI", wh_ne_zavershena:"TUGALLANMAGAN", wh_more_ex:"+ yana {n} ta", wd_rep_custom:"Rejaga o‘z mashqlaringiz tushmaydi: {names}. Ularni mashg‘ulot paytida qo‘shasiz.",
+    wn_hrep_t:"O‘tgan mashqni takrorlash", wn_hrep_d:"Arxivdagi istalgan mashqni takrorlash mumkin: o‘sha mashqlar, vaznlar o‘tgan safargidan qo‘yiladi.", wn_hrep_1:"Mashqlar → Arxiv → «↻ Takrorlash»", wn_hrep_2:"Hozir boshlang yoki boshqa kunga rejalashtiring", wn_hrep_3:"Xuddi shu tugma mashq ichida ham bor — «Tarkibni ochish»",
     // Карточка тренировки
     wd_ph:"SET",
     // Лидерборд
@@ -3850,7 +3853,8 @@ const T = {
     wh_plan:"ЖОСПАР",
     wh_srednyaya:"Орташа",
     wh_vysokaya:"Жоғары",
-    wh_zavershena:"✓ АЯҚТАЛДЫ", wh_ne_zavershena:"АЯҚТАЛМАҒАН", wh_more_ex:"+ тағы {n}",
+    wh_zavershena:"✓ АЯҚТАЛДЫ", wh_ne_zavershena:"АЯҚТАЛМАҒАН", wh_more_ex:"+ тағы {n}", wd_rep_custom:"Жоспарға өз жаттығуларыңыз кірмейді: {names}. Оларды жаттығу кезінде қосасыз.",
+    wn_hrep_t:"Өткен жаттығуды қайталау", wn_hrep_d:"Мұрағаттағы кез келген жаттығуды қайталауға болады: сол жаттығулар, салмақтар өткен жолғыдан қойылады.", wn_hrep_1:"Жаттығулар → Мұрағат → «↻ Қайталау»", wn_hrep_2:"Қазір бастаңыз немесе басқа күнге жоспарлаңыз", wn_hrep_3:"Дәл сол батырма жаттығу ішінде де бар — «Құрамын ашу»",
     // Карточка тренировки
     wd_ph:"СЕТ",
     // Лидерборд
@@ -6091,8 +6095,9 @@ function AddCustomProductForm({onAdded}){
 // ── AddExerciseDuringWorkout ──────────────────────────────────────────────────
 
 const ARCHIVE_EX_SHOWN=4;
-function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0}){
-  const [activeTab,setActiveTab]=useState("planned");
+function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=null}){
+  const [activeTab,setActiveTab]=useState(initialTab||"planned");
+  useEffect(()=>{if(initialTab)setActiveTab(initialTab);},[initialTab]);
   const [planned,setPlanned]=useState(null);
   const [deleting,setDeleting]=useState(null);
   const [sportSessions,setSportSessions]=useState(null);
@@ -6168,7 +6173,9 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0}){
             // по ним тренировку и узнают. Четыре строки, остальное числом.
             const exs=(w.exercises||[]).map(x=>tField(x,"name")||trEx(x.name)).filter(Boolean);
             const shown=exs.slice(0,ARCHIVE_EX_SHOWN), more=Math.max(w.exercises_count||0,exs.length)-shown.length;
-            return <Card key={w.id} onClick={()=>onNav("workout_detail",{workoutId:w.id})}>
+            const label=shown[0]||t("workout_type");
+            const linkSt={background:"none",border:"none",padding:0,font:"inherit",fontSize:11,fontFamily:"monospace",cursor:"pointer"};
+            return <Card key={w.id} role={false} onClick={()=>onNav("workout_detail",{workoutId:w.id})}>
             <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:12}}>
               <div style={{minWidth:0,flex:1}}>
                 <Kicker>{utcToLocal(w.date||w.started_at)?.toLocaleDateString(dateLocale(),{day:"numeric",month:"short"})||"—"}</Kicker>
@@ -6185,7 +6192,12 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0}){
               <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("tonnage_section")}</div><Mono>{Math.round((w.total_volume||0)/1000*10)/10}</Mono><span style={{fontSize:11,color:C.muted}}> {t("u_t")}</span></div>
               <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("status_section")}</div><span style={{fontSize:12,fontFamily:"monospace",color:w.status==="finished"?C.success:w.status==="active"?C.warn:C.muted}}>{w.status==="finished"?t("wh_zavershena"):w.status==="active"?t("wh_ne_zavershena"):w.status||"—"}</span></div>
             </div>
-            <div style={{marginTop:8,fontSize:11,color:C.accent,fontFamily:"monospace"}}>{t("open_plan")}</div>
+            <div style={{display:"flex",gap:20,marginTop:8}}>
+              <button type="button" onClick={e=>{e.stopPropagation();onNav("workout_detail",{workoutId:w.id});}} aria-label={`${t("open_plan")} ${label}`}
+                style={{...linkSt,color:C.muted}}>{t("open_plan")}</button>
+              {exs.length>0&&<button type="button" onClick={e=>{e.stopPropagation();onNav("workout_detail",{workoutId:w.id,repeat:true});}} aria-label={`${t("pw_repeat")}: ${label}`}
+                style={{...linkSt,color:C.accent,fontWeight:700}}>{t("pw_repeat")}</button>}
+            </div>
           </Card>;})}
         </div>
     )}
@@ -6274,8 +6286,21 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0}){
 }
 
 // ─── WORKOUT DETAIL ───────────────────────────────────────────────────────────
-function WorkoutDetailScreen({workoutId,tgId,onBack}){
+// Упражнение каталога для упражнения из истории: по id каталога, а у старых
+// подходов без id — по русскому названию (так подходы и записаны)
+function catalogExOfSet(ex,exercises){
+  return (ex?.exercise_id&&(exercises||[]).find(e=>e.id===ex.exercise_id))||_exByRu.get(String(ex?.name||"").trim().toLowerCase())||null;
+}
+function WorkoutDetailScreen({workoutId,tgId,onBack,exercises=[],repeat=false,onNav=null,onChanged=null}){
   const [data,setData]=useState(null);
+  const [repeating,setRepeating]=useState(!!repeat);
+  // Свои упражнения нужны, только если в тренировке есть упражнение не из каталога
+  const [customs,setCustoms]=useState(null);
+  useEffect(()=>{
+    if(!data?.exercises?.length||!tgId||!onNav)return;
+    if(data.exercises.some(ex=>!catalogExOfSet(ex,exercises)))
+      apiGet(`${API}/custom-exercises/${tgId}`).then(d=>setCustoms(d.exercises||[])).catch(()=>setCustoms([]));
+  },[data]);
   useEffect(()=>{
     if(!workoutId||!tgId){setData({exercises:[],status:"error",_nodata:true});return;}
     fetch(`${API}/workout/${workoutId}?tg_id=${tgId}`)
@@ -6301,6 +6326,27 @@ function WorkoutDetailScreen({workoutId,tgId,onBack}){
   </div>
 );
 
+  // Повтор: упражнения тренировки → упражнения каталога или свои. Подходы хранят
+  // id каталога (у своего упражнения его нет — только название), поэтому своё ищем
+  // по названию среди своих упражнений человека.
+  const repItems=[], seen=new Set();
+  for(const ex of data.exercises||[]){
+    const cat=catalogExOfSet(ex,exercises);
+    const own=!cat&&(customs||[]).find(c=>String(c.name||"").trim().toLowerCase()===String(ex.name||"").trim().toLowerCase());
+    const it=cat?{id:cat.id,label:tField(cat,"name"),group:tGroup(cat)}:own?{id:own.id,label:own.name,own:true}:null;
+    if(it&&!seen.has(it.id)){seen.add(it.id);repItems.push(it);}
+  }
+  const canRepeat=!!onNav&&repItems.length>0;
+  const startRepeat=()=>onNav("active_workout",{preselectedExIds:repItems.map(e=>e.id)});
+  const ownNames=repItems.filter(e=>e.own).map(e=>`«${e.label}»`);
+  // Название плана — группы мышц по порядку: «Спина + Бицепс»
+  const repTitle=[...new Set(repItems.map(e=>e.group).filter(Boolean))].slice(0,3).join(" + ")||t("workout_type");
+  if(repeating&&canRepeat)return <RepeatWorkoutForm tgId={tgId} kicker={utcToLocal(data.date)?.toLocaleDateString(dateLocale(),{day:"numeric",month:"long"})||t("workout_type")}
+    title={repTitle} items={repItems} planIds={repItems.filter(e=>!e.own).map(e=>e.id)}
+    planNote={ownNames.length?t("wd_rep_custom").replace("{names}",ownNames.join(", ")):null}
+    defaultTime={utcToLocal(data.date)?.toTimeString().slice(0,5)||"10:00"}
+    onStartNow={startRepeat} onBack={repeat?onBack:()=>setRepeating(false)} onExit={onBack} onChanged={onChanged}/>;
+
   // Тренировка в процессе (active) — показываем что есть
   const isActive = data.status === "active";
   const totalSets=data.exercises?.reduce((s,e)=>s+e.sets.length,0)||0;
@@ -6316,6 +6362,10 @@ function WorkoutDetailScreen({workoutId,tgId,onBack}){
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:8,marginBottom:16}}>
       {[{l:t("sets_label"),v:totalSets},{l:t("tonnage_label2"),v:`${Math.round((data.total_volume||0)/1000*10)/10} ${t("u_t")}`},{l:t("status_label"),v:data.status==="finished"?"✓":data.status||"—"}].map((s,i)=><Card key={i} style={{textAlign:"center"}}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{s.l}</div><Mono size={14}>{s.v}</Mono></Card>)}
     </div>
+    {canRepeat&&<div style={{display:"flex",gap:8,marginBottom:12}}>
+      <Btn accent onClick={startRepeat} style={{flex:1}}>{t("pw_repeat_now")}</Btn>
+      <Btn onClick={()=>setRepeating(true)} style={{flex:1}}>{t("pw_repeat_plan")}</Btn>
+    </div>}
     {(data.status==="finished"||data.status==="completed")&&totalSets>0&&<ShareWorkout tgId={tgId} workoutId={workoutId}/>}
 
     {data.exercises?.length===0&&<Card><div style={{textAlign:"center",padding:"16px 0",color:C.muted}}>{t("no_sets")}</div></Card>}
@@ -6557,7 +6607,9 @@ function ActiveWorkoutScreen({tgId,user=null,onUserUpdated=null,exercises,muscle
       const preEx=preselectedExIds
         .map((id,i)=>{const ex=(exercises||[]).find(e=>e.id===id);return ex?{...ex,order:i+1}:null;})
         .filter(Boolean);
-      if(preEx.length>0)return preEx;
+      // Есть свои упражнения (повтор из архива) — состав соберёт эффект ниже,
+      // когда загрузятся свои: иначе они молча выпали бы из повтора
+      if(preEx.length===preselectedExIds.length)return preEx;
     }
     return null; // вернём null — значит используем localStorage или пустой массив
   })();
@@ -6874,15 +6926,18 @@ function ActiveWorkoutScreen({tgId,user=null,onUserUpdated=null,exercises,muscle
   },[]);
   const allExWithCustom=[...allEx,...customExs.filter(ce=>!allEx.find(e=>e.id===ce.id))];
 
-  // Заполняем selExs из preselectedExIds (запуск из запланированной тренировки)
+  // Заполняем selExs из preselectedExIds (запуск из запланированной тренировки, повтор).
+  // Свои упражнения ищем среди своих — ждём их загрузки, если в составе есть не из каталога.
   useEffect(()=>{
     if(preselectedExIds?.length>0&&allEx.length>0&&selExs.length===0){
+      const inCat=preselectedExIds.every(id=>allEx.find(e=>e.id===id));
+      if(!inCat&&!customLoaded)return;
       const preEx=preselectedExIds
-        .map((id,i)=>{const ex=allEx.find(e=>e.id===id);return ex?{...ex,order:i+1}:null;})
+        .map((id,i)=>{const ex=allExWithCustom.find(e=>e.id===id);return ex?{...ex,order:i+1}:null;})
         .filter(Boolean);
       if(preEx.length>0)setSelExs(preEx);
     }
-  },[allEx.length]);
+  },[allEx.length,customLoaded]);
   const filteredEx=allExWithCustom.filter(e=>(selGroups.size===0||selGroups.has(e.muscle_group_id))&&(!exSearch||e.name.toLowerCase().includes(exSearch.toLowerCase())));
   const cardioExs=allExWithCustom.filter(e=>e.muscle_group_id===9);
 
@@ -7795,15 +7850,71 @@ function MyWorkoutsDetailScreen({tgId,onBack,onNav}){
 }
 
 // ─── PLANNED DETAIL ───────────────────────────────────────────────────────────
+// ─── REPEAT WORKOUT FORM ──────────────────────────────────────────────────────
+/** Повтор прошедшей тренировки — из архива запланированных или из архива выполненных:
+ *  «Начать сейчас» с тем же составом или тот же состав на новый день (по умолчанию —
+ *  завтра в то же время). items — [{id,label}] по порядку. planIds — что из них можно
+ *  поставить в план: свои упражнения план не хранит, planNote объясняет это человеку. */
+function RepeatWorkoutForm({tgId,kicker,title="",items,planIds=null,planNote=null,defaultTime="10:00",tipsByName=null,onStartNow,onBack,onExit=null,onChanged}){
+  const [rform,setRform]=useState({title,date:ymdOf(new Date(Date.now()+864e5)),time:defaultTime||"10:00"});
+  const [rSaving,setRSaving]=useState(false);
+  const [rDone,setRDone]=useState(false);
+  const [rErr,setRErr]=useState("");
+  const ids=planIds||items.map(e=>e.id);
+  async function saveRepeat(){
+    if(!rform.date||!rform.time||!ids.length)return;
+    setRSaving(true);setRErr("");
+    try{
+      // Как при обычном планировании: предупредить, если в пределах часа уже что-то стоит
+      const planDt=new Date(`${rform.date}T${rform.time}:00`);
+      const cur=await fetch(`${API}/planned/${tgId}`).then(r=>r.json()).catch(()=>({planned:[]}));
+      const conflict=(cur.planned||[]).find(pw=>{const d=utcToLocal(pw.planned_datetime);return d&&Math.abs(planDt-d)<60*60*1000;});
+      if(conflict){
+        const stop=window.confirm(t("plan_time_taken").replace("{dt}",planDt.toLocaleString(dateLocale(),{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})).replace("{title}",conflict.title));
+        if(stop){setRSaving(false);return;}
+      }
+      const body={title:(rform.title||title||t("workout_type")).slice(0,200),planned_datetime:`${rform.date}T${rform.time}:00`,exercise_ids:ids};
+      if(tipsByName&&Object.keys(tipsByName).length)body.exercise_tips=tipsByName;
+      const res=await fetch(`${API}/planned/${tgId}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+      if(!res.ok)throw new Error(res.status);
+      setRDone(true);onChanged&&onChanged();
+    }catch{setRErr(t("pw_repeat_err"));}finally{setRSaving(false);}
+  }
+  if(rDone)return <div style={{padding:"16px 16px 100px"}}>
+    <div style={{textAlign:"center",paddingTop:60}}>
+      <div style={{fontSize:48,color:C.accent}} aria-hidden="true">📅</div>
+      <Hero style={{textAlign:"center",marginTop:16}}>{t("scheduled_done")}</Hero>
+      <div style={{color:C.text,marginTop:8,fontWeight:600}}>{rform.title||title}</div>
+      <div style={{color:C.accent,marginTop:4,fontFamily:"monospace"}}>{new Date(`${rform.date}T${rform.time}:00`).toLocaleString(dateLocale(),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}</div>
+      <div style={{color:C.muted,marginTop:8,fontFamily:"monospace"}}>{t("bot_1h")}</div>
+      <Btn accent full onClick={onExit||onBack} style={{marginTop:32}}>{t("back")}</Btn>
+    </div>
+  </div>;
+
+  return <div style={{padding:"16px 16px 100px"}}>
+    <BackBtn onBack={onBack}/><Kicker>{kicker}</Kicker>
+    <Hero>{t("pw_repeat_title")}</Hero>
+    <div style={{fontSize:13,color:C.muted,marginTop:6,marginBottom:12}}>{t("pw_repeat_hint")}</div>
+    <Btn accent full onClick={onStartNow} style={{marginBottom:16}}>{t("pw_repeat_now")}</Btn>
+    <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:12}}>
+      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("name_section")}</div><input value={rform.title} maxLength={200} onChange={e=>setRform(p=>({...p,title:e.target.value}))} aria-label={t("name_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
+      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="date" value={rform.date} onChange={e=>setRform(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>📅</span></div></Card>
+      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="time" value={rform.time} onChange={e=>setRform(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>⏰</span></div></Card>
+    </div>
+    <Kicker>{t("pw_uprazhneniya")}{items.length})</Kicker>
+    <Card style={{marginBottom:12}}>{items.map((ex,i)=><div key={ex.id} style={{fontSize:13,color:C.text,padding:"3px 0"}}><Mono color={C.accent} size={12}>{i+1}</Mono> {ex.label}</div>)}</Card>
+    {planNote&&<div style={{fontSize:12,color:C.muted,lineHeight:1.4,marginBottom:10}}>{planNote}</div>}
+    {rErr&&<div role="alert" style={{fontSize:12,color:C.danger,marginBottom:10}}>{rErr}</div>}
+    <Btn full onClick={saveRepeat} disabled={rSaving||!rform.date||!rform.time||!ids.length}>{rSaving?"...":t("pw_repeat_save")}</Btn>
+  </div>;
+
+}
+
 function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],readOnly=false,repeat=false,onNav,onChanged}){
   const [data,setData]=useState(null);
   const [editing,setEditing]=useState(false);
   // Повтор архивной: та же тренировка на новый день (форма) или сразу «Начать сейчас»
   const [repeating,setRepeating]=useState(!!repeat);
-  const [rform,setRform]=useState({title:"",date:"",time:"10:00"});
-  const [rSaving,setRSaving]=useState(false);
-  const [rDone,setRDone]=useState(false);
-  const [rErr,setRErr]=useState("");
   const [form,setForm]=useState({title:"",date:"",time:""});
   const [editExIds,setEditExIds]=useState([]);
   const [exSearch,setExSearch]=useState("");
@@ -7820,9 +7931,7 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
           // а сохранение снова вычитало 5 ч: каждое редактирование сдвигало тренировку на 5 ч раньше.
           const dt=utcToLocal(d.planned_datetime);
           if(dt)setForm({title:d.title||"",date:ymdOf(dt),time:dt.toTimeString().slice(0,5)});
-          // Повтор — по умолчанию завтра в то же время
-          setRform({title:d.title||"",date:ymdOf(new Date(Date.now()+864e5)),time:dt?dt.toTimeString().slice(0,5):"10:00"});
-        }else setRform({title:d.title||"",date:ymdOf(new Date(Date.now()+864e5)),time:"10:00"});
+        }
       })
       .catch(()=>setData({exercises:[],title:t("failed_load"),status:"error"}));
   },[pwId]);
@@ -7847,55 +7956,16 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
       exerciseTips:Object.fromEntries((data.exercises||[]).filter(e=>e.ai_tip).map(e=>[e.id,e.ai_tip])),
     });
   }
-  async function saveRepeat(){
-    if(!rform.date||!rform.time||!exIds.length)return;
-    setRSaving(true);setRErr("");
-    try{
-      // Как при обычном планировании: предупредить, если в пределах часа уже что-то стоит
-      const planDt=new Date(`${rform.date}T${rform.time}:00`);
-      const cur=await fetch(`${API}/planned/${tgId}`).then(r=>r.json()).catch(()=>({planned:[]}));
-      const conflict=(cur.planned||[]).find(pw=>{const d=utcToLocal(pw.planned_datetime);return d&&Math.abs(planDt-d)<60*60*1000;});
-      if(conflict){
-        const stop=window.confirm(t("plan_time_taken").replace("{dt}",planDt.toLocaleString(dateLocale(),{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"})).replace("{title}",conflict.title));
-        if(stop){setRSaving(false);return;}
-      }
-      const body={title:(rform.title||data.title||t("workout_type")).slice(0,200),planned_datetime:`${rform.date}T${rform.time}:00`,exercise_ids:exIds};
-      if(Object.keys(exTipsByName).length)body.exercise_tips=exTipsByName;
-      const res=await fetch(`${API}/planned/${tgId}`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
-      if(!res.ok)throw new Error(res.status);
-      setRDone(true);onChanged&&onChanged();
-    }catch{setRErr(t("pw_repeat_err"));}finally{setRSaving(false);}
-  }
+
 
   if(!data)return <div style={{padding:"16px 16px 100px"}}><BackBtn onBack={onBack}/><Loader/></div>;
   const dt=utcToLocal(data.planned_datetime)?.toLocaleString(dateLocale(),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})||"—";
 
-  if(rDone)return <div style={{padding:"16px 16px 100px"}}>
-    <div style={{textAlign:"center",paddingTop:60}}>
-      <div style={{fontSize:48,color:C.accent}} aria-hidden="true">📅</div>
-      <Hero style={{textAlign:"center",marginTop:16}}>{t("scheduled_done")}</Hero>
-      <div style={{color:C.text,marginTop:8,fontWeight:600}}>{rform.title||data.title}</div>
-      <div style={{color:C.accent,marginTop:4,fontFamily:"monospace"}}>{new Date(`${rform.date}T${rform.time}:00`).toLocaleString(dateLocale(),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}</div>
-      <div style={{color:C.muted,marginTop:8,fontFamily:"monospace"}}>{t("bot_1h")}</div>
-      <Btn accent full onClick={onBack} style={{marginTop:32}}>{t("back")}</Btn>
-    </div>
-  </div>;
-
-  if(repeating&&archived&&exIds.length)return <div style={{padding:"16px 16px 100px"}}>
-    <BackBtn onBack={repeat?onBack:()=>setRepeating(false)}/><Kicker>{t("scheduled_workout")}</Kicker>
-    <Hero>{t("pw_repeat_title")}</Hero>
-    <div style={{fontSize:13,color:C.muted,marginTop:6,marginBottom:12}}>{t("pw_repeat_hint")}</div>
-    <Btn accent full onClick={startNow} style={{marginBottom:16}}>{t("pw_repeat_now")}</Btn>
-    <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:12}}>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("name_section")}</div><input value={rform.title} maxLength={200} onChange={e=>setRform(p=>({...p,title:e.target.value}))} aria-label={t("name_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="date" value={rform.date} onChange={e=>setRform(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>📅</span></div></Card>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="time" value={rform.time} onChange={e=>setRform(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>⏰</span></div></Card>
-    </div>
-    <Kicker>{t("pw_uprazhneniya")}{data.exercises.length})</Kicker>
-    <Card style={{marginBottom:12}}>{data.exercises.map(ex=><div key={ex.id} style={{fontSize:13,color:C.text,padding:"3px 0"}}><Mono color={C.accent} size={12}>{ex.order}</Mono> {tField(ex,"name")}</div>)}</Card>
-    {rErr&&<div role="alert" style={{fontSize:12,color:C.danger,marginBottom:10}}>{rErr}</div>}
-    <Btn full onClick={saveRepeat} disabled={rSaving||!rform.date||!rform.time}>{rSaving?"...":t("pw_repeat_save")}</Btn>
-  </div>;
+  // Повтор — по умолчанию завтра в то же время
+  if(repeating&&archived&&exIds.length)return <RepeatWorkoutForm tgId={tgId} kicker={t("scheduled_workout")} title={data.title||""}
+    items={data.exercises.map(ex=>({id:ex.id,label:tField(ex,"name")}))} tipsByName={exTipsByName}
+    defaultTime={utcToLocal(data.planned_datetime)?.toTimeString().slice(0,5)||"10:00"}
+    onStartNow={startNow} onBack={repeat?onBack:()=>setRepeating(false)} onExit={onBack} onChanged={onChanged}/>;
 
   return <div style={{padding:"16px 16px 100px"}}>
     <BackBtn onBack={onBack}/><Kicker>{t("scheduled_workout")}</Kicker>
@@ -11993,7 +12063,7 @@ function AchievementsScreen({tgId,onBack}){
 // (since = версия выкладки) и WN_VERSION = эта версия. Правки и исправления
 // ошибок слайдов не получают. Кто видел прошлую подборку, увидит только новые
 // слайды; новичок и «Сервисы» → «Что нового» — все.
-const WN_VERSION="2026-12-14";
+const WN_VERSION="2026-12-25";
 const wnKey=tgId=>`gymbot_wn_seen_${tgId||0}`;
 function wnLocalSeen(tgId){try{return localStorage.getItem(wnKey(tgId))||"";}catch{return "";}}
 function wnStoreSeen(tgId,v){try{localStorage.setItem(wnKey(tgId),v);}catch{}}
@@ -12031,6 +12101,8 @@ function whatsNewSlides(prem,hs){
       points:[t("wn_hs_1"),t("wn_hs_2"),t("wn_hs_3")],cta:t("wn_hs_b"),go:"home_screen",since:"2026-11-08"});
   s.push({key:"planned_repeat",icon:"↻",title:t("wn_rep_t"),text:t("wn_rep_d"),
     points:[t("wn_rep_1"),t("wn_rep_2"),t("wn_rep_3")],cta:t("wn_rep_b"),go:"my_workouts_detail",since:"2026-12-14"});
+  s.push({key:"history_repeat",icon:"↻",title:t("wn_hrep_t"),text:t("wn_hrep_d"),
+    points:[t("wn_hrep_1"),t("wn_hrep_2"),t("wn_hrep_3")],cta:t("wn_rep_b"),go:"workout_archive",since:"2026-12-25"});
   if(premOn&&!prem.active){
     const pk=prem.perks||{};
     const points=[];
@@ -12392,7 +12464,7 @@ export default function App(){
     if(screen==="alternatives")return <AlternativesScreen tgId={tgId} onNav={handleNav} onBack={goBack}/>;
     if(screen==="training_prefs")return <TrainingPrefsScreen tgId={tgId} onBack={goBack}/>;
     if(screen==="active_workout")return <ActiveWorkoutScreen tgId={tgId} user={user} onUserUpdated={loadUser} exercises={exercises} muscleGroups={muscleGroups} onBack={goBack} onFinish={()=>setWorkouts(null)} onFinishNav={()=>{setPlannedRefresh(r=>r+1);replace("workout",null,{});if(tgId)fetch(`${API}/workouts/${tgId}`).then(r=>r.json()).then(d=>setWorkouts(d.workouts||[])).catch(()=>setWorkouts([]));}} onNav={handleNav} preselectedExIds={p.preselectedExIds||[]} preselectedGroupIds={p.preselectedGroupIds||[]} plannedWorkoutId={p.plannedWorkoutId||null} exerciseTips={p.exerciseTips||{}} programDay={p.programDay??null}/>;
-    if(screen==="workout_detail")return <WorkoutDetailScreen workoutId={p.workoutId} tgId={tgId} onBack={goBack}/>;
+    if(screen==="workout_detail")return <WorkoutDetailScreen workoutId={p.workoutId} tgId={tgId} onBack={goBack} exercises={exercises} repeat={p.repeat||false} onNav={handleNav} onChanged={()=>setPlannedRefresh(r=>r+1)}/>;
     if(screen==="my_workouts_detail")return <MyWorkoutsDetailScreen tgId={tgId} onBack={goBack} onNav={handleNav}/>;
     if(screen==="planned_detail")return <PlannedDetailScreen pwId={p.pwId} tgId={tgId} onBack={goBack} exercises={exercises} muscleGroups={muscleGroups} readOnly={p.readOnly||false} repeat={p.repeat||false} onNav={handleNav} onChanged={()=>setPlannedRefresh(r=>r+1)}/>;
     if(screen==="plan_workout")return <PlanWorkoutScreen tgId={tgId} exercises={exercises} muscleGroups={muscleGroups} onBack={goBack}/>;
@@ -12420,9 +12492,9 @@ export default function App(){
     if(screen==="rest_timer")return <StandaloneTimer onBack={goBack}/>;
     if(screen==="language")return <LanguageScreen tgId={tgId} user={user} onBack={goBack} onUserUpdated={(code)=>{loadUser();if(code)setLang(code);}}/>;
     if(screen==="support")return <SupportScreen onBack={goBack} tgId={tgId}/>;
-    if(screen==="whats_new")return <WhatsNew tgId={tgId} newUser={false} onClose={()=>{wnMarkSeen(tgId);goBack();}} onGo={(s,p)=>{wnMarkSeen(tgId);replace("menu",s,p||{});}}/>;
+    if(screen==="whats_new")return <WhatsNew tgId={tgId} newUser={false} onClose={()=>{wnMarkSeen(tgId);goBack();}} onGo={(s,p)=>{wnMarkSeen(tgId);if(s==="workout_archive")replace("workout",null,{wtab:"history"});else replace("menu",s,p||{});}}/>;
     if(tab==="menu")return <MenuScreen key={lang+"_"+menuRefresh} user={user} onNav={handleNav} activeWorkout={hasResumableActiveWorkout()}/>;
-    if(tab==="workout")return <WorkoutHistoryScreen workouts={workouts} onNav={handleNav} tgId={tgId} refreshToken={plannedRefresh}/>;
+    if(tab==="workout")return <WorkoutHistoryScreen workouts={workouts} onNav={handleNav} tgId={tgId} refreshToken={plannedRefresh} initialTab={p.wtab||null}/>;
     if(tab==="progress")return <ProgressScreen stats={stats} tgId={tgId} onNav={handleNav}/>;
     if(tab==="catalog")return <CatalogScreen exercises={exercises} muscleGroups={muscleGroups} onNav={handleNav}/>;
     if(tab==="ai")return <AIScreen user={user} tgId={tgId} onNav={handleNav} exercises={exercises}/>;
@@ -12451,7 +12523,7 @@ export default function App(){
     <div style={{position:"relative",zIndex:1}}>
       <main>
         {render()}
-        {wn&&tab==="menu"&&!screen&&<WhatsNew tgId={tgId} newUser={wn.newUser} seen={wn.seen} onClose={closeWn} onGo={(s,p)=>{closeWn();push("menu",s,p||{});}}/>}
+        {wn&&tab==="menu"&&!screen&&<WhatsNew tgId={tgId} newUser={wn.newUser} seen={wn.seen} onClose={closeWn} onGo={(s,p)=>{closeWn();if(s==="workout_archive")push("workout",null,{wtab:"history"});else push("menu",s,p||{});}}/>}
       </main>
       <NavBar active={tab} onChange={handleTabChange}/>
     </div>
