@@ -12291,14 +12291,15 @@ function motionOff(){
 }
 /** Вглубь — экран подъезжает справа, назад — слева, между вкладками — мягкое
  *  проявление без сдвига. Анимируем обёртку, а не key: экран не пересоздаётся,
- *  лишних запросов нет. fill не ставим: оставшийся transform сломал бы
+ *  лишних запросов нет. Начинаем не с нуля прозрачности, а с 0,45: иначе между
+ *  экранами мелькал бы чёрный кадр. fill не ставим: оставшийся transform сломал бы
  *  position:fixed у шторок и поля ввода внутри экрана. */
 function playScreenMove(el,kind){
   if(!el?.animate||motionOff())return;
   try{
     el.getAnimations?.().forEach(a=>a.cancel());
     const x=kind==="forward"?28:kind==="back"?-28:0;
-    el.animate(x?[{opacity:0,transform:`translateX(${x}px)`},{opacity:1,transform:"none"}]:[{opacity:0},{opacity:1}],
+    el.animate(x?[{opacity:0.45,transform:`translateX(${x}px)`},{opacity:1,transform:"none"}]:[{opacity:0.45},{opacity:1}],
       {duration:x?240:160,easing:"cubic-bezier(0.2, 0.8, 0.2, 1)"});
   }catch{}
 }
