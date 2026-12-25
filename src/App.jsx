@@ -4066,6 +4066,21 @@ const T = {
     a11y_deadline:"Мерзім",
   },
 };
+// ── Тексты обновления интерфейса ──
+for(const [k,v] of Object.entries({
+"wn_qf_t":["Еда и вода быстрее","Food and water, faster","Ovqat va suv tezroq","Тамақ пен су жылдамырақ"],
+"wn_qf_d":["«Питание» теперь в нижнем меню, а частое записывается одним касанием.","Food is now in the bottom menu, and everyday entries take one tap.","«Ovqat» endi pastki menyuda, tez-tez yoziladiganlar bir bosishda yoziladi.","«Тамақ» енді төменгі мәзірде, жиі жазылатыны бір түртумен жазылады."],
+"wn_qf_1":["Стакан воды — кнопкой «+» на главной","A glass of water: the “+” button on Home","Bir stakan suv — Asosiydagi «+» tugmasi","Бір стақан су — Басты беттегі «+» түймесі"],
+"wn_qf_2":["«Как вчера» повторит вчерашний приём пищи","“Same as yesterday” repeats yesterday’s meal","«Kechagidek» kechagi ovqatni takrorlaydi","«Кешегідей» кешегі тамақты қайталайды"],
+"wn_qf_3":["Видно, сколько калорий осталось на день","See how many calories are left today","Bugunga qancha kaloriya qolgani ko‘rinadi","Бүгінге қанша калория қалғаны көрінеді"],
+"wn_qf_b":["Открыть питание","Open Food","Ovqatni ochish","Тамақты ашу"],
+"wn_ww_t":["Вся неделя на одном экране","Your whole week on one screen","Butun hafta bitta ekranda","Бүкіл апта бір экранда"],
+"wn_ww_d":["В «Прогрессе» теперь не только зал, но и еда, вода и любая активность.","Progress now shows food, water and any activity, not just the gym.","«Progress»da endi faqat zal emas, ovqat, suv va har qanday faollik ham bor.","«Прогресте» енді тек зал емес, тамақ, су және кез келген белсенділік бар."],
+"wn_ww_1":["Активность, еда и вода по дням","Activity, food and water by day","Faollik, ovqat va suv kunlar bo‘yicha","Белсенділік, тамақ және су күндер бойынша"],
+"wn_ww_2":["Среднее за неделю по калориям и воде","Weekly average for calories and water","Kaloriya va suvning haftalik o‘rtachasi","Калория мен судың апталық орташасы"],
+"wn_ww_3":["Зал и рекорды — ниже, на том же экране","Gym stats and records are just below","Zal va rekordlar — pastda, shu ekranda","Зал мен рекордтар — төменде, осы экранда"],
+"wn_ww_b":["Открыть прогресс","Open Progress","Progressni ochish","Прогресті ашу"],
+"v2_tab_food": ["Питание", "Food", "Ovqat", "Тамақ"], "v2_home": ["Главная", "Home", "Asosiy", "Басты"], "v2_food_ask": ["Что ели сегодня?", "What did you eat?", "Bugun nima yedingiz?", "Бүгін не жедіңіз?"], "v2_water": ["Вода", "Water", "Suv", "Су"], "v2_glasses": ["стаканов", "glasses", "stakan", "стақан"], "v2_active": ["Активность", "Activity", "Faollik", "Белсенділік"], "v2_active_none": ["Чем занимались?", "What did you do?", "Nima qildingiz?", "Немен айналыстыңыз?"], "v2_log_sport": ["Записать спорт", "Log sport", "Sport yozish", "Спорт жазу"], "v2_plan": ["Запланировать", "Plan", "Rejalashtirish", "Жоспарлау"], "v2_ask": ["Спросить тренера", "Ask the coach", "Murabbiydan so‘rash", "Жаттықтырушыдан сұрау"], "v2_left": ["Осталось {n} ккал", "{n} kcal left", "{n} kkal qoldi", "{n} ккал қалды"], "v2_yesterday": ["Как вчера", "Same as yesterday", "Kechagidek", "Кешегідей"], "v2_prot": ["Белки", "Protein", "Oqsil", "Ақуыз"], "v2_fat": ["Жиры", "Fat", "Yog‘", "Май"], "v2_carb": ["Углеводы", "Carbs", "Uglevod", "Көмірсу"], "v2_set_of": ["Подход {a} из {b}", "Set {a} of {b}", "{b} dan {a}-yondashuv", "{b} ішінен {a}-тәсіл"], "v2_replace": ["Заменить", "Replace", "Almashtirish", "Ауыстыру"], "v2_finish": ["Завершить", "Finish", "Tugatish", "Аяқтау"], "v2_week": ["Эта неделя", "This week", "Bu hafta", "Осы апта"], "v2_gym": ["Тренажёрный зал", "Gym", "Trenajyor zali", "Жаттығу залы"], "v2_catalog": ["Каталог упражнений", "Exercise catalog", "Mashqlar katalogi", "Жаттығулар каталогы"], "v2_avg_kcal": ["{n} ккал в среднем", "{n} kcal average", "o‘rtacha {n} kkal", "орташа {n} ккал"], "v2_avg_water": ["{n} стаканов в среднем", "{n} glasses average", "o‘rtacha {n} stakan", "орташа {n} стақан"], "v2_noentries": ["Пока без записей", "No entries yet", "Hozircha yozuv yo‘q", "Әзірге жазба жоқ"], "v2_add": ["Добавить", "Add", "Qo‘shish", "Қосу"], "v2_g_track": ["Питание и здоровье", "Food and health", "Ovqat va salomatlik", "Тамақ және денсаулық"], "v2_g_move": ["Спорт и тренировки", "Sport and training", "Sport va mashg‘ulot", "Спорт және жаттығу"], "v2_g_people": ["Друзья и награды", "Friends and rewards", "Do‘stlar va mukofotlar", "Достар мен марапаттар"], "v2_g_app": ["Приложение", "App", "Ilova", "Қолданба"]})){["ru","en","uz","kz"].forEach((l,i)=>{T[l][k]=v[i];});}
 function t(key) { return T[LANG_STORE.current]?.[key] || T.ru[key] || key; }
 
 // Перевод названия оборудования («Штанга / EZ-гриф» и прочее)
@@ -4270,8 +4285,8 @@ function tSport(sport) {
 
 // Заголовок экрана — для экранного диктора это заголовок первого уровня (навигация по заголовкам)
 const Hero = ({children,style={}}) => <div role="heading" aria-level={1} style={{fontWeight:700,fontSize:26,letterSpacing:-0.5,lineHeight:1.15,color:C.text,textTransform:"uppercase",...style}}>{children}</div>;
-const Kicker = ({children}) => <div style={{fontFamily:"monospace",fontSize:11,color:C.muted,letterSpacing:2,textTransform:"uppercase",marginBottom:4}}>{children}</div>;
-const Mono = ({children,color=C.accent,size=18}) => <span style={{fontFamily:"monospace",fontWeight:700,fontSize:size,color}}>{children}</span>;
+const Kicker = ({children}) => <div style={{fontSize:12,fontWeight:500,color:"#A3A3A3",letterSpacing:0.4,textTransform:"uppercase",marginBottom:4}}>{children}</div>;
+const Mono = ({children,color=C.accent,size=18}) => <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,fontSize:size,color}}>{children}</span>;
 
 // ── Доступность ──────────────────────────────────────────────────────────────
 /** Текст только для экранного диктора: на экране его нет. */
@@ -4322,7 +4337,7 @@ function Card({children,accent,danger,onClick,style={},pad="14px 16px",role,...a
   return <div {...aria} {...act} style={{background:C.card,border:`0.5px solid ${border}`,borderRadius:12,padding:pad,cursor:onClick?"pointer":"default",...style}}>{children}</div>;
 }
 function Loader({text=t("loading")}){
-  return <div role="status" style={{display:"flex",alignItems:"center",justifyContent:"center",height:"60vh"}}><div style={{textAlign:"center"}}><div style={{fontFamily:"monospace",fontSize:12,color:C.accent,letterSpacing:3}}>{text}</div><div aria-hidden="true" style={{color:C.muted,fontSize:24,marginTop:8}}>◌</div></div></div>;
+  return <div role="status" className="gb-late" style={{display:"flex",alignItems:"center",justifyContent:"center",height:"60vh"}}><div style={{textAlign:"center"}}><div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.accent,letterSpacing:3}}>{text}</div><div aria-hidden="true" style={{color:C.muted,fontSize:24,marginTop:8}}>◌</div></div></div>;
 }
 /** Экран ждёт свежий профиль (на руках копия с прошлого запуска, без данных
  *  о здоровье). Сразу — загрузка; если за 5 секунд не пришёл — «нет связи»
@@ -4358,8 +4373,40 @@ function OfflineScreen({onRetry}){
     </div>
   </div>;
 }
+/** Плитка дня на главной: значение, полоска цели и кнопка записи в одно касание. */
+function DayTile({icon,label,value,unit,sub,pct=null,color=C.accent,onOpen,onAdd,addIcon="plus",addLabel}){
+  return <div style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:12,padding:"10px 10px 14px 12px",display:"flex",flexDirection:"column",gap:8,minWidth:0}}>
+    <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:6}}>
+      <div {...pressable(onOpen)} style={{display:"flex",alignItems:"center",gap:7,minHeight:44,flex:1,minWidth:0,cursor:"pointer"}}>
+        <Icon name={icon} size={19} color={color}/><span style={{fontSize:14,color:C.text}}>{label}</span>
+      </div>
+      <button onClick={onAdd} aria-label={addLabel} style={{width:44,height:44,flexShrink:0,borderRadius:10,border:"none",background:"#303030",color:C.text,display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}><Icon name={addIcon} size={21} color={C.text}/></button>
+    </div>
+    <div {...pressable(onOpen)} style={{cursor:"pointer",minWidth:0}}>
+      {value!=null
+        ?<div style={{fontSize:22,fontWeight:700,color:C.text,fontVariantNumeric:"tabular-nums",whiteSpace:"nowrap"}}>{value} <span style={{fontSize:13,fontWeight:400,color:C.muted}}>{unit}</span></div>
+        :<div style={{fontSize:15,lineHeight:"27px",color:C.text,whiteSpace:"nowrap",overflow:"hidden",textOverflow:"ellipsis"}}>{sub}</div>}
+      {pct!=null&&<div style={{marginTop:9,height:5,borderRadius:3,background:"#3A3A3A"}}><div style={{width:`${Math.min(100,pct)}%`,height:5,borderRadius:3,background:color}}/></div>}
+      {pct==null&&value!=null&&sub&&<div style={{fontSize:12,color:C.muted,marginTop:2}}>{sub}</div>}
+    </div>
+  </div>;
+}
+/** Строка списка внутри общей карточки: значок, подпись, приписка справа. */
+function ListRow({icon,label,sub,right,onClick,first,accent}){
+  return <div {...pressable(onClick)} style={{display:"flex",alignItems:"center",gap:12,minHeight:52,padding:"6px 14px",borderTop:first?"none":`0.5px solid #333333`,cursor:"pointer"}}>
+    <Icon name={icon} size={20} color={accent?C.accent:"#B8B8B8"}/>
+    <div style={{flex:1,minWidth:0}}>
+      <div style={{fontSize:15,color:C.text,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{label}</div>
+      {sub&&<div style={{fontSize:12,color:C.muted,marginTop:1,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{sub}</div>}
+    </div>
+    {right&&<span style={{fontSize:13,color:accent?C.accent:C.muted,whiteSpace:"nowrap"}}>{right}</span>}
+    <span aria-hidden="true" style={{color:C.muted,fontSize:18}}>›</span>
+  </div>;
+}
+const LISTCARD={background:C.card,border:`0.5px solid ${C.border}`,borderRadius:12,overflow:"hidden"};
 function BackBtn({onBack}){
-  return <button onClick={onBack} style={{background:"none",border:"none",color:C.muted,fontFamily:"monospace",fontSize:12,letterSpacing:1,cursor:"pointer",padding:"0 0 16px 0",display:"block"}}>{t("back")}</button>;
+  if(!onBack)return null;
+  return <button onClick={onBack} style={{background:"none",border:"none",color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:1,cursor:"pointer",padding:"0 0 16px 0",display:"block"}}>{t("back")}</button>;
 }
 function Btn({children,onClick,accent,danger,disabled,full,style={}}){
   const bg=accent?C.accent:danger?"#FF444422":C.card;
@@ -4368,7 +4415,7 @@ function Btn({children,onClick,accent,danger,disabled,full,style={}}){
   return <button onClick={onClick} disabled={disabled} style={{width:full?"100%":"auto",background:bg,border:`0.5px solid ${bc}`,borderRadius:10,padding:"13px 20px",color:col,fontWeight:700,fontSize:14,letterSpacing:0.5,textTransform:"uppercase",cursor:disabled?"not-allowed":"pointer",opacity:disabled?0.5:1,...style}}>{children}</button>;
 }
 function Sel({value,onChange,options,label}){
-  return <select value={value} onChange={e=>onChange(e.target.value)} aria-label={label} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"monospace",outline:"none",boxSizing:"border-box"}}>{options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select>;
+  return <select value={value} onChange={e=>onChange(e.target.value)} aria-label={label} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none",boxSizing:"border-box"}}>{options.map(o=><option key={o.value} value={o.value}>{o.label}</option>)}</select>;
 }
 // Серый и красный текст на подложке своего же цвета не дотягивали до 4,5:1 (4,0:1) —
 // у них текст светлее рамки на полтона. Остальные цвета проходят как есть.
@@ -4547,17 +4594,17 @@ function RestTimer({onClose,autoStart=null,onRpe=null}){
       <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",marginBottom:12}}>
         <div>
           {/* Диктор слышит только смену состояния («Отдых» → «Отдых окончен»), а не каждую секунду */}
-          <div id="rest-timer-title" aria-live="polite" style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:2}}>
+          <div id="rest-timer-title" aria-live="polite" style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:2}}>
             {done?t("rest_done"):left!=null?t("rest_label"):t("choose_time")}
           </div>
-          <div style={{fontSize:36,fontFamily:"monospace",fontWeight:700,color:done?C.success:C.accent,lineHeight:1}}>
+          <div style={{fontSize:36,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,color:done?C.success:C.accent,lineHeight:1}}>
             {fmt(left)}
           </div>
         </div>
         <div style={{display:"flex",gap:8,alignItems:"center"}}>
           {left!=null&&!done&&(
             <button onClick={running?pause:resume}
-              style={{background:C.accent,border:"none",borderRadius:10,padding:"8px 16px",color:C.bg,fontWeight:700,fontSize:13,cursor:"pointer",fontFamily:"monospace"}}>
+              style={{background:C.accent,border:"none",borderRadius:10,padding:"8px 16px",color:C.bg,fontWeight:700,fontSize:13,cursor:"pointer",fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
               {running?t("pause_btn"):t("start_btn2")}
             </button>
           )}
@@ -4570,7 +4617,7 @@ function RestTimer({onClose,autoStart=null,onRpe=null}){
 
       {onRpe&&(
         <div style={{marginBottom:12,paddingBottom:12,borderBottom:`0.5px solid ${C.border}`}}>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("rpe_question")}</div>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("rpe_question")}</div>
           <div style={{display:"flex",gap:6}}>
             {[{v:6,l:t("rpe_easy")},{v:7,l:t("rpe_ok")},{v:8,l:t("rpe_hard")},{v:9,l:t("rpe_max")}].map(o=>(
               <button key={o.v} onClick={()=>{setRpeDone(o.v);onRpe(o.v);}}
@@ -4585,15 +4632,15 @@ function RestTimer({onClose,autoStart=null,onRpe=null}){
 
       {left!=null&&!done?(
         <div style={{display:"flex",gap:8}}>
-          <button onClick={()=>addTime(30)} style={{flex:1,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px",color:C.text,fontSize:12,fontFamily:"monospace",cursor:"pointer"}}>{t("add30s")}</button>
-          <button onClick={()=>addTime(-15)} style={{flex:1,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px",color:C.muted,fontSize:12,fontFamily:"monospace",cursor:"pointer"}}>{t("minus15s")}</button>
-          <button onClick={reset} style={{flex:1,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px",color:C.danger,fontSize:12,fontFamily:"monospace",cursor:"pointer"}}>{t("reset_btn2")}</button>
+          <button onClick={()=>addTime(30)} style={{flex:1,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px",color:C.text,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("add30s")}</button>
+          <button onClick={()=>addTime(-15)} style={{flex:1,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px",color:C.muted,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("minus15s")}</button>
+          <button onClick={reset} style={{flex:1,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px",color:C.danger,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("reset_btn2")}</button>
         </div>
       ):(
         <div style={{display:"flex",gap:6}}>
           {PRESETS.map(s=>(
             <button key={s} onClick={()=>start(s)}
-              style={{flex:1,background:done&&total===s?C.success:C.card,border:`0.5px solid ${done&&total===s?C.success:C.border}`,borderRadius:8,padding:"8px 4px",color:done&&total===s?"#fff":C.muted,fontSize:12,fontFamily:"monospace",cursor:"pointer",fontWeight:done&&total===s?700:400}}>
+              style={{flex:1,background:done&&total===s?C.success:C.card,border:`0.5px solid ${done&&total===s?C.success:C.border}`,borderRadius:8,padding:"8px 4px",color:done&&total===s?"#fff":C.muted,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer",fontWeight:done&&total===s?700:400}}>
               {s}{t("u_s")}
             </button>
           ))}
@@ -4605,12 +4652,13 @@ function RestTimer({onClose,autoStart=null,onRpe=null}){
 }
 
 function NavBar({active,onChange}){
-  const tabs=[{id:"menu",icon:"⊞",label:t("menu_tab_menu")},{id:"workout",icon:"▶",label:t("menu_tab_workout")},{id:"progress",icon:"↗",label:t("menu_tab_progress")},{id:"catalog",icon:"☰",label:t("menu_tab_catalog")},{id:"ai",icon:"●",label:t("menu_tab_ai")}];
-  return <nav aria-label={t("a11y_nav")} style={{position:"fixed",bottom:0,left:0,right:0,background:C.surface,borderTop:`0.5px solid ${C.border}`,display:"flex",padding:"8px 0 calc(8px + var(--gb-bottom, 0px))",zIndex:100}}>
-    {tabs.map(t=><button key={t.id} onClick={()=>onChange(t.id)} aria-current={active===t.id?"page":undefined} style={{flex:1,background:"none",border:"none",cursor:"pointer",display:"flex",flexDirection:"column",alignItems:"center",gap:3,padding:"4px 0"}}>
-      <span aria-hidden="true" style={{fontSize:18,color:active===t.id?C.accent:C.muted}}>{t.icon}</span>
-      <span style={{fontSize:10,fontFamily:"monospace",letterSpacing:0.5,color:active===t.id?C.accent:C.muted}}>{t.label}</span>
-    </button>)}
+  const tabs=[{id:"menu",icon:"home",label:t("v2_home")},{id:"nutrition",icon:"food",label:t("v2_tab_food")},{id:"workout",icon:"gym",label:t("menu_tab_workout")},{id:"progress",icon:"chart",label:t("menu_tab_progress")},{id:"ai",icon:"coach",label:t("menu_tab_ai")}];
+  const cur=active==="catalog"?"workout":active;
+  return <nav aria-label={t("a11y_nav")} style={{position:"fixed",bottom:0,left:0,right:0,background:C.surface,borderTop:`0.5px solid ${C.border}`,display:"flex",padding:"6px 0 calc(8px + var(--gb-bottom, 0px))",zIndex:100}}>
+    {tabs.map(x=>{const on=cur===x.id;const col=on?C.accent:C.muted;return <button key={x.id} onClick={()=>onChange(x.id)} aria-current={on?"page":undefined} style={{flex:1,minWidth:0,minHeight:48,background:"none",border:"none",cursor:"pointer",display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:4,padding:0}}>
+      <Icon name={x.icon} size={23} color={col}/>
+      <span style={{fontSize:x.label.length>11?"clamp(10px, 2.75vw, 12px)":"clamp(11px, 3.1vw, 12px)",letterSpacing:x.label.length>11?-0.3:0,color:col,fontWeight:on?600:400,maxWidth:"100%",overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{x.label}</span>
+    </button>;})}
   </nav>;
 }
 
@@ -4661,11 +4709,11 @@ function ExCard({ex,onClick,badge,action}){
           <div style={{fontWeight:600,fontSize:14,color:C.text,lineHeight:1.3}}>{tField(ex,"name")}</div>
           {badge&&<Tag color={DIFF_COLOR[ex.difficulty]||C.muted}>{badge}</Tag>}
         </div>
-        <div style={{fontSize:11,color:C.muted,marginTop:3}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
+        <div style={{fontSize:12,color:C.muted,marginTop:3}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
         <div style={{display:"flex",gap:10,marginTop:6}}>
-          <span style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{ex.sets_recommended} {t("sets_short2")}</span>
-          <span style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{ex.reps_recommended} {t("reps_short2")}</span>
-          {ex.equipment&&<span style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{tEquip(ex.equipment)}</span>}
+          <span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{ex.sets_recommended} {t("sets_short2")}</span>
+          <span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{ex.reps_recommended} {t("reps_short2")}</span>
+          {ex.equipment&&<span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{tEquip(ex.equipment)}</span>}
         </div>
       </div>
       {action}
@@ -4746,7 +4794,7 @@ function OnboardingScreen({tgId,tgUser,onComplete}){
       </div>
       <div style={{flex:1,padding:"32px 20px 24px",display:"flex",flexDirection:"column"}}>
         {step===0&&<Fragment>
-          <div style={{fontFamily:"monospace",fontSize:10,color:C.muted,letterSpacing:2,marginBottom:16}}>{t("onb_dobro_pozhalovat")}</div>
+          <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted,letterSpacing:2,marginBottom:16}}>{t("onb_dobro_pozhalovat")}</div>
           <Hero style={{marginBottom:8}}>{t("onb_tvoy_lichnyy_ai_trener")}</Hero>
           <div style={{fontSize:14,color:C.muted,marginBottom:28,lineHeight:1.5}}>
             {t("ui_ne_prosto_spisok_uprazhneniy")}
@@ -4779,7 +4827,7 @@ function OnboardingScreen({tgId,tgUser,onComplete}){
             style={{marginTop:14,opacity:consent.terms&&consent.basic?1:0.45}}>{t("onb_nachat_znakomstvo")}</Btn>
         </Fragment>}
         {step===1&&<Fragment>
-          <div style={{fontFamily:"monospace",fontSize:10,color:C.muted,letterSpacing:2,marginBottom:16}}>{t("step_1_2")}</div>
+          <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted,letterSpacing:2,marginBottom:16}}>{t("step_1_2")}</div>
           <Hero style={{marginBottom:8}}>{t("name_hint2")}</Hero>
           <div style={{fontSize:13,color:C.muted,marginBottom:28}}>{t("name_hint")}</div>
           <input value={name} onChange={e=>setName(e.target.value)} placeholder={tgUser?.first_name||t("enter_name")} maxLength={40} autoFocus aria-label={t("enter_name")}
@@ -4789,7 +4837,7 @@ function OnboardingScreen({tgId,tgUser,onComplete}){
           <Btn accent full onClick={()=>setStep(2)} style={{marginTop:24}}>{t("next_btn2")}</Btn>
         </Fragment>}
         {step===2&&<Fragment>
-          <div style={{fontFamily:"monospace",fontSize:10,color:C.muted,letterSpacing:2,marginBottom:16}}>{t("step_2_2")}</div>
+          <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted,letterSpacing:2,marginBottom:16}}>{t("step_2_2")}</div>
           <Hero style={{marginBottom:8}}>{t("goal_hint")}</Hero>
           <div style={{fontSize:13,color:C.muted,marginBottom:24}}>{t("ai_trainer_hint")}</div>
           <div style={{display:"flex",flexDirection:"column",gap:10,flex:1}}>
@@ -4901,6 +4949,20 @@ function MenuScreen({user,onNav,activeWorkout=false}){
   const tgId=user?.telegram_id;
   const [home,setHome]=useState(()=>_cachedHome(tgId));
   const [failed,setFailed]=useState(false);
+  // Вода и её норма — из дневника: сервер их уже отдаёт
+  const [water,setWaterSt]=useState(null);
+  useEffect(()=>{
+    if(!tgId)return;
+    fetch(`${API}/nutrition/${tgId}`).then(r=>r.json()).then(d=>setWaterSt({
+      g:(d.today_logs||[]).find(l=>l.meal_type==="water")?.kcal||0,goal:d.water_norm_glasses||8})).catch(()=>{});
+  },[tgId]);
+  function addWater(){
+    if(!water)return;
+    const g=water.g+1;haptic.select();setWaterSt({...water,g});
+    fetch(`${API}/nutrition/${tgId}/water`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({glasses:g})})
+      .then(r=>{if(!r.ok)throw 0;}).catch(()=>setWaterSt(w=>w&&w.g===g?{...w,g:g-1}:w));
+  }
+  const [prog]=usePrograms(tgId);
 
   useEffect(()=>{
     if(!tgId)return;
@@ -4966,10 +5028,6 @@ function MenuScreen({user,onNav,activeWorkout=false}){
     recommendation:t("home_k_suggest"),
   }[card?.state]||"";
 
-  // Точек столько, сколько стоит цель. Цель не задана — показываем по факту сделанного.
-  const dotsTotal=week.target||Math.max(week.done||0,3);
-  const dots=Array.from({length:dotsTotal},(_,i)=>i<(week.done||0));
-
   return <div style={{padding:"16px 16px 100px"}}>
     <h1 style={SR_ONLY}>GymBot</h1>
 
@@ -4978,32 +5036,38 @@ function MenuScreen({user,onNav,activeWorkout=false}){
         {(u.first_name||"?").trim().charAt(0).toUpperCase()}
       </div>
       <div style={{minWidth:0}}>
-        <div style={{fontSize:15,color:C.text}}>
-          {greetText?`${greetText}, ${(u.first_name||"").split(" ")[0].toUpperCase()}`:(u.first_name||t("onb_atlet"))}
+        <div style={{fontSize:17,fontWeight:600,color:C.text}}>
+          {greetText?`${greetText.charAt(0)+greetText.slice(1).toLowerCase()}, ${(u.first_name||"").split(" ")[0]}`:(u.first_name||t("onb_atlet"))}
         </div>
         <div style={{fontSize:12,color:C.muted}}>
           {u.goal?getGoalLabel(u.goal):""}
           {u.goal&&u.streak>0?" · ":""}
-          {u.streak>0?`🔥 ${u.streak} ${t("home_days_streak")}`:""}
+          {u.streak>0?`${u.streak} ${t("home_days_streak")}`:""}
         </div>
         <span style={SR_ONLY}>{t("a11y_profile")}</span>
       </div>
-      <div aria-hidden="true" style={{marginLeft:"auto",width:34,height:34,borderRadius:"50%",background:C.card,border:`0.5px solid ${C.border}`,display:"flex",alignItems:"center",justifyContent:"center",fontSize:15,color:C.muted,flexShrink:0}}>⚙</div>
+      <div aria-hidden="true" style={{marginLeft:"auto",width:34,height:34,borderRadius:"50%",background:C.card,border:`0.5px solid ${C.border}`,display:"flex",alignItems:"center",justifyContent:"center",flexShrink:0}}><Icon name="gear" size={19} color="#B8B8B8"/></div>
     </div>
 
-    <div style={{display:"flex",alignItems:"center",gap:10,marginBottom:18}}>
-      <div aria-hidden="true" style={{display:"flex",gap:4}}>
-        {dots.map((f,i)=><span key={i} style={{width:7,height:7,borderRadius:"50%",background:f?C.accent:"#3A3A3A"}}/>)}
-      </div>
-      <span style={{fontSize:13,color:C.muted}}>
-        {week.target?`${week.done} ${t("home_of")} ${week.target} ${t("home_this_week")}`:`${week.done} ${t("home_this_week")}`}
+    <div style={{marginBottom:14}}>
+      <div style={{fontSize:13,color:C.muted,marginBottom:8}}>
+        {week.target?`${week.done} ${t("home_of")} ${week.target} ${t("home_this_week")}`:`${week.done||0} ${t("home_this_week")}`}
         {week.sport_count>0?` · ${t("home_sport")} ${week.sport_count}`:""}
-      </span>
+      </div>
+      <div style={{display:"flex",gap:6}}>
+        {[t("prog_pn"),t("prog_vt"),t("prog_sr"),t("prog_cht"),t("prog_pt"),t("prog_sb"),t("prog_vs")].map((wd,i)=>{
+          const d=(week.days||[])[i]||{};const on=d.gym||d.sport;
+          return <div key={i} aria-label={`${wd}${on?" ✓":""}`} style={{flex:1,height:34,borderRadius:8,display:"flex",alignItems:"center",justifyContent:"center",
+            background:on?"rgba(200,255,0,0.16)":C.card,border:`${d.is_today?1.5:0.5}px solid ${d.is_today?"#FFFFFF":on?"rgba(200,255,0,0.5)":C.border}`}}>
+            {on?<Icon name={d.gym?"gym":"run"} size={17}/>:<span style={{fontSize:12,color:d.is_today?C.text:C.muted}}>{wd}</span>}
+          </div>;
+        })}
+      </div>
     </div>
 
-    {card&&<Card accent style={{marginBottom:20}}>
+    {card&&<Card accent style={{marginBottom:12}}>
       {kicker&&<div style={{fontSize:13,color:C.muted,marginBottom:6}}>{kicker}</div>}
-      <div style={{fontSize:20,fontWeight:600,color:C.text,marginBottom:8}}>{card.title}</div>
+      <div style={{fontSize:24,lineHeight:1.2,fontWeight:700,color:C.text,marginBottom:6}}>{card.title}</div>
       <div style={{fontSize:14,color:C.text,opacity:0.8,lineHeight:1.6,marginBottom:14}}>{card.description}</div>
       <Btn accent full onClick={cardAction}>{card.cta}</Btn>
       {card.state==="resume"&&<Btn full onClick={()=>{
@@ -5030,58 +5094,34 @@ function MenuScreen({user,onNav,activeWorkout=false}){
       </div>
     </Card>}
 
-    <div style={{display:"flex",justifyContent:"space-between",paddingBottom:14,borderBottom:`0.5px solid ${C.border}`,marginBottom:14}}>
-      <div {...pressable(()=>onNav("nutrition"))} style={{cursor:"pointer",padding:"2px 4px"}}>
-        <div style={{fontSize:13,color:C.muted,marginBottom:3}}>{t("home_food")}</div>
-        <div style={{fontSize:17,color:C.text}}>{st.kcal_eaten||0} <span style={{fontSize:13,color:C.muted}}>/ {st.kcal_goal}</span></div>
-      </div>
-      {/* Тап по расходу показывает, откуда он взялся — историю за день,
-          а не экран записи нового занятия, как было раньше */}
-      <div {...pressable(()=>onNav("my_workouts"))} style={{cursor:"pointer",padding:"2px 4px"}}>
-        <div style={{fontSize:13,color:C.muted,marginBottom:3}}>{t("home_burned")}</div>
-        <div style={{fontSize:17,color:(st.kcal_burned||0)>=(st.burn_goal||400)?C.accent:C.text}}>
-          {st.kcal_burned||0} <span style={{fontSize:13,color:C.muted}}>/ {st.burn_goal}</span>
-        </div>
-      </div>
-      <div {...pressable(()=>onNav((st.days_since_checkin===null||st.days_since_checkin>=7)?"checkin":"measurements"))} style={{cursor:"pointer",padding:"2px 4px"}}>
-        <div style={{fontSize:13,color:C.muted,marginBottom:3}}>{t("home_weight")}</div>
-        <div style={{fontSize:17,color:C.text}}>{st.weight?st.weight:"—"} <span style={{fontSize:13,color:C.muted}}>{t("home_kg")}</span></div>
-        {(st.days_since_checkin===null||st.days_since_checkin>=7)&&
-          <div style={{fontSize:11,color:C.accent,marginTop:3}}>{t("home_checkin_due")}</div>}
-      </div>
+    {/* Любая активность — рядом с советом тренера, а не в глубине «Сервисов» */}
+    <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:12}}>
+      {[{icon:"run",label:t("v2_log_sport"),s:"sport_log"},{icon:"cal",label:t("v2_plan"),s:"plan_workout"}].map(x=>
+        <button key={x.s} onClick={()=>onNav(x.s)} style={{minHeight:48,padding:"6px 10px",borderRadius:12,background:C.card,border:`0.5px solid ${C.border}`,color:C.text,fontSize:14,fontFamily:"inherit",cursor:"pointer",display:"flex",alignItems:"center",justifyContent:"center",gap:8}}>
+          <Icon name={x.icon} size={19} color="#B8B8B8"/>{x.label}</button>)}
     </div>
 
-    <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8}}>
-      {[
-        {icon:"📷",label:t("home_photo_food"),s:"food_vision"},
-        {icon:"💬",label:t("home_ask_coach"),s:"tab_ai"},
-        {icon:"📅",label:t("menu_plan"),s:"plan_workout"},
-        {icon:"⊞",label:t("home_services"),s:"more"},
-      ].map(it=><Card key={it.s} onClick={()=>onNav(it.s)} pad="13px 14px">
-        <div style={{display:"flex",alignItems:"center",gap:9}}>
-          <span aria-hidden="true" style={{fontSize:17}}>{it.icon}</span>
-          <span style={{fontSize:14,color:C.text}}>{it.label}</span>
-        </div>
-      </Card>)}
+    <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:12}}>
+      <DayTile icon="food" color="#FFA25E" label={t("home_food")} value={st.kcal_eaten||null} unit={`/ ${st.kcal_goal||""}`} sub={t("v2_food_ask")}
+        pct={st.kcal_goal?100*(st.kcal_eaten||0)/st.kcal_goal:0} onOpen={()=>onNav("nutrition")} onAdd={()=>onNav("food_vision")} addIcon="camera" addLabel={t("home_photo_food")}/>
+      <DayTile icon="drop" color="#4DB8FF" label={t("v2_water")} value={water?water.g:"…"} unit={water?`/ ${water.goal} ${t("v2_glasses")}`:""}
+        pct={water?100*water.g/water.goal:0} onOpen={()=>onNav("nutrition")} onAdd={addWater} addLabel={`${t("v2_add")}: ${t("v2_water")}`}/>
+      <DayTile icon="bolt" label={t("v2_active")} value={st.kcal_burned||null} unit={`/ ${st.burn_goal||400} ${t("kcal_short")}`} sub={t("v2_active_none")}
+        pct={100*(st.kcal_burned||0)/(st.burn_goal||400)} onOpen={()=>onNav("my_workouts")} onAdd={()=>onNav("sport_log")} addLabel={t("v2_log_sport")}/>
+      {(()=>{const due=st.days_since_checkin===null||st.days_since_checkin===undefined||st.days_since_checkin>=7;const go=()=>onNav(due?"checkin":"measurements");
+        return <DayTile icon="scale" color="#C9B6FF" label={t("home_weight")} value={st.weight||null} unit={t("home_kg")} sub={(x=>x.charAt(0).toUpperCase()+x.slice(1))(due?t("home_checkin_due"):t("menu_measurements"))}
+          onOpen={go} onAdd={go} addIcon="edit" addLabel={due?t("home_checkin_due"):t("menu_measurements")}/>;})()}
     </div>
-    <ProgramHomeCard tgId={tgId} onNav={onNav}/>
-    <Card onClick={()=>onNav("social")} pad="13px 14px" style={{marginTop:8}}>
-      <div style={{display:"flex",alignItems:"center",gap:9}}>
-        <span aria-hidden="true" style={{fontSize:17}}>👥</span>
-        <span style={{fontSize:14,color:C.text}}>{t("soc_menu")}</span>
-        <span aria-hidden="true" style={{marginLeft:"auto",color:C.muted,fontSize:16}}>›</span>
-      </div>
-    </Card>
-    {prem?.visible&&<Card accent onClick={()=>onNav("premium")} pad="13px 14px" style={{marginTop:8}}>
-      <div style={{display:"flex",alignItems:"center",gap:9}}>
-        <Icon name="star" size={18} fill="currentColor"/>
-        <span style={{fontSize:14,color:C.text,fontWeight:600}}>{t("premium_menu")}</span>
-        <span style={{marginLeft:"auto",fontSize:12,color:C.accent,fontFamily:"monospace",textAlign:"right"}}>
-          {prem.active?(prem.until?fmtDay(prem.until):"✓"):t("premium_nudge_ai").replace("{n}",prem.perks?.ai_premium)}
-        </span>
-      </div>
-    </Card>}
 
+    <div style={LISTCARD}>
+      <ListRow first icon="coach" label={t("v2_ask")} onClick={()=>onNav("tab_ai")}/>
+      {prog&&(prog.active&&!prog.active.finished
+        ?<ListRow icon="list" label={prog.active.title} sub={t("prog_next").replace("{day}",prog.active.next_day_title||"")} right={`${prog.active.done}/${prog.active.total}`} onClick={()=>onNav("programs")}/>
+        :<ListRow icon="list" label={t("prog_menu")} onClick={()=>onNav("programs")}/>)}
+      <ListRow icon="people" label={t("soc_menu")} onClick={()=>onNav("social")}/>
+      {prem?.visible&&<ListRow accent icon="star" label={t("premium_menu")} sub={prem.active?"":t("premium_nudge_ai").replace("{n}",prem.perks?.ai_premium)} right={prem.active&&prem.until?fmtDay(prem.until):""} onClick={()=>onNav("premium")}/>}
+      <ListRow icon="grid" label={t("home_services")} onClick={()=>onNav("more")}/>
+    </div>
   </div>;
 }
 
@@ -5089,35 +5129,36 @@ function MoreScreen({user,onNav,onBack}){
   const [prem]=usePremium(user?.telegram_id);
   const [hs,addHome]=useHomeScreen();
   const groups=[
-    {title:t("more_profile"),items:[
-      {label:t("wn_menu"),icon:"✨",s:"whats_new"},
-      ...(homeScreenAddable(hs)?[{label:t("hs_menu"),icon:"📲",s:"home_screen",act:addHome}]:[]),
-      {label:t("more_training_prefs"),icon:"⚙",s:"training_prefs"},
-      {label:t("menu_goals"),icon:"🎯",s:"goals"},
-      {label:t("menu_gamification"),icon:"🏆",s:"gamification"},
-      {label:t("more_achievements"),icon:"🎖",s:"achievements"},
-      {label:t("more_leaderboard"),icon:"📊",s:"leaderboard"},
-      {label:t("soc_menu"),icon:"👥",s:"social"},
-      {label:t("menu_referral"),icon:"🎁",s:"referral"},
-      {label:t("menu_language"),icon:"🌐",s:"language"},
-      {label:t("menu_support"),icon:"?",s:"support"},
-      {label:t("terms_menu"),icon:"§",s:"terms"},
+    {title:t("v2_g_track"),items:[
+      {label:t("menu_checkin"),icon:"check",s:"checkin"},
+      {label:t("menu_measurements"),icon:"tape",s:"measurements"},
+      {label:t("menu_supplements"),icon:"pill",s:"supplements"},
+      {label:t("menu_food_guide"),icon:"leaf",s:"food_guide"},
     ]},
-    {title:t("more_training"),items:[
-      {label:t("prog_menu"),icon:"📋",s:"programs"},
-      {label:t("str_menu"),icon:"⚡",s:"strength"},
-      {label:t("menu_plan"),icon:"📅",s:"plan_workout"},
-      {label:t("menu_rest_timer"),icon:"⏱",s:"rest_timer"},
-      {label:t("menu_sport"),icon:"⚽",s:"sport_log"},
+    {title:t("v2_g_move"),items:[
+      {label:t("menu_sport"),icon:"run",s:"sport_log"},
+      {label:t("menu_plan"),icon:"cal",s:"plan_workout"},
+      {label:t("prog_menu"),icon:"list",s:"programs"},
+      {label:t("v2_catalog"),icon:"gym",s:"tab_catalog"},
+      {label:t("str_menu"),icon:"bolt",s:"strength"},
+      {label:t("menu_rest_timer"),icon:"timer",s:"rest_timer"},
+      {label:t("more_training_prefs"),icon:"gear",s:"training_prefs"},
     ]},
-    {title:t("more_health"),items:[
-      {label:t("menu_checkin"),icon:"✓",s:"checkin"},
-      {label:t("menu_measurements"),icon:"○",s:"measurements"},
-      {label:t("menu_reminders"),icon:"🔔",s:"reminders"},
+    {title:t("v2_g_people"),items:[
+      {label:t("soc_menu"),icon:"people",s:"social"},
+      {label:t("menu_goals"),icon:"target",s:"goals"},
+      {label:t("menu_gamification"),icon:"cup",s:"gamification"},
+      {label:t("more_achievements"),icon:"medal",s:"achievements"},
+      {label:t("more_leaderboard"),icon:"bars",s:"leaderboard"},
+      {label:t("menu_referral"),icon:"gift",s:"referral"},
     ]},
-    {title:t("more_catalog"),items:[
-      {label:t("menu_food_guide"),icon:"🥗",s:"food_guide"},
-      {label:t("menu_supplements"),icon:"◆",s:"supplements"},
+    {title:t("v2_g_app"),items:[
+      {label:t("menu_reminders"),icon:"bell",s:"reminders"},
+      {label:t("menu_language"),icon:"globe",s:"language"},
+      ...(homeScreenAddable(hs)?[{label:t("hs_menu"),icon:"phone",s:"home_screen",act:addHome}]:[]),
+      {label:t("wn_menu"),icon:"news",s:"whats_new"},
+      {label:t("menu_support"),icon:"help",s:"support"},
+      {label:t("terms_menu"),icon:"doc",s:"terms"},
     ]},
   ];
   return <div style={{padding:"16px 16px 100px"}}>
@@ -5137,7 +5178,7 @@ function MoreScreen({user,onNav,onBack}){
       <div style={{display:"flex",alignItems:"center",gap:11}}>
         <Icon name="star" size={18} fill="currentColor" style={{width:20}}/>
         <span style={{fontSize:14,color:C.text,fontWeight:600}}>{t("premium_menu")}</span>
-        <span style={{marginLeft:"auto",fontSize:11,color:C.accent,fontFamily:"monospace"}}>
+        <span style={{marginLeft:"auto",fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
           {prem.active?(prem.until?fmtDay(prem.until):"✓"):""}
         </span>
         <span style={{color:C.muted,fontSize:16}}>›</span>
@@ -5145,14 +5186,11 @@ function MoreScreen({user,onNav,onBack}){
     </Card>}
     {groups.map((g,gi)=><div key={gi} style={{marginBottom:18}}>
       <Kicker>{g.title}</Kicker>
-      <div style={{display:"flex",flexDirection:"column",gap:6,marginTop:8}}>
-        {g.items.map(it=><Card key={it.s} onClick={()=>it.act?it.act():onNav(it.s)} pad="12px 14px">
-          <div style={{display:"flex",alignItems:"center",gap:11}}>
-            <span aria-hidden="true" style={{fontSize:16,width:20,textAlign:"center"}}>{it.icon}</span>
-            <span style={{fontSize:14,color:C.text}}>{it.label}</span>
-            <span aria-hidden="true" style={{marginLeft:"auto",color:C.muted,fontSize:16}}>›</span>
-          </div>
-        </Card>)}
+      <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginTop:8}}>
+        {g.items.map(it=><div key={it.s} {...pressable(()=>it.act?it.act():onNav(it.s))} style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:12,minHeight:52,padding:"8px 10px",display:"flex",alignItems:"center",gap:8,cursor:"pointer",boxSizing:"border-box"}}>
+          <Icon name={it.icon} size={20} color="#B8B8B8"/>
+          <span style={{fontSize:it.label.split(" ").some(w=>w.length>12)?12.5:14,lineHeight:1.25,color:C.text,minWidth:0,overflowWrap:"anywhere"}}>{it.label}</span>
+        </div>)}
       </div>
     </div>)}
   </div>;
@@ -5356,17 +5394,17 @@ function UserSupplementsBlock({tgId}){
       <Kicker>{t("supps_label")}</Kicker>
       <button onClick={()=>setAdding(!adding)} aria-expanded={adding} aria-label={adding?t("a11y_close"):undefined}
         style={{background:"none",border:`0.5px solid ${C.accent}`,borderRadius:6,padding:"3px 10px",
-          color:C.accent,fontSize:11,cursor:"pointer",fontFamily:"monospace"}}>
+          color:C.accent,fontSize:12,cursor:"pointer",fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
         {adding?"✕":t("usup_dobavit")}
       </button>
     </div>
     {supps===null?<Loader text={t("loading")}/>:supps.length===0&&!adding?
-      <div style={{color:C.muted,fontSize:12,fontFamily:"monospace",padding:"8px 0"}}>{t("not_specified2")}</div>:
+      <div style={{color:C.muted,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",padding:"8px 0"}}>{t("not_specified2")}</div>:
       <div style={{display:"flex",flexWrap:"wrap",gap:6,marginBottom:adding?12:0}}>
         {supps.map(s=><div key={s.id} style={{display:"flex",alignItems:"center",gap:6,
           background:C.card,border:`0.5px solid ${C.border}`,borderRadius:20,padding:"5px 10px"}}>
           <span style={{fontSize:12,color:C.text}}>{tSport(s)||s.name}</span>
-          {s.dose&&<span style={{fontSize:10,color:C.muted}}>{s.dose}</span>}
+          {s.dose&&<span style={{fontSize:12,color:C.muted}}>{s.dose}</span>}
           <button onClick={()=>remove(s.id)} aria-label={`${t("a11y_delete")}: ${tSport(s)||s.name}`}
             style={{background:"none",border:"none",color:C.danger,cursor:"pointer",fontSize:12,padding:0,lineHeight:1}}>✕</button>
         </div>)}
@@ -5451,13 +5489,13 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
     <BackBtn onBack={onBack}/>
     <Kicker>{t("my_profile")}</Kicker>
     <Hero>{user.first_name||t("onb_atlet")}</Hero>
-    {user.username&&<div style={{color:C.muted,fontSize:13,marginTop:4,fontFamily:"monospace"}}>@{user.username}</div>}
+    {user.username&&<div style={{color:C.muted,fontSize:13,marginTop:4,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>@{user.username}</div>}
     <div style={{height:16}}/>
-    {saved&&<div role="status" style={{background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontFamily:"monospace",fontSize:12,color:C.success}}>{t("status_saved")}</div>}
+    {saved&&<div role="status" style={{background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.success}}>{t("status_saved")}</div>}
     {!editing?<>
       <Card style={{marginBottom:12}}>
         {rows.map((r,i)=><div key={i} style={{display:"flex",justifyContent:"space-between",padding:"8px 0",borderBottom:i<rows.length-1?`0.5px solid ${C.border}`:"none"}}>
-          <span style={{fontSize:13,color:C.muted,fontFamily:"monospace"}}>{r.l}</span>
+          <span style={{fontSize:13,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{r.l}</span>
           <span style={{fontSize:13,color:C.text,fontWeight:500}}>{r.v}</span>
         </div>)}
       </Card>
@@ -5474,12 +5512,12 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
     </>:<>
       <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:16}}>
         {[{label:t("field_age_y"),key:"age",placeholder:"45"},{label:t("field_weight_kg"),key:"weight",placeholder:"86"},{label:t("field_height_cm"),key:"height",placeholder:"186"}].map(f=><Card key={f.key}>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{f.label.toUpperCase()}</div>
-          <input type="number" value={form[f.key]} onChange={e=>setForm(p=>({...p,[f.key]:e.target.value}))} placeholder={f.placeholder} aria-label={f.label} style={{background:"none",border:"none",color:C.accent,fontSize:22,fontFamily:"monospace",fontWeight:700,width:"100%",outline:"none"}}/>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{f.label.toUpperCase()}</div>
+          <input type="number" value={form[f.key]} onChange={e=>setForm(p=>({...p,[f.key]:e.target.value}))} placeholder={f.placeholder} aria-label={f.label} style={{background:"none",border:"none",color:C.accent,fontSize:22,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",outline:"none"}}/>
         </Card>)}
-        <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("gender_label")}</div><Sel value={form.gender} label={t("gender_label")} onChange={v=>setForm(p=>({...p,gender:v}))} options={[{value:"male",label:t("gender_male")},{value:"female",label:t("gender_female")}]}/></Card>
-        <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("level_section")}</div><Sel value={form.fitness_level} label={t("level_section")} onChange={v=>setForm(p=>({...p,fitness_level:v}))} options={[{value:"beginner",label:t("lvl_novichok")},{value:"intermediate",label:t("level_intermediate")},{value:"advanced",label:t("level_advanced")}]}/></Card>
-        <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("goal_section")}</div><Sel value={form.desired_result} label={t("goal_section")} onChange={v=>setForm(p=>({...p,desired_result:v}))} options={[{value:"lose_weight",label:t("goal_lose")},{value:"gain_muscle",label:t("goal_muscle")},{value:"gain_strength",label:t("goal_strength")},{value:"improve_endurance",label:t("goal_endurance")},{value:"stay_healthy",label:t("goal_health")}]}/></Card>
+        <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("gender_label")}</div><Sel value={form.gender} label={t("gender_label")} onChange={v=>setForm(p=>({...p,gender:v}))} options={[{value:"male",label:t("gender_male")},{value:"female",label:t("gender_female")}]}/></Card>
+        <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("level_section")}</div><Sel value={form.fitness_level} label={t("level_section")} onChange={v=>setForm(p=>({...p,fitness_level:v}))} options={[{value:"beginner",label:t("lvl_novichok")},{value:"intermediate",label:t("level_intermediate")},{value:"advanced",label:t("level_advanced")}]}/></Card>
+        <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("goal_section")}</div><Sel value={form.desired_result} label={t("goal_section")} onChange={v=>setForm(p=>({...p,desired_result:v}))} options={[{value:"lose_weight",label:t("goal_lose")},{value:"gain_muscle",label:t("goal_muscle")},{value:"gain_strength",label:t("goal_strength")},{value:"improve_endurance",label:t("goal_endurance")},{value:"stay_healthy",label:t("goal_health")}]}/></Card>
         <Card style={{marginBottom:12}}>
           <Kicker style={{marginBottom:10}}>{t("ai_style_label")}</Kicker>
             <div style={{display:"flex",flexDirection:"column",gap:8}}>
@@ -5497,7 +5535,7 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
                     <span aria-hidden="true" style={{fontSize:20}}>{t.icon}</span>
                     <div style={{flex:1}}>
                       <div style={{fontSize:13,fontWeight:600,color:isSelected?C.accent:C.text}}>{t.label}</div>
-                      <div style={{fontSize:11,color:C.muted}}>{t.desc}</div>
+                      <div style={{fontSize:12,color:C.muted}}>{t.desc}</div>
                     </div>
                     {isSelected&&<span style={{color:C.accent,fontSize:16}}>✓</span>}
                   </div>
@@ -5507,14 +5545,14 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
         </Card>
         {noHealth?<Card><div style={{fontSize:12,color:C.muted,lineHeight:1.5}}>{t("health_consent_needed")}</div></Card>:<>
         <Card>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:10}}>{t("med_label")}</div>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:10}}>{t("med_label")}</div>
           <CheckboxGroup options={MEDICAL_OPTIONS} selected={form.medical_conditions} onChange={v=>setForm(p=>({...p,medical_conditions:v}))}/>
-          {form.medical_conditions.length===0&&<div style={{fontSize:11,color:C.muted,marginTop:8,fontFamily:"monospace"}}>{t("no_conditions2")}</div>}
+          {form.medical_conditions.length===0&&<div style={{fontSize:12,color:C.muted,marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("no_conditions2")}</div>}
         </Card>
         <Card>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:10}}>{t("allergy_section")}</div>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:10}}>{t("allergy_section")}</div>
           <CheckboxGroup options={ALLERGY_OPTIONS} selected={form.allergies} onChange={v=>setForm(p=>({...p,allergies:v}))}/>
-          {form.allergies.length===0&&<div style={{fontSize:11,color:C.muted,marginTop:8,fontFamily:"monospace"}}>{t("no_allergies2")}</div>}
+          {form.allergies.length===0&&<div style={{fontSize:12,color:C.muted,marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("no_allergies2")}</div>}
         </Card></>}
       </div>
       <div style={{display:"flex",gap:10}}>
@@ -5538,7 +5576,7 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
               <span style={{fontSize:14,color:given?C.accent:C.muted,marginTop:1}}>{given?"✓":"—"}</span>
               <div style={{minWidth:0,flex:1}}>
                 <div style={{fontSize:13,color:C.text,lineHeight:1.4}}>{t(it.label)}</div>
-                <div style={{fontSize:11,color:C.muted,marginTop:3}}>
+                <div style={{fontSize:12,color:C.muted,marginTop:3}}>
                   {given?new Date(given).toLocaleString():t("consent_not_given")}
                 </div>
               </div>
@@ -5563,7 +5601,7 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
                 border:`0.5px solid ${C.accent}`,borderRadius:6,padding:"3px 10px"}}>
                 {t("consent_give")}
               </button>}
-              {given&&it.req&&<span style={{fontSize:11,color:C.muted,flexShrink:0,marginTop:3}}>{t("consent_req_note")}</span>}
+              {given&&it.req&&<span style={{fontSize:12,color:C.muted,flexShrink:0,marginTop:3}}>{t("consent_req_note")}</span>}
             </div>
           </Card>;
         })}
@@ -5587,7 +5625,7 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
             <div style={{fontSize:14,color:C.text}}>
               {user.rest_notify?t("rest_notify_on"):t("rest_notify_off")}
             </div>
-            <div style={{fontSize:11,color:C.muted,marginTop:4,lineHeight:1.45}}>{t("rest_notify_hint")}</div>
+            <div style={{fontSize:12,color:C.muted,marginTop:4,lineHeight:1.45}}>{t("rest_notify_hint")}</div>
           </div>
           <div aria-hidden="true" style={{flexShrink:0,width:44,height:26,borderRadius:13,padding:2,
             background:user.rest_notify?C.accent:"#3A3A3A",transition:"background .15s"}}>
@@ -5608,7 +5646,7 @@ function ProfileScreen({user,tgId,onBack,onUserUpdated,onNav}){
             display:"flex",alignItems:"center",justifyContent:"center",fontSize:20}}>📲</div>
           <div style={{flex:1,minWidth:0}}>
             <div style={{fontSize:14,color:C.text}}>{hs==="added"?t("hs_added"):t("hs_add")}</div>
-            <div style={{fontSize:11,color:C.muted,marginTop:4,lineHeight:1.45}}>{hs==="added"?t("hs_added_hint"):tg?.platform==="ios"?t("hs_add_hint_ios"):t("hs_add_hint")}</div>
+            <div style={{fontSize:12,color:C.muted,marginTop:4,lineHeight:1.45}}>{hs==="added"?t("hs_added_hint"):tg?.platform==="ios"?t("hs_add_hint_ios"):t("hs_add_hint")}</div>
           </div>
           {hs==="added"
             ?<span aria-hidden="true" style={{flexShrink:0,color:C.accent,fontSize:18}}>✓</span>
@@ -5719,9 +5757,9 @@ function SportEditModal({session,tgId,onClose,onSaved,onDeleted}){
   const sheetRef=useRef(null);
   useDialogFocus(sheetRef,onClose);
   return(
-    <div style={{position:"fixed",top:0,left:0,right:0,bottom:0,background:"rgba(0,0,0,0.7)",
+    <div className="gb-fade" style={{position:"fixed",top:0,left:0,right:0,bottom:0,background:"rgba(0,0,0,0.7)",
       zIndex:300,display:"flex",alignItems:"flex-end",padding:"0"}}>
-      <div ref={sheetRef} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="sport-edit-title"
+      <div ref={sheetRef} className="gb-sheet" tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="sport-edit-title"
         style={{background:C.surface,borderRadius:"16px 16px 0 0",padding:"20px 16px 40px",
         width:"100%",border:`0.5px solid ${C.border}`,outline:"none"}}>
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:16}}>
@@ -5737,7 +5775,7 @@ function SportEditModal({session,tgId,onClose,onSaved,onDeleted}){
                 style={{padding:"6px 14px",borderRadius:8,fontSize:12,cursor:"pointer",
                   background:duration===String(d)?C.accent:C.card,
                   border:`0.5px solid ${duration===String(d)?C.accent:C.border}`,
-                  color:duration===String(d)?C.bg:C.text,fontFamily:"monospace"}}>
+                  color:duration===String(d)?C.bg:C.text,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
                 {d}
               </button>
             ))}
@@ -5752,7 +5790,7 @@ function SportEditModal({session,tgId,onClose,onSaved,onDeleted}){
           <div style={{display:"flex",gap:8,marginTop:6}}>
             {[{v:"low",l:t("intensity_low")},{v:"medium",l:t("intensity_medium")},{v:"high",l:t("intensity_high")}].map(i=>(
               <button key={i.v} onClick={()=>setIntensity(i.v)} aria-pressed={intensity===i.v}
-                style={{flex:1,padding:"8px 4px",borderRadius:8,fontSize:11,cursor:"pointer",
+                style={{flex:1,padding:"8px 4px",borderRadius:8,fontSize:12,cursor:"pointer",
                   background:intensity===i.v?C.accent:C.card,
                   border:`0.5px solid ${intensity===i.v?C.accent:C.border}`,
                   color:intensity===i.v?C.bg:C.text}}>
@@ -5830,7 +5868,7 @@ function AddCustomExerciseInline({tgId,muscleGroups,onAdded}){
     <button onClick={()=>setOpen(true)}
       style={{width:"100%",marginTop:8,marginBottom:4,background:"none",
         border:`0.5px dashed ${C.border}`,borderRadius:10,padding:"10px 16px",
-        color:C.muted,fontSize:12,cursor:"pointer",fontFamily:"monospace",letterSpacing:1}}>
+        color:C.muted,fontSize:12,cursor:"pointer",fontFamily:"inherit",fontVariantNumeric:"tabular-nums",letterSpacing:1}}>
       {t("ui_dobavit_svoe_uprazhnenie")}
     </button>
   );
@@ -5866,7 +5904,7 @@ function AddCustomExerciseInline({tgId,muscleGroups,onAdded}){
           style={{background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,
             padding:"8px 10px",color:C.text,fontSize:12,outline:"none",textAlign:"center"}}/>
       </div>
-      {err&&<div role="alert" style={{color:C.danger,fontSize:12,fontFamily:"monospace",marginBottom:6}}>{err}</div>}
+      {err&&<div role="alert" style={{color:C.danger,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>{err}</div>}
       <div style={{display:"flex",gap:8}}>
         <Btn full onClick={()=>setOpen(false)} style={{flex:1}}>{t("cancel_btn2")}</Btn>
         <Btn accent full onClick={save} disabled={saving||!f.name.trim()} style={{flex:2}}>
@@ -5882,7 +5920,7 @@ function AddCustomExerciseInline({tgId,muscleGroups,onAdded}){
 const groupTile=on=>({minWidth:0,padding:"6px 2px",borderRadius:12,cursor:"pointer",
   background:on?C.accent:C.card,border:`0.5px solid ${on?C.accent:C.border}`,color:on?C.bg:C.text,
   display:"flex",flexDirection:"column",alignItems:"center",gap:4});
-const groupTileLabel={maxWidth:"100%",fontSize:10,lineHeight:1.15,textAlign:"center",overflowWrap:"anywhere"};
+const groupTileLabel={maxWidth:"100%",fontSize:12,lineHeight:1.15,textAlign:"center",overflowWrap:"anywhere"};
 function AddExerciseDuringWorkout({allExercises,muscleGroups,tgId,onAdd}){
   const [open,setOpen]=useState(false);
   const [search,setSearch]=useState("");
@@ -5897,8 +5935,8 @@ function AddExerciseDuringWorkout({allExercises,muscleGroups,tgId,onAdd}){
   if(!open)return(
     <button onClick={()=>setOpen(true)}
       style={{width:"100%",marginTop:4,background:"none",border:`0.5px dashed ${C.border}`,
-        borderRadius:8,padding:"8px",color:C.muted,fontSize:11,cursor:"pointer",
-        fontFamily:"monospace",letterSpacing:1}}>
+        borderRadius:8,padding:"8px",color:C.muted,fontSize:12,cursor:"pointer",
+        fontFamily:"inherit",fontVariantNumeric:"tabular-nums",letterSpacing:1}}>
       {t("add_exercise")}
     </button>
   );
@@ -5942,7 +5980,7 @@ function AddExerciseDuringWorkout({allExercises,muscleGroups,tgId,onAdd}){
               display:"flex",justifyContent:"space-between",alignItems:"center"}}>
             <div>
               <div style={{fontWeight:600}}>{tField(ex,"name")}</div>
-              <div style={{fontSize:10,color:C.muted}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:13,height:13,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
+              <div style={{fontSize:12,color:C.muted}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:13,height:13,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
             </div>
             <span style={{color:C.accent,fontSize:16,flexShrink:0}}>+</span>
           </button>
@@ -5977,32 +6015,32 @@ function PlateauBlock({tgId}){
       {open&&<div style={{marginTop:12,paddingTop:12,borderTop:`0.5px solid ${C.border}`}}>
         {!data?<Loader text={t("plateau_analiz")}/>:
          !data.has_plateau?(
-           <div style={{color:C.success,fontFamily:"monospace",fontSize:12,textAlign:"center",padding:"8px 0"}}>
+           <div style={{color:C.success,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,textAlign:"center",padding:"8px 0"}}>
              ✅ {t("plateau_none")}
            </div>
          ):(
            <div>
              {data.weight_plateau&&<div style={{marginBottom:10}}>
-               <div style={{fontSize:12,color:C.warn,fontFamily:"monospace",marginBottom:4}}>
+               <div style={{fontSize:12,color:C.warn,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>
                  ⚠️ {t("plateau_weight")}
                </div>
-               <div style={{fontSize:11,color:C.muted}}>
+               <div style={{fontSize:12,color:C.muted}}>
                  {t("ui_izmenenie_za_3_nedeli")} {data.weight_change > 0 ? "+" : ""}{data.weight_change} {t("home_kg")}
                </div>
              </div>}
              {data.stagnant_exercises?.length>0&&<div>
-               <div style={{fontSize:12,color:C.warn,fontFamily:"monospace",marginBottom:6}}>
+               <div style={{fontSize:12,color:C.warn,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>
                  ⚠️ {t("plateau_exercise")}:
                </div>
                {data.stagnant_exercises.map((ex,i)=>(
                  <div key={i} style={{padding:"6px 0",borderBottom:`0.5px solid ${C.border}`,fontSize:12}}>
                    <div style={{color:C.text}}>{tField(ex,"name")}</div>
-                   <div style={{color:C.muted,fontSize:11}}>
+                   <div style={{color:C.muted,fontSize:12}}>
                      {ex.min_weight}–{ex.max_weight} {t("home_kg")} · {ex.sessions} {t("prog_trenirovok").toLowerCase()}
                    </div>
                  </div>
                ))}
-               <div style={{marginTop:10,fontSize:11,color:C.muted}}>
+               <div style={{marginTop:10,fontSize:12,color:C.muted}}>
                  {t("ui_poprobuy_smenit_uprazhnenie_il")}
                </div>
              </div>}
@@ -6058,7 +6096,7 @@ function AddCustomProductForm({onAdded}){
     <button onClick={()=>setOpen(true)}
       style={{width:"100%",marginTop:8,background:"none",border:`0.5px dashed ${C.border}`,
         borderRadius:10,padding:"12px 16px",color:C.muted,fontSize:13,cursor:"pointer",
-        fontFamily:"monospace",letterSpacing:1}}>
+        fontFamily:"inherit",fontVariantNumeric:"tabular-nums",letterSpacing:1}}>
       {t("ui_dobavit_svoy_produkt")}
     </button>
   );
@@ -6080,7 +6118,7 @@ function AddCustomProductForm({onAdded}){
         ))}
       </div>
       <Sel value={f.category} onChange={v=>setF(p=>({...p,category:v}))} options={CATS.map(c=>({value:c.v,label:c.l}))}/>
-      {err&&<div style={{color:C.danger,fontSize:12,fontFamily:"monospace",marginTop:6}}>{err}</div>}
+      {err&&<div style={{color:C.danger,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6}}>{err}</div>}
       <div style={{display:"flex",gap:8,marginTop:10}}>
         <Btn full onClick={()=>setOpen(false)} style={{flex:1}}>{t("cancel_btn2")}</Btn>
         <Btn accent full onClick={save} disabled={saving||!f.name.trim()||!f.calories} style={{flex:2}}>
@@ -6147,7 +6185,7 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
     <div style={{height:12}}/>
     <div style={{display:"flex",gap:0,marginBottom:16,border:`0.5px solid ${C.border}`,borderRadius:10,overflow:"hidden"}}>
       {[{id:"planned",label:t("planned_tab")},{id:"sport",label:t("sport_tab")},{id:"history",label:t("archive_tab")}].map(t=>(
-        <button key={t.id} onClick={()=>setActiveTab(t.id)} aria-pressed={activeTab===t.id} style={{flex:1,padding:"10px 4px",background:activeTab===t.id?C.accent:C.card,border:"none",color:activeTab===t.id?C.bg:C.muted,fontFamily:"monospace",fontSize:10,fontWeight:700,cursor:"pointer",letterSpacing:0.5}}>
+        <button key={t.id} onClick={()=>setActiveTab(t.id)} aria-pressed={activeTab===t.id} style={{flex:1,padding:"10px 4px",background:activeTab===t.id?C.accent:C.card,border:"none",color:activeTab===t.id?C.bg:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,fontWeight:700,cursor:"pointer",letterSpacing:0.5}}>
           {t.label}
         </button>
       ))}
@@ -6157,11 +6195,12 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
         <span style={{fontSize:24}}>▶</span>
         <div style={{flex:1}}>
           <div style={{fontWeight:700,fontSize:14,color:C.accent}}>{t("continue_workout3")}</div>
-          <div style={{fontSize:11,color:C.muted,marginTop:2}}>{t("unfinished")}</div>
+          <div style={{fontSize:12,color:C.muted,marginTop:2}}>{t("unfinished")}</div>
         </div>
         <span style={{color:C.accent}}>→</span>
       </div>
     </Card>}
+    <div style={{...LISTCARD,marginBottom:12}}><ListRow first icon="search" label={t("v2_catalog")} onClick={()=>onNav("tab_catalog")}/></div>
     {activeTab!=="sport"&&!hasResumableActiveWorkout()&&<Btn accent full onClick={()=>onNav("active_workout")} style={{marginBottom:16}}>{t("start_workout")}</Btn>}
 
     {activeTab==="history"&&(
@@ -6174,7 +6213,7 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
             const exs=(w.exercises||[]).map(x=>tField(x,"name")||trEx(x.name)).filter(Boolean);
             const shown=exs.slice(0,ARCHIVE_EX_SHOWN), more=Math.max(w.exercises_count||0,exs.length)-shown.length;
             const label=shown[0]||t("workout_type");
-            const linkSt={background:"none",border:"none",padding:0,font:"inherit",fontSize:11,fontFamily:"monospace",cursor:"pointer"};
+            const linkSt={background:"none",border:"none",padding:0,font:"inherit",fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"};
             return <Card key={w.id} role={false} onClick={()=>onNav("workout_detail",{workoutId:w.id})}>
             <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",gap:12}}>
               <div style={{minWidth:0,flex:1}}>
@@ -6186,11 +6225,11 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
                   </div>
                   :<div style={{fontWeight:600,fontSize:15,color:C.text}}>{t("workout_type")}</div>}
               </div>
-              <div style={{textAlign:"right",flexShrink:0}}><Mono>{w.sets_count||0}</Mono><span style={{fontSize:11,color:C.muted}}> {t("sets_short2")}</span></div>
+              <div style={{textAlign:"right",flexShrink:0}}><Mono>{w.sets_count||0}</Mono><span style={{fontSize:12,color:C.muted}}> {t("sets_short2")}</span></div>
             </div>
             <div style={{borderTop:`0.5px solid ${C.border}`,marginTop:10,paddingTop:10,display:"flex",gap:20}}>
-              <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("tonnage_section")}</div><Mono>{Math.round((w.total_volume||0)/1000*10)/10}</Mono><span style={{fontSize:11,color:C.muted}}> {t("u_t")}</span></div>
-              <div><div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("status_section")}</div><span style={{fontSize:12,fontFamily:"monospace",color:w.status==="finished"?C.success:w.status==="active"?C.warn:C.muted}}>{w.status==="finished"?t("wh_zavershena"):w.status==="active"?t("wh_ne_zavershena"):w.status||"—"}</span></div>
+              <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("tonnage_section")}</div><Mono>{Math.round((w.total_volume||0)/1000*10)/10}</Mono><span style={{fontSize:12,color:C.muted}}> {t("u_t")}</span></div>
+              <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("status_section")}</div><span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:w.status==="finished"?C.success:w.status==="active"?C.warn:C.muted}}>{w.status==="finished"?t("wh_zavershena"):w.status==="active"?t("wh_ne_zavershena"):w.status||"—"}</span></div>
             </div>
             <div style={{display:"flex",gap:20,marginTop:8}}>
               <button type="button" onClick={e=>{e.stopPropagation();onNav("workout_detail",{workoutId:w.id});}} aria-label={`${t("open_plan")} ${label}`}
@@ -6217,21 +6256,21 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
                 <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
                   <div style={{flex:1}}>
                     <div style={{fontWeight:600,fontSize:15,color:C.text}}>{s.sport_label}</div>
-                    <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:2}}>{fmtDate(s.session_date)}</div>
+                    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:2}}>{fmtDate(s.session_date)}</div>
                   </div>
                   <div style={{display:"flex",gap:6,alignItems:"center"}}>
-                    <button type="button" onClick={e=>{e.stopPropagation();setEditSport(s);}} style={{background:"none",border:"none",padding:0,font:"inherit",fontSize:10,color:C.accent,fontFamily:"monospace",cursor:"pointer"}}>{t("edit_arrow")}</button>
+                    <button type="button" onClick={e=>{e.stopPropagation();setEditSport(s);}} style={{background:"none",border:"none",padding:0,font:"inherit",fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("edit_arrow")}</button>
                     <button onClick={e=>{e.stopPropagation();delSport(s.id);}} disabled={deleting===s.id} aria-label={`${t("a11y_delete")}: ${s.sport_label}`}
-                      style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"3px 8px",color:C.danger,fontSize:11,cursor:"pointer",flexShrink:0}}>
+                      style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"3px 8px",color:C.danger,fontSize:12,cursor:"pointer",flexShrink:0}}>
                       {deleting===s.id?"...":"✕"}
                     </button>
                   </div>
                 </div>
                 <div style={{borderTop:`0.5px solid ${C.border}`,marginTop:8,paddingTop:8,display:"flex",gap:16,flexWrap:"wrap"}}>
-                  <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("time_label2")}</div><Mono size={13}>{s.duration_min} {t("home_min")}</Mono></div>
-                  <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("sport_intensity")}</div><span style={{fontSize:12,fontFamily:"monospace",color:intensityColor[s.intensity]||C.muted}}>{intensityLabel[s.intensity]||s.intensity}</span></div>
-                  {s.calories_burned>0&&<div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("calories_section")}</div><Mono size={13}>{s.calories_burned} {t("kcal_unit")}</Mono></div>}
-                  {s.score&&<div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("score_section")}</div><Mono size={13}>{s.score}</Mono></div>}
+                  <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("time_label2")}</div><Mono size={13}>{s.duration_min} {t("home_min")}</Mono></div>
+                  <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("sport_intensity")}</div><span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:intensityColor[s.intensity]||C.muted}}>{intensityLabel[s.intensity]||s.intensity}</span></div>
+                  {s.calories_burned>0&&<div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("calories_section")}</div><Mono size={13}>{s.calories_burned} {t("kcal_unit")}</Mono></div>}
+                  {s.score&&<div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("score_section")}</div><Mono size={13}>{s.score}</Mono></div>}
                 </div>
                 {s.notes&&<div style={{fontSize:12,color:C.muted,marginTop:6}}>{s.notes}</div>}
               </Card>
@@ -6241,7 +6280,7 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
                {past.map(s=>(<Card key={s.id} style={{opacity:0.6,cursor:"pointer",marginBottom:8}} onClick={()=>setEditSport(s)}>
                  <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
                    <div><div style={{fontWeight:600,fontSize:13,color:C.muted}}>{s.sport_label}</div>
-                     <div style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{fmtDate(s.session_date)}</div></div>
+                     <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{fmtDate(s.session_date)}</div></div>
                    <Mono size={12} color={C.muted}>{s.duration_min} {t("home_min")}</Mono>
                  </div></Card>))}
              </>}
@@ -6265,15 +6304,15 @@ function WorkoutHistoryScreen({workouts,onNav,tgId,refreshToken=0,initialTab=nul
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
             <div style={{flex:1}}>
               <div style={{fontWeight:600,fontSize:14,color:C.text}}>{pw.title}</div>
-              <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginTop:3}}>{fmtDt(pw.planned_datetime)}</div>
+              <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:3}}>{fmtDt(pw.planned_datetime)}</div>
             </div>
             <div style={{display:"flex",gap:8,alignItems:"center"}}>
-              <span style={{fontSize:11,fontFamily:"monospace",color:statusColor[pw.status]||C.muted}}>{pw.status?.toUpperCase()}</span>
-              <button onClick={e=>{e.stopPropagation();delPlanned(pw.id);}} disabled={deleting===pw.id} aria-label={`${t("a11y_delete")}: ${pw.title}`} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"3px 8px",color:C.danger,fontSize:11,cursor:"pointer"}}>{deleting===pw.id?"...":"✗"}</button>
+              <span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:statusColor[pw.status]||C.muted}}>{pw.status?.toUpperCase()}</span>
+              <button onClick={e=>{e.stopPropagation();delPlanned(pw.id);}} disabled={deleting===pw.id} aria-label={`${t("a11y_delete")}: ${pw.title}`} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"3px 8px",color:C.danger,fontSize:12,cursor:"pointer"}}>{deleting===pw.id?"...":"✗"}</button>
             </div>
           </div>
           <button type="button" onClick={e=>{e.stopPropagation();onNav("planned_detail",{pwId:pw.id});}} aria-label={`${t("open_plan")} ${pw.title}`}
-            style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",marginTop:8,fontSize:11,color:C.accent,fontFamily:"monospace",cursor:"pointer"}}>{t("open_plan")}</button>
+            style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",marginTop:8,fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("open_plan")}</button>
         </Card>)}
         <Btn full onClick={()=>onNav("plan_workout")} style={{marginTop:8}}>{t("add_plan2")}</Btn>
         {planned.archive?.length>0&&<>
@@ -6317,7 +6356,7 @@ function WorkoutDetailScreen({workoutId,tgId,onBack,exercises=[],repeat=false,on
     <Hero style={{fontSize:20}}>{t("failed_load2")}</Hero>
     <div style={{height:16}}/>
     <Card danger>
-      <div style={{fontSize:13,color:C.danger,fontFamily:"monospace",lineHeight:1.6}}>
+      <div style={{fontSize:13,color:C.danger,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",lineHeight:1.6}}>
         {t("ui_trenirovka_ne_naydena_ili")}<br/>
         {t("ui_poprobuy_otkryt_cherez_telegra")}
       </div>
@@ -6358,9 +6397,9 @@ function WorkoutDetailScreen({workoutId,tgId,onBack,exercises=[],repeat=false,on
     <Kicker>{dateStr}</Kicker>
     <Hero>{t("workout_sets")}</Hero>
     <div style={{height:12}}/>
-    {isActive&&<div style={{background:"#FFB80022",border:`0.5px solid ${C.warn}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontSize:12,color:C.warn,fontFamily:"monospace"}}>{t("workout_still_active")}</div>}
+    {isActive&&<div style={{background:"#FFB80022",border:`0.5px solid ${C.warn}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontSize:12,color:C.warn,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("workout_still_active")}</div>}
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:8,marginBottom:16}}>
-      {[{l:t("sets_label"),v:totalSets},{l:t("tonnage_label2"),v:`${Math.round((data.total_volume||0)/1000*10)/10} ${t("u_t")}`},{l:t("status_label"),v:data.status==="finished"?"✓":data.status||"—"}].map((s,i)=><Card key={i} style={{textAlign:"center"}}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{s.l}</div><Mono size={14}>{s.v}</Mono></Card>)}
+      {[{l:t("sets_label"),v:totalSets},{l:t("tonnage_label2"),v:`${Math.round((data.total_volume||0)/1000*10)/10} ${t("u_t")}`},{l:t("status_label"),v:data.status==="finished"?"✓":data.status||"—"}].map((s,i)=><Card key={i} style={{textAlign:"center"}}><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{s.l}</div><Mono size={14}>{s.v}</Mono></Card>)}
     </div>
     {canRepeat&&<div style={{display:"flex",gap:8,marginBottom:12}}>
       <Btn accent onClick={startRepeat} style={{flex:1}}>{t("pw_repeat_now")}</Btn>
@@ -6373,10 +6412,10 @@ function WorkoutDetailScreen({workoutId,tgId,onBack,exercises=[],repeat=false,on
     {data.exercises?.map((ex,i)=><Card key={i} style={{marginBottom:10}}>
       <div style={{fontWeight:700,fontSize:15,color:C.text,marginBottom:10}}>{i+1}. {trEx(tField(ex,"name"))}</div>
       <div style={{display:"grid",gridTemplateColumns:"auto 1fr 1fr 1fr",gap:"4px 12px",alignItems:"center"}}>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("wd_ph")}</div>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("weight_label2")}</div>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("reps_short2")}</div>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>RPE</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("wd_ph")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("weight_label2")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("reps_short2")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>RPE</div>
         {ex.sets.map((s,si)=>(
           <Fragment key={`set-${si}`}>
             <Mono size={13}>{s.set_number}</Mono>
@@ -6497,7 +6536,7 @@ function ExerciseMediaCard({ex,onOpen}){
   const showPhoto=!!ex.photo_url&&!failed;
   if(!showPhoto&&!hasVideo&&!hasText)return null;
   const label=(
-    <span style={{display:"inline-flex",alignItems:"center",gap:6,fontSize:11,fontWeight:700,letterSpacing:1,fontFamily:"monospace",color:C.accent}}>
+    <span style={{display:"inline-flex",alignItems:"center",gap:6,fontSize:12,fontWeight:700,letterSpacing:1,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.accent}}>
       <span aria-hidden="true">{hasVideo?"▶":"ⓘ"}</span>{t("technique_label")}
     </span>
   );
@@ -6554,8 +6593,8 @@ function ExerciseInfoSheet({ex,onClose}){
   if(!ex)return null;
   const desc=tField(full,"description"), tech=tField(full,"technique");
   return(
-    <div onClick={onClose} style={{position:"fixed",inset:0,zIndex:150,background:"rgba(0,0,0,0.6)",display:"flex",alignItems:"flex-end",justifyContent:"center"}}>
-      <div role="dialog" aria-modal="true" aria-labelledby="ex-sheet-title" onClick={e=>e.stopPropagation()}
+    <div onClick={onClose} className="gb-fade" style={{position:"fixed",inset:0,zIndex:150,background:"rgba(0,0,0,0.6)",display:"flex",alignItems:"flex-end",justifyContent:"center"}}>
+      <div className="gb-sheet" role="dialog" aria-modal="true" aria-labelledby="ex-sheet-title" onClick={e=>e.stopPropagation()}
         style={{width:"100%",maxWidth:560,maxHeight:"88vh",overflowY:"auto",WebkitOverflowScrolling:"touch",background:C.surface,borderRadius:"18px 18px 0 0",borderTop:`0.5px solid ${C.border}`,padding:"8px 16px calc(20px + var(--gb-bottom, 0px))",boxSizing:"border-box"}}>
         <div aria-hidden="true" style={{width:36,height:4,borderRadius:2,background:C.border,margin:"0 auto 10px"}}/>
         <div style={{display:"flex",alignItems:"flex-start",gap:10,marginBottom:12}}>
@@ -7134,7 +7173,7 @@ ${exList}
         <div aria-hidden="true" style={{fontSize:60}}>🏆</div>
         <Hero style={{textAlign:"center",marginTop:16}}>{t("workout_done")}</Hero>
         <div style={{color:C.muted,fontSize:14,marginTop:8}}>{t("great_work")}</div>
-        <div style={{marginTop:8,fontFamily:"monospace",color:C.accent,fontSize:20}}>{workoutDurationMin()} {t("minutes_label")}</div>
+        <div style={{marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.accent,fontSize:20}}>{workoutDurationMin()} {t("minutes_label")}</div>
       </div>
 
       {/* Спрашиваем один раз и только после настоящей тренировки: предлагать
@@ -7159,11 +7198,11 @@ ${exList}
           <div style={{fontSize:36,marginBottom:4}}>{r.emoji}</div>
           <div style={{fontSize:16,fontWeight:700,color:C.text,marginBottom:4}}>{r.name}!</div>
           <div style={{fontSize:12,color:C.muted,marginBottom:4}}>{r.desc}</div>
-          <div style={{fontSize:13,color:C.accent,fontFamily:"monospace"}}>+{r.pts} {t("aw_ballov_za_seriyu")}</div>
+          <div style={{fontSize:13,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>+{r.pts} {t("aw_ballov_za_seriyu")}</div>
         </Card>
       ))}
       {streakInfo&&!(streakInfo.new_streak_rewards?.length>0)&&streakInfo.streak_days>1&&(
-        <div style={{textAlign:"center",marginBottom:16,fontFamily:"monospace",fontSize:13,color:C.muted}}>
+        <div style={{textAlign:"center",marginBottom:16,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:13,color:C.muted}}>
           {t("ui_seriya")} {streakInfo.streak_days} {streakInfo.streak_days<5?t("aw_dnya"):t("aw_dney")} {t("streak_podryad").toLowerCase()}
         </div>
       )}
@@ -7174,7 +7213,7 @@ ${exList}
           {l:t("exercises_label"),v:selExs.length},
           {l:t("sets_label"),v:Object.values(sets).reduce((s,a)=>s+a.length,0)},
           {l:t("minutes_label"),v:workoutDurationMin()},
-        ].map((s,i)=><Card key={i} style={{textAlign:"center"}}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{s.l}</div><Mono size={18}>{s.v}</Mono></Card>)}
+        ].map((s,i)=><Card key={i} style={{textAlign:"center"}}><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{s.l}</div><Mono size={18}>{s.v}</Mono></Card>)}
       </div>
 
       {/* Поделиться — только настоящей тренировкой: пустую сервер удалил */}
@@ -7191,7 +7230,7 @@ ${exList}
         <Card accent style={{marginBottom:16}}>
           <Kicker>{t("ai_trainer_title")}</Kicker>
           <div style={{textAlign:"center",padding:"12px 0"}}>
-            <div style={{color:C.accent,fontFamily:"monospace",fontSize:12,letterSpacing:2}}>{t("analyzing")}</div>
+            <div style={{color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2}}>{t("analyzing")}</div>
             <div style={{color:C.muted,fontSize:24,marginTop:8}}>◌</div>
           </div>
         </Card>
@@ -7259,12 +7298,12 @@ ${exList}
           <div key={g.id} {...pressable(()=>{setSelGroups(new Set([g.id]));setStep(STEP.SG);})}
             style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:12,padding:"14px 6px",textAlign:"center",cursor:"pointer",display:"flex",flexDirection:"column",alignItems:"center",gap:6}}>
             {g.icon_url?<img src={g.icon_url} alt="" style={{width:28,height:28,objectFit:"cover",borderRadius:6}}/>:<div style={{fontSize:24}}>{g.emoji}</div>}
-            <div style={{fontSize:9,fontFamily:"monospace",fontWeight:700,color:C.text,lineHeight:1.2}}>{(tField(g,"name")).toUpperCase()}</div>
+            <div style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,color:C.text,lineHeight:1.2}}>{(tField(g,"name")).toUpperCase()}</div>
           </div>
         ))}
       </div>
       <Card onClick={()=>{setSelGroups(new Set());setStep(STEP.SE);}} style={{marginBottom:12,cursor:"pointer",padding:"12px 16px",textAlign:"center"}}>
-        <span style={{color:C.accent,fontSize:13,fontFamily:"monospace",fontWeight:700}}>{t("show_all_exercises")} →</span>
+        <span style={{color:C.accent,fontSize:13,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700}}>{t("show_all_exercises")} →</span>
       </Card>
       {!showSports?(
         <Card onClick={()=>setShowSports(true)} style={{cursor:"pointer",padding:"20px 16px"}}>
@@ -7304,7 +7343,7 @@ ${exList}
             </button>
           ))}
         </div>
-        <div style={{marginTop:12,fontSize:11,color:C.muted,fontFamily:"monospace"}}>
+        <div style={{marginTop:12,fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
           {t("ui_polnaya_zapis_v_razdele")}
         </div>
       </Card>
@@ -7323,15 +7362,15 @@ ${exList}
           return(
             <div key={g.id} {...pressable(()=>{setSelGroups(prev=>{const n=new Set(prev);if(n.has(g.id))n.delete(g.id);else n.add(g.id);return n;}); setExSearch("");})} aria-pressed={sel}
               style={{position:"relative",background:sel?C.accent:C.card,border:`0.5px solid ${sel?C.accent:C.border}`,borderRadius:12,padding:"14px 6px",textAlign:"center",cursor:"pointer",display:"flex",flexDirection:"column",alignItems:"center",gap:6}}>
-              {sel&&<span aria-hidden="true" style={{position:"absolute",top:6,right:6,width:16,height:16,borderRadius:4,background:C.bg,color:C.accent,fontSize:11,fontWeight:900,display:"flex",alignItems:"center",justifyContent:"center"}}>✓</span>}
+              {sel&&<span aria-hidden="true" style={{position:"absolute",top:6,right:6,width:16,height:16,borderRadius:4,background:C.bg,color:C.accent,fontSize:12,fontWeight:900,display:"flex",alignItems:"center",justifyContent:"center"}}>✓</span>}
               {g.icon_url?<img src={g.icon_url} alt="" style={{width:32,height:32,objectFit:"cover",borderRadius:6}}/>:<div style={{fontSize:26}}>{g.emoji}</div>}
-              <div style={{fontSize:10,fontFamily:"monospace",fontWeight:700,color:sel?C.bg:C.text,lineHeight:1.2}}>{(tField(g,"name")).toUpperCase()}</div>
+              <div style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,color:sel?C.bg:C.text,lineHeight:1.2}}>{(tField(g,"name")).toUpperCase()}</div>
             </div>
           );
         })}
       </div>
       {selGroups.size>0&&(
-        <div style={{marginBottom:12,fontFamily:"monospace",fontSize:11,color:C.accent}}>
+        <div style={{marginBottom:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.accent}}>
           {t("ui_vybrano_grupp")} {selGroups.size} · {(muscleGroups||[]).filter(g=>selGroups.has(g.id)).map(g=>g.emoji+(tField(g,"name"))).join(", ")}
         </div>
       )}
@@ -7353,7 +7392,7 @@ ${exList}
       <div style={{padding:"16px 16px 100px"}}>
         <BackBtn onBack={stepBack}/>
         <Kicker>{t("step_2_4b")}</Kicker><Hero>{t("exercises_section")}</Hero>
-        <input value={exSearch} onChange={e=>setExSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"monospace",outline:"none",boxSizing:"border-box",marginTop:12,marginBottom:12}}/>
+        <input value={exSearch} onChange={e=>setExSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none",boxSizing:"border-box",marginTop:12,marginBottom:12}}/>
         {selExs.length>0&&(
           <div style={{marginBottom:12}}>
             <Kicker>{t("aw_vybrano")}{selExs.length})</Kicker>
@@ -7362,7 +7401,7 @@ ${exList}
             </div>
           </div>
         )}
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{filteredEx.length}  {t("exercises_label")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{filteredEx.length}  {t("exercises_label")}</div>
         <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>
           {filteredEx.slice(0,50).map(ex=>{
             const sel=selExs.find(e=>e.id===ex.id);
@@ -7409,7 +7448,7 @@ ${exList}
           <Kicker>{t("ready_wk_kicker")}</Kicker>
           <Mono size={12} color={C.muted}>{selExs.length}</Mono>
         </div>
-        <div style={{fontSize:11,color:C.muted,marginTop:2}}>{programDay!=null?t("ready_wk_program"):t("ready_wk_hint")}</div>
+        <div style={{fontSize:12,color:C.muted,marginTop:2}}>{programDay!=null?t("ready_wk_program"):t("ready_wk_hint")}</div>
         <div style={{display:"flex",flexDirection:"column",gap:5,marginTop:10}}>
           {selExs.map((ex,i)=>(
             <div key={ex.id} style={{display:"flex",gap:8,alignItems:"center"}}>
@@ -7418,7 +7457,7 @@ ${exList}
             </div>
           ))}
         </div>
-        <button onClick={()=>setStep(STEP.SE)} style={{marginTop:12,width:"100%",background:"none",border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px 10px",color:C.muted,fontSize:12,cursor:"pointer",fontFamily:"monospace"}}>
+        <button onClick={()=>setStep(STEP.SE)} style={{marginTop:12,width:"100%",background:"none",border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px 10px",color:C.muted,fontSize:12,cursor:"pointer",fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
           {t("ready_wk_change")}
         </button>
       </Card>}
@@ -7442,7 +7481,7 @@ ${exList}
       <BackBtn onBack={stepBack}/>
       <Kicker>{t("step_4_4b")}</Kicker><Hero>{t("order_section")}</Hero>
       <div style={{fontSize:13,color:C.muted,marginTop:8,marginBottom:16}}>{t("order_hint")}</div>
-      {warmup&&<Card accent style={{marginBottom:12}}><div style={{fontSize:12,color:C.accent,fontFamily:"monospace",marginBottom:4}}>{t("warmup_badge3")}</div><div style={{fontWeight:600,color:C.text}}>{warmup.name}</div></Card>}
+      {warmup&&<Card accent style={{marginBottom:12}}><div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{t("warmup_badge3")}</div><div style={{fontWeight:600,color:C.text}}>{warmup.name}</div></Card>}
       <div style={{display:"flex",flexDirection:"column",gap:8,marginBottom:16}}>
         {selExs.map((ex,i)=>(
           <Card key={ex.id}>
@@ -7450,13 +7489,13 @@ ${exList}
               <Mono color={C.accent} size={20}>{i+1}</Mono>
               <div style={{flex:1}}>
                 <div style={{fontWeight:600,fontSize:14,color:C.text}}>{tField(ex,"name")}</div>
-                <div style={{fontSize:11,color:C.muted}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
+                <div style={{fontSize:12,color:C.muted}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
               </div>
               <div style={{display:"flex",gap:4,alignItems:"center"}}>
                 <button onClick={()=>setReplaceIdx(i)} aria-label={t("a11y_replace").replace("{name}",tField(ex,"name"))} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:4,color:C.muted,width:28,height:26,cursor:"pointer",fontSize:12}}>↔</button>
                 <div style={{display:"flex",flexDirection:"column",gap:2}}>
-                  <button onClick={()=>moveEx(i,-1)} disabled={i===0} aria-label={t("a11y_move_up").replace("{name}",tField(ex,"name"))} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:3,color:C.muted,width:28,height:22,cursor:"pointer",fontSize:11}}>↑</button>
-                  <button onClick={()=>moveEx(i,1)} disabled={i===selExs.length-1} aria-label={t("a11y_move_down").replace("{name}",tField(ex,"name"))} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:3,color:C.muted,width:28,height:22,cursor:"pointer",fontSize:11}}>↓</button>
+                  <button onClick={()=>moveEx(i,-1)} disabled={i===0} aria-label={t("a11y_move_up").replace("{name}",tField(ex,"name"))} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:3,color:C.muted,width:28,height:22,cursor:"pointer",fontSize:12}}>↑</button>
+                  <button onClick={()=>moveEx(i,1)} disabled={i===selExs.length-1} aria-label={t("a11y_move_down").replace("{name}",tField(ex,"name"))} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:3,color:C.muted,width:28,height:22,cursor:"pointer",fontSize:12}}>↓</button>
                 </div>
               </div>
             </div>
@@ -7473,14 +7512,14 @@ ${exList}
       <div style={{padding:"16px 16px 100px"}}>
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:16}}>
           <Kicker>{t("warmup_badge3")}</Kicker>
-          <button onClick={finish} disabled={finishing} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:8,padding:"5px 10px",color:C.danger,fontSize:11,fontFamily:"monospace",cursor:"pointer",opacity:finishing?0.6:1}}>{finishing?t("aw_sohranyaem"):t("finish_workout")}</button>
+          <button onClick={finish} disabled={finishing} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:8,padding:"5px 10px",color:C.danger,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer",opacity:finishing?0.6:1}}>{finishing?t("aw_sohranyaem"):t("finish_workout")}</button>
         </div>
         {warmup.photo_url&&<img src={warmup.photo_url} alt="" style={{width:"100%",borderRadius:12,marginBottom:12,maxHeight:180,objectFit:"cover"}} onError={e=>e.target.style.display="none"}/>}
         <Hero style={{fontSize:20,marginBottom:4}}>{warmup.name}</Hero>
         <div style={{fontSize:13,color:C.muted,marginBottom:20}}>{t("warmup_exec_hint")}</div>
         <Card accent style={{marginBottom:16,padding:"16px",textAlign:"center"}}>
-          <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("warmup_rec_time")}</div>
-          <div style={{fontSize:32,fontFamily:"monospace",fontWeight:700,color:C.accent}}>{t("rest_5_10")}</div>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("warmup_rec_time")}</div>
+          <div style={{fontSize:32,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,color:C.accent}}>{t("rest_5_10")}</div>
         </Card>
         <Btn accent full onClick={()=>setWarmupDone(true)} style={{marginBottom:10}}>{t("warmup_done2")}</Btn>
         <Btn full onClick={()=>setWarmupDone(true)}>{t("skip_warmup2")}</Btn>
@@ -7517,10 +7556,10 @@ ${exList}
       <div style={{padding:"16px 16px 100px"}}>
         {/* Хедер */}
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:8}}>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
             {ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:16,height:16,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:4}}/>:ex.group_emoji+" "}{tGroup(ex)?.toUpperCase()}
           </div>
-          <button onClick={finish} disabled={finishing} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:8,padding:"5px 10px",color:C.danger,fontSize:11,fontFamily:"monospace",cursor:"pointer",opacity:finishing?0.6:1}}>
+          <button onClick={finish} disabled={finishing} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:8,padding:"5px 10px",color:C.danger,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer",opacity:finishing?0.6:1}}>
             {finishing?t("aw_sohranyaem"):t("finish_workout")}
           </button>
         </div>
@@ -7548,7 +7587,7 @@ ${exList}
                       setLgReplaceMode(false);
                     }}
                     style={{flexShrink:0,background:C.accent,border:"none",borderRadius:8,
-                      padding:"6px 10px",color:C.bg,fontSize:11,fontWeight:700,cursor:"pointer"}}>
+                      padding:"6px 10px",color:C.bg,fontSize:12,fontWeight:700,cursor:"pointer"}}>
                     {t("ui_zamenit")}
                   </button>
                 }
@@ -7557,13 +7596,9 @@ ${exList}
           </div>
         ):(
           <>
-            <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start",marginBottom:4}}>
+            <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:10,marginBottom:12}}>
               <Hero style={{fontSize:22,flex:1}}>{tField(ex,"name")}</Hero>
-              <button onClick={()=>setLgReplaceMode(true)} style={{background:"rgba(200,255,0,0.15)",border:`0.5px solid ${C.accent}`,borderRadius:8,padding:"6px 12px",color:C.accent,fontSize:12,fontWeight:600,cursor:"pointer",flexShrink:0,marginLeft:8,fontFamily:"monospace"}}>{t("do_replace2")}</button>
-            </div>
-            <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginBottom:12}}>
-              {t("ui_podhod")} {setNum} / {totalSets}
-              {doneSets.length>0&&<span style={{color:C.success,marginLeft:8}}>✓ {doneSets.length} {t("reps_done")}</span>}
+              <button onClick={()=>setLgReplaceMode(true)} style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:10,minHeight:44,padding:"0 12px",color:C.text,fontSize:14,fontFamily:"inherit",cursor:"pointer",flexShrink:0,display:"flex",alignItems:"center",gap:6}}><Icon name="swap" size={18} color="#B8B8B8"/>{t("v2_replace")}</button>
             </div>
           </>
         )}
@@ -7578,73 +7613,55 @@ ${exList}
           </Card>
         )}
 
-        {/* Прошлый раз — прямо над полями: с ним сверяются, когда вводят цифры.
-            Подход, который сейчас по счёту, выделен — его цифры и подставлены. */}
-        {!lgReplaceMode&&lsCur?.found&&lsCur.sets?.length>0&&(
-          <div style={{display:"flex",alignItems:"baseline",flexWrap:"wrap",gap:"4px 10px",fontSize:12,fontFamily:"monospace",color:C.muted,margin:"0 2px 8px"}}>
-            <span>{t("last_time")}{lastAgo?` · ${lastAgo}`:""}</span>
-            <span>
-              {lsCur.sets.map((s,i)=>(
-                <span key={i} style={{color:i===lastIdx&&prefillFrom?C.text:C.muted,fontWeight:i===lastIdx&&prefillFrom?700:400,marginRight:8,whiteSpace:"nowrap"}}>
-                  {s.weight>0?`${s.weight}×${s.reps}`:`${s.reps} ${t("u_povt")}`}
-                </span>
-              ))}
-            </span>
+        {/* План подходов: сделанные, текущий и следующие — с цифрами прошлого раза */}
+        {!lgReplaceMode&&<>
+          <div style={{display:"flex",justifyContent:"space-between",gap:10,fontSize:14,margin:"0 2px 8px"}}>
+            <span style={{fontWeight:600,color:C.text}}>{t("v2_set_of").replace("{a}",setNum).replace("{b}",Math.max(totalSets,setNum))}</span>
+            {lsCur?.found&&lsCur.sets?.length>0&&<span style={{color:C.muted}}>{t("last_time")}{lastAgo?` · ${lastAgo}`:""}</span>}
           </div>
-        )}
+          <div style={{display:"grid",gridTemplateColumns:"repeat(4,1fr)",gap:6,marginBottom:10}}>
+            {Array.from({length:Math.max(totalSets,setNum)},(_,i)=>{
+              const d=doneSets[i], l=lsCur?.found?lsCur.sets?.[i]:null, cur=i===doneSets.length;
+              const val=x=>cType==="distance"?`${x.distance||"—"}${t("u_km")}`:cType==="time"?`${x.time||"—"}${t("u_s")}`:x.weight>0?`${x.weight}×${x.reps}`:`${x.reps} ${t("u_povt")}`;
+              return <div key={i} style={{minHeight:46,borderRadius:10,display:"flex",flexDirection:"column",alignItems:"center",justifyContent:"center",gap:1,
+                background:d?"rgba(0,204,102,0.14)":cur?"#303030":C.card,border:`1px solid ${d?"rgba(0,204,102,0.45)":cur?C.accent:C.border}`}}>
+                <span style={{fontSize:14,fontWeight:600,color:d?"#4BE08F":cur?C.text:"#A3A3A3",whiteSpace:"nowrap"}}>{d?val(d):l?val(l):i+1}</span>
+                <span style={{fontSize:12,color:d?"#4BE08F":C.muted}}>{d?"✓":l?i+1:""}</span>
+              </div>;
+            })}
+          </div>
+        </>}
 
         {/* Основной блок ввода — скрываем при режиме замены */}
         {/* Поля сжимаются вместе с экраном: на 360px ширины кнопка «−» у веса
             вылезала за край карточки — у полей была жёсткая ширина 80 и 60px. */}
         {!lgReplaceMode&&cType===null&&(
-          <Card accent style={{marginBottom:12,padding:"16px 12px"}}>
-            <div style={{display:"flex",gap:10,alignItems:"flex-end",justifyContent:"center"}}>
-
-              {/* Вес */}
-              <div style={{textAlign:"center",flex:1,minWidth:0}}>
-                <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("weight_kg")}</div>
-                <div style={{display:"flex",alignItems:"center",gap:6,justifyContent:"center"}}>
-                  <button onClick={()=>{haptic.select();setLocalSet(p=>({...p,weight:String(Math.max(0,parseFloat(p.weight||0)-2.5))}));}} aria-label={t("a11y_weight_dec")}
-                    style={{width:36,height:36,borderRadius:8,background:C.card,border:`0.5px solid ${C.border}`,color:C.muted,fontSize:16,cursor:"pointer",flexShrink:0}}>−</button>
-                  <input type="number" value={localSet.weight} onChange={e=>setLocalSet(p=>({...p,weight:e.target.value}))} placeholder="0" aria-label={t("weight_kg")}
-                    style={{background:"none",border:"none",color:C.accent,fontSize:"clamp(22px, 6.6vw, 32px)",fontFamily:"monospace",fontWeight:700,flex:1,minWidth:0,width:"100%",padding:0,outline:"none",textAlign:"center"}}/>
-                  <button onClick={()=>{haptic.select();setLocalSet(p=>({...p,weight:String(parseFloat(p.weight||0)+2.5)}));}} aria-label={t("a11y_weight_inc")}
-                    style={{width:36,height:36,borderRadius:8,background:C.card,border:`0.5px solid ${C.border}`,color:C.muted,fontSize:16,cursor:"pointer",flexShrink:0}}>+</button>
+          <Card style={{marginBottom:12,padding:"14px 12px"}}>
+            <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:14}}>
+              {[{k:"weight",l:t("weight_kg"),dec:()=>String(Math.max(0,parseFloat(localSet.weight||0)-2.5)),inc:()=>String(parseFloat(localSet.weight||0)+2.5),da:t("a11y_weight_dec"),ia:t("a11y_weight_inc")},
+                {k:"reps",l:t("reps_label"),dec:()=>String(Math.max(1,parseInt(localSet.reps||0)-1)),inc:()=>String(parseInt(localSet.reps||0)+1),da:t("a11y_reps_dec"),ia:t("a11y_reps_inc")}].map(f=>
+              <div key={f.k} style={{textAlign:"center",minWidth:0}}>
+                <div style={{fontSize:12,color:"#A3A3A3"}}>{f.l}</div>
+                <input type="number" inputMode={f.k==="reps"?"numeric":"decimal"} value={localSet[f.k]} onChange={e=>setLocalSet(p=>({...p,[f.k]:e.target.value}))} placeholder="0" aria-label={f.l}
+                  style={{background:"none",border:"none",color:C.accent,fontSize:44,lineHeight:"54px",fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",padding:0,outline:"none",textAlign:"center"}}/>
+                <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:6,marginTop:4}}>
+                  {[["minus",f.dec,f.da],["plus",f.inc,f.ia]].map(([ic,fn,al])=>
+                    <button key={ic} onClick={()=>{haptic.select();const v=fn();setLocalSet(p=>({...p,[f.k]:v}));}} aria-label={al}
+                      style={{height:48,borderRadius:10,background:"#303030",border:"none",display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer",padding:0}}><Icon name={ic} size={22} color={C.text}/></button>)}
                 </div>
-                {suggestWeight&&doneSets.length===0&&(
-                  <div style={{fontSize:11,color:C.muted,marginTop:4,fontFamily:"monospace"}}>
-                    <button onClick={()=>setLocalSet(p=>({...p,weight:String(suggestWeight)}))}
-                      style={{background:"none",border:"none",color:C.muted,cursor:"pointer",fontSize:11,fontFamily:"monospace",textDecoration:"underline"}}>
-                      → {suggestWeight} {t("home_kg")}
-                    </button>
-                  </div>
-                )}
-              </div>
-
-              <div style={{width:1,height:60,background:C.border,flexShrink:0}}/>
-
-              {/* Повторения */}
-              <div style={{textAlign:"center",flex:1,minWidth:0}}>
-                <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("reps_label")}</div>
-                <div style={{display:"flex",alignItems:"center",gap:6,justifyContent:"center"}}>
-                  <button onClick={()=>{haptic.select();setLocalSet(p=>({...p,reps:String(Math.max(1,parseInt(p.reps||0)-1))}));}} aria-label={t("a11y_reps_dec")}
-                    style={{width:36,height:36,borderRadius:8,background:C.card,border:`0.5px solid ${C.border}`,color:C.muted,fontSize:16,cursor:"pointer",flexShrink:0}}>−</button>
-                  <input type="number" inputMode="numeric" value={localSet.reps} onChange={e=>setLocalSet(p=>({...p,reps:e.target.value}))} placeholder="0" aria-label={t("reps_label")}
-                    style={{background:"none",border:"none",color:C.accent,fontSize:"clamp(22px, 6.6vw, 32px)",fontFamily:"monospace",fontWeight:700,flex:1,minWidth:0,width:"100%",padding:0,outline:"none",textAlign:"center"}}/>
-                  <button onClick={()=>{haptic.select();setLocalSet(p=>({...p,reps:String(parseInt(p.reps||0)+1)}));}} aria-label={t("a11y_reps_inc")}
-                    style={{width:36,height:36,borderRadius:8,background:C.card,border:`0.5px solid ${C.border}`,color:C.muted,fontSize:16,cursor:"pointer",flexShrink:0}}>+</button>
-                </div>
-              </div>
+              </div>)}
             </div>
+            {suggestWeight&&doneSets.length===0&&<button onClick={()=>setLocalSet(p=>({...p,weight:String(suggestWeight)}))}
+              style={{width:"100%",minHeight:44,marginTop:6,background:"none",border:"none",color:C.accent,cursor:"pointer",fontSize:14,fontFamily:"inherit"}}>+2.5 → {suggestWeight} {t("home_kg")}</button>}
           </Card>
         )}
 
         {/* Кардио: время */}
         {!lgReplaceMode&&cType==="time"&&(
           <Card accent style={{marginBottom:12,padding:"16px",textAlign:"center"}}>
-            <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_sec")}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("time_sec")}</div>
             <input type="number" value={localSet.time} onChange={e=>setLocalSet(p=>({...p,time:e.target.value}))} placeholder="0" aria-label={t("time_sec")}
-              style={{background:"none",border:"none",color:C.accent,fontSize:40,fontFamily:"monospace",fontWeight:700,width:"100%",outline:"none",textAlign:"center"}}/>
+              style={{background:"none",border:"none",color:C.accent,fontSize:40,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",outline:"none",textAlign:"center"}}/>
           </Card>
         )}
 
@@ -7653,32 +7670,18 @@ ${exList}
           <Card accent style={{marginBottom:12,padding:"16px"}}>
             <div style={{display:"flex",gap:16}}>
               <div style={{flex:1,textAlign:"center"}}>
-                <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_min_section")}</div>
+                <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("time_min_section")}</div>
                 <input type="number" value={localSet.time} onChange={e=>setLocalSet(p=>({...p,time:e.target.value}))} placeholder="0" aria-label={t("time_min_section")}
-                  style={{background:"none",border:"none",color:C.accent,fontSize:32,fontFamily:"monospace",fontWeight:700,width:"100%",outline:"none",textAlign:"center"}}/>
+                  style={{background:"none",border:"none",color:C.accent,fontSize:32,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",outline:"none",textAlign:"center"}}/>
               </div>
               <div style={{width:1,background:C.border}}/>
               <div style={{flex:1,textAlign:"center"}}>
-                <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("dist_short")}</div>
+                <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("dist_short")}</div>
                 <input type="number" step="0.1" value={localSet.distance} onChange={e=>setLocalSet(p=>({...p,distance:e.target.value}))} placeholder="0" aria-label={t("dist_short")}
-                  style={{background:"none",border:"none",color:C.accent,fontSize:32,fontFamily:"monospace",fontWeight:700,width:"100%",outline:"none",textAlign:"center"}}/>
+                  style={{background:"none",border:"none",color:C.accent,fontSize:32,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",outline:"none",textAlign:"center"}}/>
               </div>
             </div>
           </Card>
-        )}
-
-        {/* История подходов */}
-        {doneSets.length>0&&(
-          <div style={{display:"flex",gap:8,marginBottom:12,flexWrap:"wrap"}}>
-            {doneSets.map((s,i)=>(
-              <div key={i} style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"6px 10px",textAlign:"center",minWidth:60}}>
-                <div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("wd_ph")} {i+1}</div>
-                <div style={{fontSize:12,color:C.success,fontFamily:"monospace",fontWeight:700,marginTop:2}}>
-                  {cType==="distance"?`${s.distance}${t("u_km")}`:cType==="time"?`${s.time}${t("u_s")}`:`${s.weight}×${s.reps}`}
-                </div>
-              </div>
-            ))}
-          </div>
         )}
 
         {/* Главная кнопка */}
@@ -7737,7 +7740,7 @@ ${exList}
             return(
               <button key={e.id} onClick={()=>{if(!cur){haptic.select();setCurIdx(i);}}}
                 aria-label={`${i+1}. ${tField(e,"name")}${full?" ✓":""}`} aria-current={cur?"step":undefined}
-                style={{width:32,height:32,borderRadius:8,background:cur?C.accent:full?"rgba(0,204,102,0.15)":C.card,border:`0.5px solid ${cur?C.accent:(full||part)?C.success:C.border}`,color:cur?C.bg:full?C.success:C.muted,fontSize:11,fontFamily:"monospace",fontWeight:full?700:400,cursor:"pointer"}}>
+                style={{width:32,height:32,borderRadius:8,background:cur?C.accent:full?"rgba(0,204,102,0.15)":C.card,border:`0.5px solid ${cur?C.accent:(full||part)?C.success:C.border}`,color:cur?C.bg:full?C.success:C.muted,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:full?700:400,cursor:"pointer"}}>
                 {full&&!cur?"✓":i+1}
               </button>
             );
@@ -7794,11 +7797,11 @@ ${exList}
  *  с теми же упражнениями. Прошедшую выдаёт серый заголовок, а не прозрачность:
  *  с opacity текст карточки не проходил по контрасту (WCAG AA), а кнопка повтора тускнела. */
 function ArchivedPlanCard({pw,fmtDt,statusColor,onNav,style={}}){
-  const linkSt={background:"none",border:"none",padding:0,font:"inherit",fontSize:11,fontFamily:"monospace",cursor:"pointer"};
+  const linkSt={background:"none",border:"none",padding:0,font:"inherit",fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"};
   return <Card role={false} style={{marginBottom:8,...style}} onClick={()=>onNav("planned_detail",{pwId:pw.id,readOnly:true})}>
     <div style={{display:"flex",justifyContent:"space-between"}}>
-      <div><div style={{fontWeight:600,fontSize:14,color:C.muted}}>{pw.title}</div><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:2}}>{fmtDt(pw.planned_datetime)}</div></div>
-      <span style={{fontSize:11,fontFamily:"monospace",color:statusColor[pw.status]||C.muted}}>{pw.status?.toUpperCase()}</span>
+      <div><div style={{fontWeight:600,fontSize:14,color:C.muted}}>{pw.title}</div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:2}}>{fmtDt(pw.planned_datetime)}</div></div>
+      <span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:statusColor[pw.status]||C.muted}}>{pw.status?.toUpperCase()}</span>
     </div>
     <div style={{display:"flex",gap:16,marginTop:8}}>
       <button type="button" onClick={e=>{e.stopPropagation();onNav("planned_detail",{pwId:pw.id,readOnly:true});}} aria-label={`${t("open_plan")} ${pw.title}`}
@@ -7832,15 +7835,15 @@ function MyWorkoutsDetailScreen({tgId,onBack,onNav}){
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
           <div style={{flex:1}}>
             <div style={{fontWeight:600,fontSize:14,color:C.text}}>{pw.title}</div>
-            <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginTop:3}}>{fmtDt(pw.planned_datetime)}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:3}}>{fmtDt(pw.planned_datetime)}</div>
           </div>
           <div style={{display:"flex",gap:8,alignItems:"center"}}>
-            <span style={{fontSize:11,fontFamily:"monospace",color:statusColor[pw.status]||C.muted}}>{pw.status?.toUpperCase()}</span>
-            <button onClick={e=>{e.stopPropagation();del(pw.id);}} disabled={deleting===pw.id} aria-label={`${t("a11y_delete")}: ${pw.title}`} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"3px 8px",color:C.danger,fontSize:11,cursor:"pointer"}}>{deleting===pw.id?"...":"✗"}</button>
+            <span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:statusColor[pw.status]||C.muted}}>{pw.status?.toUpperCase()}</span>
+            <button onClick={e=>{e.stopPropagation();del(pw.id);}} disabled={deleting===pw.id} aria-label={`${t("a11y_delete")}: ${pw.title}`} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"3px 8px",color:C.danger,fontSize:12,cursor:"pointer"}}>{deleting===pw.id?"...":"✗"}</button>
           </div>
         </div>
         <button type="button" onClick={e=>{e.stopPropagation();onNav("planned_detail",{pwId:pw.id});}} aria-label={`${t("open_plan")} ${pw.title}`}
-          style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",marginTop:8,fontSize:11,color:C.accent,fontFamily:"monospace",cursor:"pointer"}}>{t("open_plan")}</button>
+          style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",marginTop:8,fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("open_plan")}</button>
       </Card>)}
     </div>}
     {data.archive.length>0&&<><Kicker>{t("archive_section")}</Kicker><div style={{display:"flex",flexDirection:"column",gap:8}}>
@@ -7885,8 +7888,8 @@ function RepeatWorkoutForm({tgId,kicker,title="",items,planIds=null,planNote=nul
       <div style={{fontSize:48,color:C.accent}} aria-hidden="true">📅</div>
       <Hero style={{textAlign:"center",marginTop:16}}>{t("scheduled_done")}</Hero>
       <div style={{color:C.text,marginTop:8,fontWeight:600}}>{rform.title||title}</div>
-      <div style={{color:C.accent,marginTop:4,fontFamily:"monospace"}}>{new Date(`${rform.date}T${rform.time}:00`).toLocaleString(dateLocale(),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}</div>
-      <div style={{color:C.muted,marginTop:8,fontFamily:"monospace"}}>{t("bot_1h")}</div>
+      <div style={{color:C.accent,marginTop:4,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{new Date(`${rform.date}T${rform.time}:00`).toLocaleString(dateLocale(),{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"})}</div>
+      <div style={{color:C.muted,marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("bot_1h")}</div>
       <Btn accent full onClick={onExit||onBack} style={{marginTop:32}}>{t("back")}</Btn>
     </div>
   </div>;
@@ -7897,9 +7900,9 @@ function RepeatWorkoutForm({tgId,kicker,title="",items,planIds=null,planNote=nul
     <div style={{fontSize:13,color:C.muted,marginTop:6,marginBottom:12}}>{t("pw_repeat_hint")}</div>
     <Btn accent full onClick={onStartNow} style={{marginBottom:16}}>{t("pw_repeat_now")}</Btn>
     <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:12}}>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("name_section")}</div><input value={rform.title} maxLength={200} onChange={e=>setRform(p=>({...p,title:e.target.value}))} aria-label={t("name_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="date" value={rform.date} onChange={e=>setRform(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>📅</span></div></Card>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="time" value={rform.time} onChange={e=>setRform(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>⏰</span></div></Card>
+      <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("name_section")}</div><input value={rform.title} maxLength={200} onChange={e=>setRform(p=>({...p,title:e.target.value}))} aria-label={t("name_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
+      <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="date" value={rform.date} onChange={e=>setRform(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>📅</span></div></Card>
+      <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="time" value={rform.time} onChange={e=>setRform(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span aria-hidden="true" style={{fontSize:20,flexShrink:0}}>⏰</span></div></Card>
     </div>
     <Kicker>{t("pw_uprazhneniya")}{items.length})</Kicker>
     <Card style={{marginBottom:12}}>{items.map((ex,i)=><div key={ex.id} style={{fontSize:13,color:C.text,padding:"3px 0"}}><Mono color={C.accent} size={12}>{i+1}</Mono> {ex.label}</div>)}</Card>
@@ -7971,7 +7974,7 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
     <BackBtn onBack={onBack}/><Kicker>{t("scheduled_workout")}</Kicker>
     {!editing?<>
       <Hero>{data.title||t("workout_type")}</Hero>
-      <div style={{fontSize:13,color:C.accent,fontFamily:"monospace",marginTop:6,marginBottom:16}}>📅 {dt}</div>
+      <div style={{fontSize:13,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6,marginBottom:16}}>📅 {dt}</div>
       {!readOnly&&data?.status==="scheduled"&&<>
         <Btn accent full onClick={()=>onNav&&onNav("active_workout",{
           preselectedExIds: data.exercises?.map(e=>e.id)||[],
@@ -7980,7 +7983,7 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
         })} style={{marginBottom:10}}>{t("start_workout")}</Btn>
         <Btn full onClick={()=>{setEditing(true);setEditExIds(data.exercises?.map(e=>e.id)||[]);setExSearch("");}} style={{marginBottom:16}}>{t("edit_date_plan")}</Btn>
       </>}
-      {archived&&<Card style={{marginBottom:12,background:data?.status==="completed"?"#00CC6611":"#FF444411",border:`0.5px solid ${data?.status==="completed"?C.success:C.danger}`}}><div style={{fontSize:13,color:data?.status==="completed"?C.success:C.danger,fontFamily:"monospace"}}>{data?.status==="completed"?t("pw_vypolnena"):t("pw_arhivnaya")+" · "+(data.status||"missed").toUpperCase()+(exIds.length?"":" · "+t("pw_tolko_prosmotr"))}</div></Card>}
+      {archived&&<Card style={{marginBottom:12,background:data?.status==="completed"?"#00CC6611":"#FF444411",border:`0.5px solid ${data?.status==="completed"?C.success:C.danger}`}}><div style={{fontSize:13,color:data?.status==="completed"?C.success:C.danger,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{data?.status==="completed"?t("pw_vypolnena"):t("pw_arhivnaya")+" · "+(data.status||"missed").toUpperCase()+(exIds.length?"":" · "+t("pw_tolko_prosmotr"))}</div></Card>}
       {archived&&exIds.length>0&&data?.status!=="error"&&<>
         <Btn accent full onClick={startNow} style={{marginBottom:10}}>{t("pw_repeat_now")}</Btn>
         <Btn full onClick={()=>setRepeating(true)} style={{marginBottom:16}}>{t("pw_repeat_plan")}</Btn>
@@ -7992,10 +7995,10 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
           <Mono color={C.accent} size={20}>{ex.order}</Mono>
           <div style={{flex:1}}>
             <div style={{fontWeight:600,fontSize:14,color:C.text}}>{tField(ex,"name")}</div>
-            <div style={{fontSize:11,color:C.muted,marginTop:2}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
+            <div style={{fontSize:12,color:C.muted,marginTop:2}}>{ex.group_icon_url?<img src={ex.group_icon_url} alt="" style={{width:14,height:14,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:3}}/>:ex.group_emoji+" "}{tGroup(ex)}</div>
             <div style={{display:"flex",gap:10,marginTop:6}}>
               <Tag color={DIFF_COLOR[ex.difficulty]||C.muted}>{getDiff(ex.difficulty)}</Tag>
-              <span style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{ex.sets_recommended}×{ex.reps_recommended}</span>
+              <span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{ex.sets_recommended}×{ex.reps_recommended}</span>
             </div>
             {ex.description&&<div style={{fontSize:12,color:C.muted,marginTop:6,lineHeight:1.5}}>{ex.description}</div>}
           </div>
@@ -8004,9 +8007,9 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
     </>:<>
       <Hero>{t("edit_btn")}</Hero>
       <div style={{display:"flex",flexDirection:"column",gap:10,marginTop:16,marginBottom:16}}>
-        <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("name_section")}</div><input value={form.title} onChange={e=>setForm(p=>({...p,title:e.target.value}))} aria-label={t("name_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
-        <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="date" value={form.date} onChange={e=>setForm(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:20,flexShrink:0}}>📅</span></div></Card>
-        <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="time" value={form.time} onChange={e=>setForm(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:20,flexShrink:0}}>⏰</span></div></Card>
+        <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("name_section")}</div><input value={form.title} onChange={e=>setForm(p=>({...p,title:e.target.value}))} aria-label={t("name_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
+        <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="date" value={form.date} onChange={e=>setForm(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:20,flexShrink:0}}>📅</span></div></Card>
+        <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input type="time" value={form.time} onChange={e=>setForm(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:18,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:20,flexShrink:0}}>⏰</span></div></Card>
       </div>
       <div style={{marginBottom:16}}>
         <Kicker>{t("exercises_section")}</Kicker>
@@ -8020,7 +8023,7 @@ function PlannedDetailScreen({pwId,tgId,onBack,exercises=[],muscleGroups=[],read
             const ex=(exercises||[]).find(e=>e.id===id);
             if(!ex)return null;
             return<div key={id} style={{display:"flex",alignItems:"center",gap:4,background:C.card,
-              border:`0.5px solid ${C.border}`,borderRadius:8,padding:"4px 8px",fontSize:11}}>
+              border:`0.5px solid ${C.border}`,borderRadius:8,padding:"4px 8px",fontSize:12}}>
               <span style={{color:C.text}}>{tField(ex,"name")}</span>
               <button onClick={()=>setEditExIds(p=>p.filter(i=>i!==id))} aria-label={`${t("a11y_delete")}: ${tField(ex,"name")}`}
                 style={{background:"none",border:"none",color:C.danger,cursor:"pointer",fontSize:12,padding:0}}>✕</button>
@@ -8086,7 +8089,7 @@ function PlanWorkoutScreen({tgId,exercises,muscleGroups,onBack}){
     <div style={{textAlign:"center",paddingTop:60}}>
       <div style={{fontSize:48,color:C.accent}}>📅</div>
       <Hero style={{textAlign:"center",marginTop:16}}>{t("scheduled_done")}</Hero>
-      <div style={{color:C.muted,marginTop:8,fontFamily:"monospace"}}>{t("bot_1h")}</div>
+      <div style={{color:C.muted,marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("bot_1h")}</div>
       <Btn accent full onClick={onBack} style={{marginTop:32}}>{t("back")}</Btn>
     </div>
   </div>;
@@ -8109,7 +8112,7 @@ function PlanWorkoutScreen({tgId,exercises,muscleGroups,onBack}){
           );
         })}
       </div>
-      {selGroups.size>0&&<div style={{marginBottom:10,fontSize:11,color:C.accent,fontFamily:"monospace"}}>{t("plan_vybrano")}: {(muscleGroups||[]).filter(g=>selGroups.has(g.id)).map(g=>g.emoji+tField(g,"name")).join(", ")}</div>}
+      {selGroups.size>0&&<div style={{marginBottom:10,fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("plan_vybrano")}: {(muscleGroups||[]).filter(g=>selGroups.has(g.id)).map(g=>g.emoji+tField(g,"name")).join(", ")}</div>}
       <Btn accent full onClick={()=>setStep(1)}>{selGroups.size===0?t("all_exercises"):t("plan_ex_groups").replace("{n}",selGroups.size)}</Btn>
     </div>
   );
@@ -8131,7 +8134,7 @@ function PlanWorkoutScreen({tgId,exercises,muscleGroups,onBack}){
       <div style={{display:"flex",gap:8,marginBottom:14}}>
         {[{l:t("sets_label"),v:viewEx.sets_recommended},{l:t("reps_label2"),v:viewEx.reps_recommended},{l:t("difficulty_label"),v:getDiff(viewEx.difficulty)||viewEx.difficulty}].map((s,i)=>(
           <Card key={i} style={{flex:1,textAlign:"center"}}>
-            <div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{s.l}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{s.l}</div>
             <div style={{fontSize:14,fontWeight:700,color:C.accent}}>{s.v||"—"}</div>
           </Card>
         ))}
@@ -8152,7 +8155,7 @@ function PlanWorkoutScreen({tgId,exercises,muscleGroups,onBack}){
 
   if(step===1)return <div style={{padding:"16px 16px 100px"}}>
     <BackBtn onBack={()=>setStep(0)}/><Kicker>{t("plan_s2")}</Kicker><Hero>{t("exercises_section")}</Hero>
-    <input value={search} onChange={e=>setSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"monospace",outline:"none",boxSizing:"border-box",marginTop:12,marginBottom:12}}/>
+    <input value={search} onChange={e=>setSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none",boxSizing:"border-box",marginTop:12,marginBottom:12}}/>
     {selExs.length>0&&<div style={{marginBottom:12}}><Kicker>{t("aw_vybrano")}{selExs.length})</Kicker><div style={{display:"flex",flexWrap:"wrap",gap:6}}>{selExs.map((e,i)=><Tag key={e.id} color={C.accent}>{i+1}. {e.name.split(" ").slice(0,2).join(" ")}</Tag>)}</div></div>}
     {filtered.slice(0,50).map(ex=>{const sel=selExs.find(e=>e.id===ex.id);return<ExCard key={ex.id} ex={ex} badge={getDiff(ex.difficulty)}
       onClick={()=>setViewEx(ex)}
@@ -8165,13 +8168,13 @@ function PlanWorkoutScreen({tgId,exercises,muscleGroups,onBack}){
     <BackBtn onBack={()=>setStep(1)}/><Kicker>{t("plan_s3")}</Kicker><Hero>{t("time_label2")}</Hero>
     <div style={{height:16}}/>
     <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:16}}>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("name_opt_section")}</div><input value={form.title} onChange={e=>setForm(p=>({...p,title:e.target.value}))} placeholder={selExs.slice(0,2).map(e=>e.name.split(" ")[0]).join("+")||t("my_workout_name")} aria-label={t("name_opt_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input id="plan-date-input" type="date" value={form.date} min={localToday()} onChange={e=>setForm(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:20,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:22,flexShrink:0}}>📅</span></div></Card>
-      <Card><div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input id="plan-time-input" type="time" value={form.time} onChange={e=>setForm(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:20,fontFamily:"monospace",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:22,flexShrink:0}}>⏰</span></div></Card>
+      <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("name_opt_section")}</div><input value={form.title} onChange={e=>setForm(p=>({...p,title:e.target.value}))} placeholder={selExs.slice(0,2).map(e=>e.name.split(" ")[0]).join("+")||t("my_workout_name")} aria-label={t("name_opt_section")} style={{background:"none",border:"none",color:C.text,fontSize:16,width:"100%",outline:"none"}}/></Card>
+      <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("sport_date")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input id="plan-date-input" type="date" value={form.date} min={localToday()} onChange={e=>setForm(p=>({...p,date:e.target.value}))} aria-label={t("sport_date")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:20,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:22,flexShrink:0}}>📅</span></div></Card>
+      <Card><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("time_label2")}</div><div style={{display:"flex",alignItems:"center",gap:8}}><input id="plan-time-input" type="time" value={form.time} onChange={e=>setForm(p=>({...p,time:e.target.value}))} aria-label={t("time_label2")} style={{colorScheme:"dark",background:"none",border:"none",color:C.accent,fontSize:20,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,outline:"none",flex:1,WebkitAppearance:"none",appearance:"none"}}/><span style={{fontSize:22,flexShrink:0}}>⏰</span></div></Card>
     </div>
     <div style={{marginBottom:16}}><Kicker>{t("pw_uprazhneniya")}{selExs.length})</Kicker>{selExs.map((e,i)=><div key={e.id} style={{padding:"6px 0",borderBottom:`0.5px solid ${C.border}`,display:"flex",gap:10}}><Mono color={C.accent} size={13}>{i+1}</Mono><span style={{fontSize:13,color:C.text}}>{tField(e,"name")}</span></div>)}</div>
     <Btn accent full onClick={save} disabled={saving||!form.date}>{saving?t("saving"):t("plan_zaplanirovat")}</Btn>
-    <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",textAlign:"center",marginTop:8}}>{t("bot_1h_full")}</div>
+    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center",marginTop:8}}>{t("bot_1h_full")}</div>
   </div>;
 }
 
@@ -8285,7 +8288,7 @@ function WeightChart({logs}){
         <Kicker>{t("weight_dynamics")}</Kicker>
         <div style={{textAlign:"right"}}>
           <Mono size={16}>{last} {t("home_kg")}</Mono>
-          {delta!==0&&<div style={{fontSize:11,fontFamily:"monospace",color:delta<0?C.success:C.danger,marginTop:2}}>
+          {delta!==0&&<div style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:delta<0?C.success:C.danger,marginTop:2}}>
             {delta>0?"+":""}{delta} {t("ui_kg_za_period")}
           </div>}
         </div>
@@ -8306,15 +8309,15 @@ function MuscleGroupChart({data,groupName,emoji}){
     return<Card style={{marginBottom:12}}>
       <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:8}}>
         <Kicker>{emoji} {groupName.toUpperCase()}</Kicker>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{t("one_session2")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("one_session2")}</div>
       </div>
       <div style={{display:"flex",gap:16,padding:"8px 0"}}>
-        <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("date_label")}</div><Mono size={13}>{String(d.date).slice(0,10).slice(5)}</Mono></div>
-        <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("max_w")}</div><Mono size={13}>{d.max_weight}{t("home_kg")}</Mono></div>
-        <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("volume_section")}</div><Mono size={13}>{Math.round(d.volume)}</Mono></div>
-        <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{t("sets_label")}</div><Mono size={13}>{d.sets}</Mono></div>
+        <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("date_label")}</div><Mono size={13}>{String(d.date).slice(0,10).slice(5)}</Mono></div>
+        <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("max_w")}</div><Mono size={13}>{d.max_weight}{t("home_kg")}</Mono></div>
+        <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("volume_section")}</div><Mono size={13}>{Math.round(d.volume)}</Mono></div>
+        <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("sets_label")}</div><Mono size={13}>{d.sets}</Mono></div>
       </div>
-      <div style={{fontSize:11,color:C.muted,marginTop:4}}>{t("need_2_workouts")}</div>
+      <div style={{fontSize:12,color:C.muted,marginTop:4}}>{t("need_2_workouts")}</div>
     </Card>;
   }
   const maxVol=Math.max(...data.map(d=>d.volume),1);
@@ -8334,7 +8337,7 @@ function MuscleGroupChart({data,groupName,emoji}){
   return<Card style={{marginBottom:12}}>
     <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:8}}>
       <Kicker>{emoji} {groupName.toUpperCase()}</Kicker>
-      <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
         max {Math.round(maxW)}{t("home_kg")} · {data.length} {t("sessions_count")}
       </div>
     </div>
@@ -8348,14 +8351,14 @@ function MuscleGroupChart({data,groupName,emoji}){
         })}
       </svg>
     </div>
-    <div style={{display:"flex",justifyContent:"space-between",fontSize:9,color:C.muted,fontFamily:"monospace",marginTop:4}}>
+    <div style={{display:"flex",justifyContent:"space-between",fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:4}}>
       <span>{fmtDate(data[0]?.date)}</span>
       <span>{t("volume_short")}</span>
       <span>{fmtDate(data[data.length-1]?.date)}</span>
     </div>
     <div style={{display:"flex",gap:12,marginTop:8,flexWrap:"wrap"}}>
-      {data.slice(-3).map((d,i)=><div key={i} style={{fontSize:10}}>
-        <div style={{color:C.muted,fontFamily:"monospace"}}>{fmtDate(d.date)}</div>
+      {data.slice(-3).map((d,i)=><div key={i} style={{fontSize:12}}>
+        <div style={{color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{fmtDate(d.date)}</div>
         <div style={{color:C.accent,fontWeight:600}}>max {d.max_weight}{t("home_kg")}</div>
         <div style={{color:C.muted}}>{t("mgc_obem")} {Math.round(d.volume)}</div>
       </div>)}
@@ -8425,18 +8428,18 @@ function StrengthLiftRow({lift,last}){
   return <div style={{padding:"12px 0",borderBottom:last?"none":`0.5px solid ${C.border}`}}>
     <div style={{display:"flex",alignItems:"baseline",gap:8}}>
       <div style={{fontSize:14,color:C.text,fontWeight:600,flex:1,minWidth:0}}>{trEx(lift.exercise)||trEx(STR_RU_NAMES[lift.key])}</div>
-      <span style={{fontSize:11,fontFamily:"monospace",color:lift.level>=3?C.bg:C.accent,background:lift.level>=3?C.accent:"transparent",
+      <span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:lift.level>=3?C.bg:C.accent,background:lift.level>=3?C.accent:"transparent",
         border:`1px solid ${C.accent}`,borderRadius:6,padding:"2px 7px",whiteSpace:"nowrap"}}>{strLvl(lift.level_key)}</span>
     </div>
     <div style={{display:"flex",alignItems:"baseline",gap:8,marginTop:4}}>
       <Mono size={18}>{fmtKg(lift.best)}</Mono><span style={{fontSize:12,color:C.muted}}>{unit}{lift.kind==="ratio"?` · ${t("str_e1rm")}`:""}</span>
-      <span style={{fontSize:11,color:C.muted,marginLeft:"auto",textAlign:"right"}}>{from}</span>
+      <span style={{fontSize:12,color:C.muted,marginLeft:"auto",textAlign:"right"}}>{from}</span>
     </div>
     <StrengthLadder lift={lift}/>
     <div style={{fontSize:12,color:C.muted,marginTop:8,lineHeight:1.45}}>
       {lift.next?t("str_to_next").replace("{lvl}",strLvl(lift.next.level)).replace("{n}",fmtKg(lift.next.to_go)).replace("{u}",unit):t("str_top")}
     </div>
-    {lift.community&&<div style={{fontSize:11,color:C.accent,marginTop:4,fontFamily:"monospace"}}>
+    {lift.community&&<div style={{fontSize:12,color:C.accent,marginTop:4,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
       {t("str_community").replace("{n}",lift.community.stronger_than_pct).replace("{m}",lift.community.people)}
     </div>}
   </div>;
@@ -8448,7 +8451,7 @@ function StrengthOverall({d}){
     <Kicker style={{margin:0}}>{t("str_overall")}</Kicker>
     <div style={{display:"flex",alignItems:"baseline",gap:10,marginTop:6}}>
       <div style={{fontSize:24,fontWeight:800,color:C.accent}}>{strLvl(o.level_key)}</div>
-      <span style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginLeft:"auto"}}>{t("str_on").replace("{n}",o.lifts)}</span>
+      <span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginLeft:"auto"}}>{t("str_on").replace("{n}",o.lifts)}</span>
     </div>
     <div style={{fontSize:13,color:C.text,marginTop:4}}>{t("str_stronger").replace("{n}",o.percentile)}</div>
     <div style={{display:"flex",gap:3,marginTop:10}}>
@@ -8488,7 +8491,7 @@ function StrengthCard({tgId,onNav}){
     {top.length>0&&<div style={{marginTop:10,display:"flex",flexDirection:"column",gap:4}}>
       {top.map(l=><div key={l.key} style={{display:"flex",fontSize:12,color:C.muted}}>
         <span style={{flex:1,minWidth:0,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{trEx(l.exercise)}</span>
-        <span style={{color:C.accent,fontFamily:"monospace",marginLeft:8}}>{strLvl(l.level_key)}</span>
+        <span style={{color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginLeft:8}}>{strLvl(l.level_key)}</span>
       </div>)}
     </div>}
   </Card>;
@@ -8567,7 +8570,7 @@ function ProgramActiveCard({act,onOpen,onStart}){
   return <Card accent style={{marginBottom:14}}>
     <Kicker style={{margin:0}}>{t("prog_active")}</Kicker>
     <div {...(onOpen?pressable(onOpen):{})} style={{fontSize:17,fontWeight:700,color:C.text,marginTop:6,cursor:onOpen?"pointer":"default"}}>{act.title}</div>
-    <div style={{display:"flex",fontSize:12,color:C.muted,marginTop:4,fontFamily:"monospace"}}>
+    <div style={{display:"flex",fontSize:12,color:C.muted,marginTop:4,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
       <span>{t("prog_progress").replace("{n}",Math.min(act.done+1,act.total)).replace("{t}",act.total)}</span>
       {act.week&&<span style={{marginLeft:"auto"}}>{t("prog_week").replace("{n}",act.week)}</span>}
     </div>
@@ -8601,15 +8604,15 @@ function ProgramsScreen({tgId,onBack,onNav}){
       <div style={{display:"flex",alignItems:"flex-start",gap:8}}>
         <div style={{flex:1,minWidth:0}}>
           <div style={{fontSize:15,fontWeight:700,color:C.text}}>{p.title}</div>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:3}}>{progMeta(p)} · {strLvl(p.level)}</div>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:3}}>{progMeta(p)} · {strLvl(p.level)}</div>
         </div>
-        {act?.slug===p.slug?<span style={{fontSize:10,fontFamily:"monospace",color:C.bg,background:C.accent,borderRadius:6,padding:"2px 6px"}}>{t("prog_is_active")}</span>
-          :p.premium?<span style={{display:"flex",alignItems:"center",gap:3,fontSize:10,fontFamily:"monospace",color:C.accent,border:`1px solid ${C.accent}`,borderRadius:6,padding:"2px 6px"}}>
+        {act?.slug===p.slug?<span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.bg,background:C.accent,borderRadius:6,padding:"2px 6px"}}>{t("prog_is_active")}</span>
+          :p.premium?<span style={{display:"flex",alignItems:"center",gap:3,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.accent,border:`1px solid ${C.accent}`,borderRadius:6,padding:"2px 6px"}}>
             <Icon name="star" size={10} fill="currentColor"/>PREMIUM</span>
-          :<span style={{fontSize:10,fontFamily:"monospace",color:C.muted,border:`0.5px solid ${C.border}`,borderRadius:6,padding:"2px 6px"}}>{t("prog_free")}</span>}
+          :<span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.muted,border:`0.5px solid ${C.border}`,borderRadius:6,padding:"2px 6px"}}>{t("prog_free")}</span>}
       </div>
       <div style={{fontSize:12,color:C.muted,lineHeight:1.5,marginTop:8,display:"-webkit-box",WebkitLineClamp:2,WebkitBoxOrient:"vertical",overflow:"hidden"}}>{p.desc}</div>
-      <div style={{fontSize:11,color:C.muted,marginTop:6}}>{(p.day_titles||[]).join(" · ")}</div>
+      <div style={{fontSize:12,color:C.muted,marginTop:6}}>{(p.day_titles||[]).join(" · ")}</div>
     </Card>)}
   </div>;
 }
@@ -8656,7 +8659,7 @@ function ProgramDetailScreen({tgId,slug,onBack,onNav}){
     <BackBtn onBack={onBack}/>
     <Kicker>{t("prog_kicker")}</Kicker>
     <Hero style={{fontSize:24}}>{d.title}</Hero>
-    <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:6}}>{progMeta(d)} · {strLvl(d.level)}</div>
+    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6}}>{progMeta(d)} · {strLvl(d.level)}</div>
     <div style={{fontSize:13,color:C.muted,lineHeight:1.6,marginTop:10,marginBottom:14}}>{d.desc}</div>
     {act&&<ProgramActiveCard act={{...act,title:d.title,next_day_title:d.days[act.next_day]?.title}}
       onStart={()=>startProgramDay(onNav,d.days[act.next_day])}/>}
@@ -8672,8 +8675,8 @@ function ProgramDetailScreen({tgId,slug,onBack,onNav}){
       {d.days.map(day=><Card key={day.index} pad="12px 14px" accent={act?.next_day===day.index}>
         <div style={{fontSize:14,fontWeight:700,color:act?.next_day===day.index?C.accent:C.text,marginBottom:6}}>{day.title}</div>
         {day.exercises.map((e,i)=><div key={i} style={{display:"flex",gap:8,fontSize:13,padding:"5px 0",borderTop:i?`0.5px solid ${C.border}`:"none"}}>
-          <span style={{flex:1,minWidth:0,color:e.exercise_id?C.text:C.muted}}>{trEx(e.name)}{!e.exercise_id&&<span style={{fontSize:10,marginLeft:6}}>({t("prog_not_in_catalog")})</span>}</span>
-          <span style={{fontFamily:"monospace",fontSize:12,color:C.accent,whiteSpace:"nowrap"}}>{e.sets} × {fmtReps(e.reps)}</span>
+          <span style={{flex:1,minWidth:0,color:e.exercise_id?C.text:C.muted}}>{trEx(e.name)}{!e.exercise_id&&<span style={{fontSize:12,marginLeft:6}}>({t("prog_not_in_catalog")})</span>}</span>
+          <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.accent,whiteSpace:"nowrap"}}>{e.sets} × {fmtReps(e.reps)}</span>
         </div>)}
       </Card>)}
     </div>
@@ -8735,13 +8738,13 @@ function FeedItem({it,tgId,onLiked}){
         {(it.is_me?t("soc_you"):it.name).trim().charAt(0).toUpperCase()}</div>
       <div style={{flex:1,minWidth:0}}>
         <div style={{fontSize:14,fontWeight:600,color:C.text}}>{it.is_me?t("soc_you"):it.name}</div>
-        <div style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{fmtDay(it.date)}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{fmtDay(it.date)}</div>
       </div>
     </div>
     <div style={{fontSize:13,color:C.text,marginTop:10,lineHeight:1.5}}>
       {it.exercises.map(trEx).join(" · ")}{more>0?` · +${more}`:""}
     </div>
-    <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:6}}>
+    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6}}>
       {[t("soc_sets").replace("{n}",it.sets),it.volume>0?fmtTon(it.volume):null,it.duration_min>0?t("soc_min").replace("{n}",it.duration_min):null].filter(Boolean).join(" · ")}
     </div>
     {it.records.map((r,i)=><div key={i} style={{fontSize:12,color:C.accent,marginTop:6}}>
@@ -8782,7 +8785,7 @@ function SwitchRow({label,hint,on,onChange}){
     style={{display:"flex",alignItems:"center",gap:10,width:"100%",background:"none",border:"none",padding:"10px 0",cursor:"pointer",fontFamily:"inherit",textAlign:"left"}}>
     <span style={{flex:1,minWidth:0}}>
       <span style={{display:"block",fontSize:14,color:C.text}}>{label}</span>
-      {hint&&<span style={{display:"block",fontSize:11,color:C.muted,marginTop:3,lineHeight:1.4}}>{hint}</span>}
+      {hint&&<span style={{display:"block",fontSize:12,color:C.muted,marginTop:3,lineHeight:1.4}}>{hint}</span>}
     </span>
     <span aria-hidden="true" style={{width:42,height:24,borderRadius:12,background:on?C.accent:C.border,position:"relative",flexShrink:0}}>
       <span style={{position:"absolute",top:3,left:on?21:3,width:18,height:18,borderRadius:"50%",background:C.bg,transition:"left .15s"}}/>
@@ -8828,8 +8831,8 @@ function NudgeSheet({tgId,friend,onClose,onDone}){
     setSending(false);
   }
   const sugg=["nudge_s1","nudge_s2","nudge_s3"].map(k=>t(k));
-  return <div onClick={onClose} style={{position:"fixed",inset:0,zIndex:150,background:"rgba(0,0,0,0.6)",display:"flex",alignItems:"flex-end",justifyContent:"center"}}>
-    <div ref={dlgRef} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="nudge-title" onClick={e=>e.stopPropagation()}
+  return <div onClick={onClose} className="gb-fade" style={{position:"fixed",inset:0,zIndex:150,background:"rgba(0,0,0,0.6)",display:"flex",alignItems:"flex-end",justifyContent:"center"}}>
+    <div ref={dlgRef} className="gb-sheet" tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="nudge-title" onClick={e=>e.stopPropagation()}
       style={{width:"100%",maxWidth:560,maxHeight:"88vh",overflowY:"auto",background:C.surface,borderRadius:"18px 18px 0 0",borderTop:`0.5px solid ${C.border}`,
         padding:"8px 16px calc(20px + var(--gb-bottom, 0px))",boxSizing:"border-box",outline:"none"}}>
       <div aria-hidden="true" style={{width:36,height:4,borderRadius:2,background:C.border,margin:"0 auto 12px"}}/>
@@ -8839,13 +8842,13 @@ function NudgeSheet({tgId,friend,onClose,onDone}){
       <textarea value={text} maxLength={200} rows={3} onChange={e=>{setText(e.target.value);setErr(null);}} aria-label={t("nudge_title")}
         style={{width:"100%",marginTop:12,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:10,padding:"10px 12px",color:C.text,
           fontSize:15,lineHeight:1.45,fontFamily:"inherit",resize:"none",outline:"none",boxSizing:"border-box"}}/>
-      <div style={{display:"flex",justifyContent:"flex-end",fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:4}}>{text.length}/200</div>
+      <div style={{display:"flex",justifyContent:"flex-end",fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:4}}>{text.length}/200</div>
       <div style={{display:"flex",flexWrap:"wrap",gap:6,marginTop:6}}>
         {sugg.map((x,i)=><button key={i} type="button" onClick={()=>{setText(x);setErr(null);}} aria-pressed={text===x}
           style={{background:text===x?"rgba(200,255,0,0.12)":C.card,border:`0.5px solid ${text===x?C.accent:C.border}`,color:text===x?C.accent:C.text,
             borderRadius:14,padding:"7px 10px",fontSize:12,cursor:"pointer",fontFamily:"inherit",textAlign:"left"}}>{x}</button>)}
       </div>
-      <div style={{fontSize:11,color:C.muted,lineHeight:1.5,marginTop:10}}>{t("nudge_hint")}</div>
+      <div style={{fontSize:12,color:C.muted,lineHeight:1.5,marginTop:10}}>{t("nudge_hint")}</div>
       {err&&<div role="alert" style={{fontSize:13,color:C.danger,marginTop:10}}>{err}</div>}
       <Btn accent full disabled={!text.trim()||sending} onClick={send} style={{marginTop:14}}>{t("nudge_send")}</Btn>
       <Btn full onClick={onClose} style={{marginTop:8}}>{t("nudge_cancel")}</Btn>
@@ -8898,8 +8901,8 @@ function SocialFriends({tgId,data,reload,onBanner}){
         <div style={{display:"flex",alignItems:"center",gap:10}}>
           <div style={{flex:1,minWidth:0}}>
             <div style={{fontSize:14,color:C.text,fontWeight:600}}>{f.name}</div>
-            {f.week!=null&&<div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:2}}>{t("soc_week_n").replace("{n}",f.week)}</div>}
-            {f.inactive===true&&<div style={{fontSize:11,color:C.warn,marginTop:2}}>
+            {f.week!=null&&<div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:2}}>{t("soc_week_n").replace("{n}",f.week)}</div>}
+            {f.inactive===true&&<div style={{fontSize:12,color:C.warn,marginTop:2}}>
               {f.idle_days!=null?t("nudge_idle_n").replace("{n}",f.idle_days):t("nudge_idle_long")}</div>}
           </div>
           {f.can_nudge
@@ -8935,23 +8938,23 @@ function TeamBoard({team,tgId,onChanged}){
   return <div>
     <Card accent style={{marginBottom:12}}>
       <div style={{fontSize:17,fontWeight:700,color:C.text}}>{team.name}</div>
-      <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginTop:4}}>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:4}}>
         {t("soc_team_members").replace("{n}",team.members)} · {t("soc_team_week").replace("{n}",team.week_total)}</div>
       <Btn accent full style={{marginTop:10}} onClick={()=>shareTg(team.invite_link,t("soc_share_team_text").replace("{name}",team.name))}>{t("soc_team_invite")}</Btn>
-      <div style={{fontSize:11,color:C.muted,marginTop:8,fontFamily:"monospace",textAlign:"center"}}>{t("soc_team_code")}: {team.code}</div>
+      <div style={{fontSize:12,color:C.muted,marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center"}}>{t("soc_team_code")}: {team.code}</div>
     </Card>
     <Kicker>{t("soc_board_title")}</Kicker>
-    <div style={{fontSize:11,color:C.muted,margin:"4px 0 8px"}}>{t("soc_board_hint")}</div>
+    <div style={{fontSize:12,color:C.muted,margin:"4px 0 8px"}}>{t("soc_board_hint")}</div>
     <Card pad="4px 14px" style={{marginBottom:12}}>
       {team.board.map((m,i)=><div key={m.id} style={{display:"flex",alignItems:"center",gap:10,padding:"10px 0",borderTop:i?`0.5px solid ${C.border}`:"none"}}>
-        <span style={{width:22,fontFamily:"monospace",fontSize:13,color:m.place<=3?C.accent:C.muted}}>{m.place}</span>
+        <span style={{width:22,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:13,color:m.place<=3?C.accent:C.muted}}>{m.place}</span>
         <div style={{flex:1,minWidth:0}}>
           <div style={{fontSize:14,color:m.is_me?C.accent:C.text,fontWeight:m.is_me?700:500}}>
-            {m.is_me?t("soc_you"):m.name}{m.is_owner&&<span style={{fontSize:10,color:C.muted,marginLeft:6}}>{t("soc_owner")}</span>}</div>
-          <div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{m.hidden?t("soc_hidden"):t("soc_last_week").replace("{n}",m.last_week)}</div>
+            {m.is_me?t("soc_you"):m.name}{m.is_owner&&<span style={{fontSize:12,color:C.muted,marginLeft:6}}>{t("soc_owner")}</span>}</div>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{m.hidden?t("soc_hidden"):t("soc_last_week").replace("{n}",m.last_week)}</div>
         </div>
         <Mono size={16}>{m.hidden?"—":m.week}</Mono>
-        {team.is_owner&&!m.is_me&&<button type="button" onClick={()=>kick(m)} aria-label={`${t("soc_remove")}: ${m.name}`} style={{background:"none",border:"none",padding:0,font:"inherit",fontSize:11,color:C.muted,cursor:"pointer",marginLeft:4}}>✕</button>}
+        {team.is_owner&&!m.is_me&&<button type="button" onClick={()=>kick(m)} aria-label={`${t("soc_remove")}: ${m.name}`} style={{background:"none",border:"none",padding:0,font:"inherit",fontSize:12,color:C.muted,cursor:"pointer",marginLeft:4}}>✕</button>}
       </div>)}
     </Card>
     {team.is_owner&&<Btn full style={{marginBottom:8}} onClick={rename}>{t("soc_team_rename")}</Btn>}
@@ -8966,7 +8969,7 @@ function SocialTeams({tgId,data,reload,openTeamId,setOpenTeamId}){
   const [busy,setBusy]=useState(false);
   const team=data.teams.find(x=>x.id===openTeamId);
   if(team)return <div>
-    <button type="button" onClick={()=>setOpenTeamId(null)} style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",fontSize:12,color:C.muted,cursor:"pointer",marginBottom:10,fontFamily:"monospace"}}>← {t("tab_teams")}</button>
+    <button type="button" onClick={()=>setOpenTeamId(null)} style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",fontSize:12,color:C.muted,cursor:"pointer",marginBottom:10,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>← {t("tab_teams")}</button>
     <TeamBoard team={team} tgId={tgId} onChanged={tm=>{if(!tm)setOpenTeamId(null);reload();}}/>
   </div>;
   async function create(){
@@ -8994,10 +8997,10 @@ function SocialTeams({tgId,data,reload,openTeamId,setOpenTeamId}){
       <div style={{display:"flex",alignItems:"center",gap:10}}>
         <div style={{flex:1,minWidth:0}}>
           <div style={{fontSize:15,fontWeight:700,color:C.text}}>{tm.name}</div>
-          <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:3}}>
+          <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:3}}>
             {t("soc_team_members").replace("{n}",tm.members)} · {t("soc_team_week").replace("{n}",tm.week_total)}</div>
         </div>
-        {tm.my_place&&<span style={{fontSize:12,color:C.accent,fontFamily:"monospace"}}>#{tm.my_place}</span>}
+        {tm.my_place&&<span style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>#{tm.my_place}</span>}
         <span style={{color:C.muted}}>›</span>
       </div>
     </Card>)}
@@ -9009,7 +9012,7 @@ function SocialTeams({tgId,data,reload,openTeamId,setOpenTeamId}){
     </Card>
     <Card style={{marginTop:8}} pad="12px 14px">
       <Kicker style={{margin:0}}>{t("soc_team_join")}</Kicker>
-      <input value={code} onChange={e=>setCode(e.target.value.toUpperCase())} maxLength={12} placeholder={t("soc_team_code")} aria-label={t("soc_team_code")} style={{...inp,marginTop:8,fontFamily:"monospace",letterSpacing:2}}/>
+      <input value={code} onChange={e=>setCode(e.target.value.toUpperCase())} maxLength={12} placeholder={t("soc_team_code")} aria-label={t("soc_team_code")} style={{...inp,marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",letterSpacing:2}}/>
       <Btn full style={{marginTop:8}} disabled={busy||code.trim().length<4} onClick={join}>{t("soc_team_join")}</Btn>
     </Card>
   </div>;
@@ -9116,6 +9119,9 @@ function ProgressScreen({stats,tgId,onNav}){
   },[tgId,days]);
 
 
+  // Неделя целиком: еда, вода, активность. Нужен новый ответ сервера /progress/week
+  const [wk,setWk]=useState(null);
+  useEffect(()=>{if(tgId)fetch(`${API}/progress/week/${tgId}`).then(r=>r.ok?r.json():null).then(d=>setWk(d?.days?d:null)).catch(()=>{});},[tgId]);
   if(!stats)return <div style={{padding:"16px 16px 100px"}}><Loader text={t("progress_label")}/></div>;
   const weekly=stats.weekly_workouts||[];const peak=Math.max(...weekly,1);
   const blocks=" ▁▂▃▄▅▆▇█";const spark=weekly.map(v=>blocks[Math.min(8,Math.round(8*v/peak))]).join("");
@@ -9125,8 +9131,34 @@ function ProgressScreen({stats,tgId,onNav}){
 
   return <div style={{padding:"16px 16px 100px"}}>
     <Kicker>{stats.period_days||30} {t("streak_days5")}</Kicker><Hero>{t("progress_title2")}</Hero>
-    <div style={{height:16}}/>
+    <div style={{height:14}}/>
 
+    {wk&&<Card style={{marginBottom:20}}>
+      <div style={{fontSize:16,fontWeight:600,color:C.text,marginBottom:12}}>{t("v2_week")}</div>
+      {(()=>{
+        const past=wk.days.filter(d=>!d.future);
+        const avg=k=>{const v=past.map(d=>d[k]).filter(x=>x>0);return v.length?Math.round(v.reduce((a,b)=>a+b,0)/v.length):0;};
+        const rows=[
+          {icon:"bolt",c:C.accent,l:t("v2_active"),cap:week?.target?`${week.done} ${t("home_of")} ${week.target}`:"",f:d=>d.active?1:0,s:"sport_log",has:past.some(d=>d.active)},
+          {icon:"food",c:"#FFA25E",l:t("home_food"),cap:t("v2_avg_kcal").replace("{n}",avg("kcal")),f:d=>(d.kcal||0)/(wk.kcal_goal||2000),s:"nutrition",has:avg("kcal")>0},
+          {icon:"drop",c:"#4DB8FF",l:t("v2_water"),cap:t("v2_avg_water").replace("{n}",avg("water")),f:d=>(d.water||0)/(wk.water_goal||8),s:"nutrition",has:avg("water")>0},
+        ];
+        return <>{rows.map(x=><div key={x.icon} style={{marginBottom:14}}>
+          <div style={{display:"flex",alignItems:"center",gap:8,marginBottom:6}}><Icon name={x.icon} size={18} color={x.c}/><span style={{fontSize:14,color:C.text}}>{x.l}</span>
+            <span style={{marginLeft:"auto",fontSize:13,color:C.muted}}>{x.has?x.cap:t("v2_noentries")}</span></div>
+          <div role="img" aria-label={`${x.l}: ${x.has?x.cap:t("v2_noentries")}`} style={{display:"grid",gridTemplateColumns:"repeat(7,1fr)",gap:5}}>
+            {wk.days.map((d,i)=><div key={i} style={{height:30,borderRadius:6,overflow:"hidden",background:d.future?"#262626":"#333333",display:"flex",alignItems:"flex-end"}}>
+              <div style={{width:"100%",height:`${Math.min(100,Math.round(100*x.f(d)))}%`,background:x.c}}/></div>)}
+          </div>
+        </div>)}
+        <div style={{display:"grid",gridTemplateColumns:"repeat(7,1fr)",gap:5,textAlign:"center",fontSize:12,color:C.muted}}>{[t("prog_pn"),t("prog_vt"),t("prog_sr"),t("prog_cht"),t("prog_pt"),t("prog_sb"),t("prog_vs")].map(x=><span key={x}>{x}</span>)}</div></>;
+      })()}
+    </Card>}
+
+    {/* Вес */}
+    {stats.weight_logs?.length>0&&<WeightChart logs={stats.weight_logs}/>}
+
+    <div style={{fontSize:16,fontWeight:600,color:C.text,margin:"0 0 10px"}}>{t("v2_gym")}</div>
     {/* Основные метрики */}
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginBottom:16}}>
       {[
@@ -9135,13 +9167,13 @@ function ProgressScreen({stats,tgId,onNav}){
         {l:t("tonnage_label2"),v:`${Math.round((stats.total_volume||0)/1000*10)/10} ${t("u_t")}`},
         {l:t("prog_seriya"),v:`${stats.streak_days||0} ${t("u_dn")}`}
       ].map((s,i)=><Card key={i}>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{tSport(s)||s.l}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{tSport(s)||s.l}</div>
         <Mono>{s.v}</Mono>
       </Card>)}
     </div>
 
     {/* Текущая неделя по дням */}
-    {week&&<Card style={{marginBottom:16}}>
+    {week&&!wk&&<Card style={{marginBottom:16}}>
       <div style={{display:"flex",alignItems:"baseline",marginBottom:10}}>
         <Kicker>{t("prog_this_week")}</Kicker>
         <span style={{marginLeft:"auto",fontSize:13,color:C.text}}>
@@ -9158,8 +9190,8 @@ function ProgressScreen({stats,tgId,onNav}){
           const labels=weekDayLabels(d);
           return <div key={i} style={{flex:1,minWidth:0,borderRadius:8,padding:"7px 2px",textAlign:"center",
             background:bg,border:`${d.is_today?1:0.5}px solid ${d.is_today?"#fff":bd}`}}>
-            <div style={{fontSize:10,color:col,opacity:0.8}}>{wd}</div>
-            {(labels.length?labels:["—"]).map((l,j)=><div key={j} style={{fontSize:9,color:col,marginTop:j?2:3,lineHeight:1.1,
+            <div style={{fontSize:12,color:col,opacity:0.8}}>{wd}</div>
+            {(labels.length?labels:["—"]).map((l,j)=><div key={j} style={{fontSize:12,color:col,marginTop:j?2:3,lineHeight:1.1,
               overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{l}</div>)}
           </div>;
         })}
@@ -9169,8 +9201,8 @@ function ProgressScreen({stats,tgId,onNav}){
     {/* График по неделям */}
     {weekly.length>0&&<Card style={{marginBottom:16}}>
       <Kicker>{t("weekly_activity")}</Kicker>
-      <div role={spark?"img":undefined} aria-label={spark?`${t("workouts_week")}: ${weekly.join(", ")}`:undefined} style={{fontFamily:"monospace",fontSize:22,color:C.accent,letterSpacing:2,margin:"8px 0"}}>{spark||t("no_sets_data")}</div>
-      <div style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{t("workouts_week")}</div>
+      <div role={spark?"img":undefined} aria-label={spark?`${t("workouts_week")}: ${weekly.join(", ")}`:undefined} style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:22,color:C.accent,letterSpacing:2,margin:"8px 0"}}>{spark||t("no_sets_data")}</div>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("workouts_week")}</div>
     </Card>}
 
     {/* Прогресс по группам мышц */}
@@ -9178,7 +9210,7 @@ function ProgressScreen({stats,tgId,onNav}){
       <Kicker>{t("muscle_progress")}</Kicker>
       <select value={days} onChange={e=>setDays(Number(e.target.value))} aria-label={t("muscle_progress")}
         style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:6,
-          padding:"4px 8px",color:C.accent,fontSize:11,fontFamily:"monospace",outline:"none"}}>
+          padding:"4px 8px",color:C.accent,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none"}}>
         <option value={30}>{t("day_30")}</option>
         <option value={60}>{t("day_60")}</option>
         <option value={90}>{t("day_90")}</option>
@@ -9192,12 +9224,12 @@ function ProgressScreen({stats,tgId,onNav}){
         {/* Кнопки групп мышц */}
         <div style={{display:"flex",gap:6,flexWrap:"wrap",marginBottom:12}}>
           <button onClick={()=>setActiveGroup(null)} aria-pressed={!activeGroup}
-            style={{padding:"6px 12px",borderRadius:20,fontSize:11,cursor:"pointer",
+            style={{padding:"6px 12px",borderRadius:20,fontSize:12,cursor:"pointer",
               background:!activeGroup?C.accent:C.card,
               border:`0.5px solid ${!activeGroup?C.accent:C.border}`,
-              color:!activeGroup?C.bg:C.muted,fontFamily:"monospace"}}>{t("all_btn")}</button>
+              color:!activeGroup?C.bg:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("all_btn")}</button>
           {groups.map(([name,g])=><button key={name} onClick={()=>setActiveGroup(activeGroup===name?null:name)} aria-pressed={activeGroup===name}
-            style={{padding:"6px 12px",borderRadius:20,fontSize:11,cursor:"pointer",
+            style={{padding:"6px 12px",borderRadius:20,fontSize:12,cursor:"pointer",
               background:activeGroup===name?C.accent:C.card,
               border:`0.5px solid ${activeGroup===name?C.accent:C.border}`,
               color:activeGroup===name?C.bg:C.muted}}>
@@ -9211,9 +9243,6 @@ function ProgressScreen({stats,tgId,onNav}){
         )}
       </>
     }
-
-    {/* Вес */}
-    {stats.weight_logs?.length>0&&<WeightChart logs={stats.weight_logs}/>}
 
     {/* Силовые ранги (заменили старый блок «силовые vs нормы») */}
     <StrengthCard tgId={tgId} onNav={onNav}/>
@@ -9310,7 +9339,7 @@ function CatalogScreen({exercises,muscleGroups,onNav}){
     <Kicker>{selected.group_icon_url?<img src={selected.group_icon_url} alt="" style={{width:16,height:16,objectFit:"cover",borderRadius:3,verticalAlign:"middle",marginRight:4}}/>:selected.group_emoji+" "}{tGroup(selected)?.toUpperCase()}</Kicker><Hero>{tField(selected,"name")}</Hero>
     <div style={{height:12}}/>
     <div style={{display:"flex",gap:8,marginBottom:14}}>
-      {[{l:t("sets_label"),v:selected.sets_recommended},{l:t("reps_label2"),v:selected.reps_recommended},{l:t("difficulty_label"),v:getDiff(selected.difficulty)||selected.difficulty}].map((s,i)=><Card key={i} style={{flex:1,textAlign:"center"}}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{s.l}</div><div style={{fontSize:14,fontWeight:700,color:C.accent}}>{s.v||"—"}</div></Card>)}
+      {[{l:t("sets_label"),v:selected.sets_recommended},{l:t("reps_label2"),v:selected.reps_recommended},{l:t("difficulty_label"),v:getDiff(selected.difficulty)||selected.difficulty}].map((s,i)=><Card key={i} style={{flex:1,textAlign:"center"}}><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{s.l}</div><div style={{fontSize:14,fontWeight:700,color:C.accent}}>{s.v||"—"}</div></Card>)}
     </div>
     {selectedFull.description&&<Card style={{marginBottom:10}}><Kicker>{t("description_label")}</Kicker><div style={{fontSize:14,color:C.text,lineHeight:1.6,marginTop:6}}>{tField(selectedFull,"description")}</div></Card>}
     {selectedFull.technique&&<Card style={{marginBottom:10}}>
@@ -9338,12 +9367,12 @@ function CatalogScreen({exercises,muscleGroups,onNav}){
         </div>
       </Card>
     </div>}
-    <input value={search} onChange={e=>setSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"monospace",letterSpacing:1,boxSizing:"border-box",marginBottom:12,outline:"none"}}/>
+    <input value={search} onChange={e=>setSearch(e.target.value)} placeholder={t("search_placeholder")} style={{width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",letterSpacing:1,boxSizing:"border-box",marginBottom:12,outline:"none"}}/>
     <div style={{display:"flex",gap:6,overflowX:"auto",paddingBottom:8,marginBottom:12}}>
-      <button onClick={()=>setActiveGroup(null)} aria-pressed={!activeGroup} style={{flexShrink:0,minHeight:44,padding:"6px 16px",borderRadius:22,background:!activeGroup?C.accent:C.card,color:!activeGroup?C.bg:C.muted,border:`0.5px solid ${!activeGroup?C.accent:C.border}`,fontSize:11,fontFamily:"monospace",cursor:"pointer",fontWeight:700}}>{t("all_btn")}</button>
-      {muscleGroups?.map(g=><button key={g.id} onClick={()=>setActiveGroup(g.id===activeGroup?null:g.id)} aria-pressed={activeGroup===g.id} style={{flexShrink:0,minHeight:44,padding:"6px 14px 6px 8px",borderRadius:22,background:activeGroup===g.id?C.accent:C.card,color:activeGroup===g.id?C.bg:C.muted,border:`0.5px solid ${activeGroup===g.id?C.accent:C.border}`,fontSize:11,fontFamily:"monospace",cursor:"pointer",display:"inline-flex",alignItems:"center",gap:8}}>{g.icon_url?<img src={g.icon_url} alt="" style={{width:30,height:30,objectFit:"cover",borderRadius:8}}/>:<span aria-hidden="true" style={{fontSize:20,lineHeight:1}}>{g.emoji}</span>}{(tField(g,"name")).toUpperCase()}</button>)}
+      <button onClick={()=>setActiveGroup(null)} aria-pressed={!activeGroup} style={{flexShrink:0,minHeight:44,padding:"6px 16px",borderRadius:22,background:!activeGroup?C.accent:C.card,color:!activeGroup?C.bg:C.muted,border:`0.5px solid ${!activeGroup?C.accent:C.border}`,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer",fontWeight:700}}>{t("all_btn")}</button>
+      {muscleGroups?.map(g=><button key={g.id} onClick={()=>setActiveGroup(g.id===activeGroup?null:g.id)} aria-pressed={activeGroup===g.id} style={{flexShrink:0,minHeight:44,padding:"6px 14px 6px 8px",borderRadius:22,background:activeGroup===g.id?C.accent:C.card,color:activeGroup===g.id?C.bg:C.muted,border:`0.5px solid ${activeGroup===g.id?C.accent:C.border}`,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer",display:"inline-flex",alignItems:"center",gap:8}}>{g.icon_url?<img src={g.icon_url} alt="" style={{width:30,height:30,objectFit:"cover",borderRadius:8}}/>:<span aria-hidden="true" style={{fontSize:20,lineHeight:1}}>{g.emoji}</span>}{(tField(g,"name")).toUpperCase()}</button>)}
     </div>
-    <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{filtered.length}  {t("exercises_label")}</div>
+    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{filtered.length}  {t("exercises_label")}</div>
     <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10}}>
       {filtered.slice(0,60).map(ex=><ExerciseCatalogCard key={ex.id} ex={ex} onClick={()=>setSelected(ex)}/>)}
     </div>
@@ -9434,10 +9463,10 @@ function VoiceRecorder({tgId,onTranscribed,disabled=false}){
 
   return(
     <div style={{display:"flex",alignItems:"center",gap:8}}>
-      {error&&<div role="alert" style={{fontSize:11,color:C.danger,flex:1}}>{error}</div>}
-      {loading&&<div style={{fontSize:11,color:C.muted,fontFamily:"monospace",flex:1}}>{t("recognizing")}</div>}
+      {error&&<div role="alert" style={{fontSize:12,color:C.danger,flex:1}}>{error}</div>}
+      {loading&&<div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",flex:1}}>{t("recognizing")}</div>}
       {recording&&!loading&&(
-        <div style={{fontSize:12,color:C.danger,fontFamily:"monospace",flex:1}}>
+        <div style={{fontSize:12,color:C.danger,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",flex:1}}>
           ● {fmt(seconds)}
         </div>
       )}
@@ -9452,7 +9481,7 @@ function VoiceRecorder({tgId,onTranscribed,disabled=false}){
           color:recording?"#fff":C.muted,
           fontSize:20,cursor:"pointer",flexShrink:0,
           display:"flex",alignItems:"center",justifyContent:"center",
-          transition:"all 0.2s",
+          transition:"background-color 0.2s, border-color 0.2s, opacity 0.2s",
           opacity:disabled||loading?0.5:1,
         }}>
         {loading?"⏳":recording?"⬛":"🎙"}
@@ -9768,12 +9797,12 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
 
   return <div style={{padding:`16px 16px ${Math.max(160,inputBarH+84)}px`}}>
     <Kicker>{t("ai_trainer_title")}</Kicker><Hero>{t("ai_trainer_online")}</Hero>
-    <div style={{color:C.muted,fontSize:13,marginTop:6,marginBottom:16,fontFamily:"monospace"}}>{t("requests_left")} <Mono size={13}>{requestsLeft}</Mono></div>
+    <div style={{color:C.muted,fontSize:13,marginTop:6,marginBottom:16,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("requests_left")} <Mono size={13}>{requestsLeft}</Mono></div>
     {/* История чата */}
     {chatHistory.length>0&&<div style={{marginBottom:8}}>
       <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:8}}>
         <Kicker>{t("ai_chat_title")}</Kicker>
-        <button onClick={clearHistory} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:6,padding:"3px 10px",color:C.muted,fontSize:11,cursor:"pointer",fontFamily:"monospace"}}>
+        <button onClick={clearHistory} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:6,padding:"3px 10px",color:C.muted,fontSize:12,cursor:"pointer",fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
           {t("ai_clear")}
         </button>
       </div>
@@ -9799,16 +9828,16 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
               background:msg.role==="user"?"rgba(200,255,0,0.12)":C.card,
               border:`0.5px solid ${msg.role==="user"?C.accent:C.border}`,
             }}>
-              {msg.role==="assistant"&&<div style={{fontSize:10,color:C.accent,fontFamily:"monospace",marginBottom:4}}>{t("ai_coach_label")}</div>}
+              {msg.role==="assistant"&&<div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{t("ai_coach_label")}</div>}
               <div style={{fontSize:13,color:C.text,lineHeight:1.6,whiteSpace:"pre-wrap"}}>{msg.content}</div>
-              {msg.time&&<div style={{fontSize:10,color:C.muted,marginTop:4,textAlign:"right"}}>{msg.time}</div>}
+              {msg.time&&<div style={{fontSize:12,color:C.muted,marginTop:4,textAlign:"right"}}>{msg.time}</div>}
             </div>
           </div>
         ))}
         {/* Ответ печатается на глазах. Пока не пришло ни слова — прежняя заглушка. */}
         {loading&&streamText&&<div style={{display:"flex",alignItems:"flex-start"}}>
           <div style={{maxWidth:"85%",padding:"10px 14px",borderRadius:12,background:C.card,border:`0.5px solid ${C.border}`}}>
-            <div style={{fontSize:10,color:C.accent,fontFamily:"monospace",marginBottom:4}}>{t("ai_coach_label")}</div>
+            <div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{t("ai_coach_label")}</div>
             <div style={{fontSize:13,color:C.text,lineHeight:1.6,whiteSpace:"pre-wrap"}}>
               {streamText}<span aria-hidden="true" style={{color:C.accent}}>▍</span>
             </div>
@@ -9816,7 +9845,7 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
         </div>}
         {loading&&!streamText&&<div style={{display:"flex",alignItems:"flex-start"}}>
           <div style={{padding:"10px 14px",borderRadius:12,background:C.card,border:`0.5px solid ${C.border}`}}>
-            <div style={{color:C.accent,fontFamily:"monospace",fontSize:12,letterSpacing:2}}>{t("ai_thinking2")}</div>
+            <div style={{color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2}}>{t("ai_thinking2")}</div>
           </div>
         </div>}
       </div>
@@ -9826,7 +9855,7 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
 
     {/* Быстрые вопросы — только если нет истории */}
     {chatHistory.length===0&&<div style={{marginBottom:8}}>
-      <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("quick_questions")}</div>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("quick_questions")}</div>
       <div style={{display:"flex",flexDirection:"column",gap:6}}>
         {suggs.map((s,i)=><button key={i} onClick={()=>{setQ(s);ask(s);}}
           style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,fontSize:13,cursor:"pointer",textAlign:"left"}}>{s} →</button>)}
@@ -9841,18 +9870,18 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
           <textarea ref={qTaRef} value={q} rows={1}
             onChange={e=>setQ(e.target.value)}
             onKeyDown={e=>{if(e.key==="Enter"&&!e.shiftKey){e.preventDefault();ask(q);}}}
-            placeholder={t("ai_sprosi_chto_ugodno")} aria-label={t("ai_sprosi_chto_ugodno")} style={{flex:1,background:"none",border:"none",padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"monospace",outline:"none",resize:"none",maxHeight:120,lineHeight:1.4,boxSizing:"border-box",display:"block"}}/>
+            placeholder={t("ai_sprosi_chto_ugodno")} aria-label={t("ai_sprosi_chto_ugodno")} style={{flex:1,background:"none",border:"none",padding:"10px 14px",color:C.text,fontSize:13,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none",resize:"none",maxHeight:120,lineHeight:1.4,boxSizing:"border-box",display:"block"}}/>
           <button onClick={()=>ask(q)} disabled={loading||!q.trim()} aria-label={t("a11y_send")}
             style={{background:C.accent,border:"none",borderRadius:"0 8px 8px 0",padding:"10px 16px",color:C.bg,fontWeight:700,fontSize:14,cursor:"pointer",opacity:loading||!q.trim()?0.5:1,alignSelf:"stretch"}}>→</button>
         </div>
       </div>
-      <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",textAlign:"center"}}>{t("voice_hint")}</div>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center"}}>{t("voice_hint")}</div>
     </div>
 
         {/* Блок сохранения тренировки */}
     {workoutPlan&&!saved&&(
       <div style={{marginBottom:12,padding:"12px 14px",background:"#C8FF0015",border:`0.5px solid ${C.accent}`,borderRadius:10}}>
-        <div style={{fontSize:12,color:C.accent,fontFamily:"monospace",marginBottom:6}}>{t("ai_proposes")}</div>
+        <div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>{t("ai_proposes")}</div>
         <div style={{fontSize:14,fontWeight:600,color:C.text,marginBottom:4}}>{workoutPlan.title}</div>
         {workoutPlan.exercises?.length>0&&(
           <div style={{fontSize:12,color:C.muted,marginBottom:6}}>{workoutPlan.exercises.slice(0,5).join(", ")}{workoutPlan.exercises.length>5?` ${t("ai_plan_more").replace("{n}",workoutPlan.exercises.length-5)}`:""}</div>
@@ -9863,7 +9892,7 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
             return exercises.find(e=>e.name.toLowerCase().trim()===nameLow||e.name.toLowerCase().includes(nameLow)||nameLow.includes(e.name.toLowerCase()));
           });
           return matched.length<workoutPlan.exercises.length?(
-            <div style={{fontSize:11,color:C.warn,fontFamily:"monospace",marginBottom:6}}>
+            <div style={{fontSize:12,color:C.warn,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>
               {t("ui_naydeno_v_kataloge")} {matched.length}/{workoutPlan.exercises.length}
             </div>
           ):null;
@@ -9871,28 +9900,28 @@ function AIScreen({user,tgId,onNav,exercises=[]}){
         <Btn accent full onClick={saveWorkoutPlan} disabled={saving}>
           {saving?t("saving"):t("ai_save_plan")}
         </Btn>
-        <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",textAlign:"center",marginTop:6}}>{t("ai_date_hint")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center",marginTop:6}}>{t("ai_date_hint")}</div>
       </div>
     )}
-    {saved&&<div style={{marginBottom:12,background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,padding:"10px 14px",fontSize:12,color:C.success,fontFamily:"monospace"}}>{t("workout_saved_tab")}</div>}
-    {saved&&<button onClick={()=>onNav&&onNav("my_workouts")} style={{width:"100%",marginBottom:12,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px 16px",color:C.text,fontSize:12,fontFamily:"monospace",cursor:"pointer"}}>
+    {saved&&<div style={{marginBottom:12,background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,padding:"10px 14px",fontSize:12,color:C.success,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("workout_saved_tab")}</div>}
+    {saved&&<button onClick={()=>onNav&&onNav("my_workouts")} style={{width:"100%",marginBottom:12,background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px 16px",color:C.text,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>
       {t("open_schedule")}
     </button>}
     {showDatePicker&&(
       <div style={{position:"fixed",top:0,left:0,right:0,bottom:0,background:"rgba(0,0,0,0.7)",zIndex:300,display:"flex",alignItems:"center",justifyContent:"center",padding:16}}>
         <ModalBox label={t("when_workout2")} onClose={()=>setShowDatePicker(false)} style={{background:C.surface,borderRadius:16,padding:20,width:"100%",maxWidth:360}}>
-          <div style={{fontSize:14,fontWeight:700,color:C.text,marginBottom:16,fontFamily:"monospace"}}>{t("when_workout2")}</div>
+          <div style={{fontSize:14,fontWeight:700,color:C.text,marginBottom:16,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{t("when_workout2")}</div>
           <div style={{marginBottom:12}}>
-            <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:6}}>{t("sport_date")}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>{t("sport_date")}</div>
             <input type="date" value={planDate} min={localToday()} aria-label={t("sport_date")}
               onChange={e=>setPlanDate(e.target.value)}
-              style={{colorScheme:"dark",width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.accent,fontSize:16,fontFamily:"monospace",outline:"none"}}/>
+              style={{colorScheme:"dark",width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.accent,fontSize:16,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none"}}/>
           </div>
           <div style={{marginBottom:20}}>
-            <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:6}}>{t("time_label2")}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>{t("time_label2")}</div>
             <input type="time" value={planTime} aria-label={t("time_label2")}
               onChange={e=>setPlanTime(e.target.value)}
-              style={{colorScheme:"dark",width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.accent,fontSize:16,fontFamily:"monospace",outline:"none"}}/>
+              style={{colorScheme:"dark",width:"100%",background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.accent,fontSize:16,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none"}}/>
           </div>
           <div style={{display:"flex",gap:10}}>
             <Btn full onClick={()=>setShowDatePicker(false)} style={{flex:1}}>{t("cancel_btn2")}</Btn>
@@ -10083,9 +10112,9 @@ function FoodVisionScreen({tgId,onBack,mealType,onNav}){
       <Kicker>{t("ai_nutrition_title")}</Kicker>
       <Hero>{t("photo_kbju_title2")}</Hero>
       {onNav&&<div style={{display:"flex",gap:6,marginTop:10}}>
-        <span aria-current="page" style={{padding:"6px 14px",borderRadius:16,fontSize:12,fontFamily:"monospace",background:C.accent,color:C.bg}}>{t("fv_mode_dish")}</span>
+        <span aria-current="page" style={{padding:"6px 14px",borderRadius:16,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",background:C.accent,color:C.bg}}>{t("fv_mode_dish")}</span>
         <button type="button" onClick={()=>onNav("label_scan",{meal_type:mealType})} style={{background:"none",font:"inherit",padding:"6px 14px",borderRadius:16,fontSize:12,cursor:"pointer",
-          fontFamily:"monospace",border:`0.5px solid ${C.border}`,color:C.muted}}><span aria-hidden="true">🏷</span> {t("fv_mode_label")}</button>
+          fontFamily:"inherit",fontVariantNumeric:"tabular-nums",border:`0.5px solid ${C.border}`,color:C.muted}}><span aria-hidden="true">🏷</span> {t("fv_mode_label")}</button>
       </div>}
       <div style={{color:C.muted,fontSize:13,marginTop:4,marginBottom:20}}>{t("photo_kbju_hint")}</div>
       <input ref={inputRef} type="file" accept="image/*"
@@ -10127,11 +10156,11 @@ function FoodVisionScreen({tgId,onBack,mealType,onNav}){
             {!result&&!loading&&<Btn accent full onClick={analyze} style={{flex:2}}>{t("analyze_btn2")}</Btn>}
           </div>
           {!result&&!loading&&<Btn full onClick={recropCurrentPhoto}>{t("fv_perekadrirovat")}</Btn>}
-          {quota&&!result&&<div style={{fontSize:11,color:C.muted,textAlign:"center",marginTop:8,fontFamily:"monospace"}}>
+          {quota&&!result&&<div style={{fontSize:12,color:C.muted,textAlign:"center",marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
             {t("food_quota_left").replace("{left}",Math.max(0,quota.limit-quota.used)).replace("{limit}",quota.limit)}</div>}
         </div>
       )}
-      {loading&&<Card><div style={{textAlign:"center",padding:"16px 0",color:C.accent,fontFamily:"monospace",fontSize:12,letterSpacing:2}}>{t("analyzing_photo2")}</div></Card>}
+      {loading&&<Card><div style={{textAlign:"center",padding:"16px 0",color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2}}>{t("analyzing_photo2")}</div></Card>}
       {error&&(
         <Card>
           <div role="alert" style={{color:C.danger,fontSize:13,textAlign:"center",padding:"8px 0",marginBottom:result?8:0}}>{error}</div>
@@ -10153,18 +10182,18 @@ function FoodVisionScreen({tgId,onBack,mealType,onNav}){
               </div>
               <div style={{textAlign:"right"}}>
                 <div style={{fontSize:24,fontWeight:700,color:C.accent}}>{result.calories}</div>
-                <div style={{fontSize:11,color:C.muted}}>{t("kcal_short")}</div>
+                <div style={{fontSize:12,color:C.muted}}>{t("kcal_short")}</div>
               </div>
             </div>
             <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:8,marginBottom:10}}>
               {[{l:t("proteins_label"),v:result.protein_g},{l:t("fats_label"),v:result.fat_g},{l:t("carbs_label"),v:result.carbs_g}].map((m,i)=>(
                 <div key={i} style={{textAlign:"center",background:C.bg,borderRadius:8,padding:"8px 4px"}}>
-                  <div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{m.l}</div>
+                  <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{m.l}</div>
                   <Mono size={15}>{m.v} {t("u_g")}</Mono>
                 </div>
               ))}
             </div>
-            <div style={{fontSize:11,color:confColor[result.confidence]||C.muted,fontFamily:"monospace"}}>
+            <div style={{fontSize:12,color:confColor[result.confidence]||C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
               {t("ui_tochnost")} {confLabel[result.confidence]||result.confidence}
             </div>
             {result.note&&<div style={{fontSize:12,color:C.muted,marginTop:6}}>{result.note}</div>}
@@ -10188,7 +10217,7 @@ function FoodVisionScreen({tgId,onBack,mealType,onNav}){
           )}
           {saved?(
             <div role="status" style={{background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,
-              padding:"12px",fontSize:13,color:C.success,fontFamily:"monospace",textAlign:"center"}}>
+              padding:"12px",fontSize:13,color:C.success,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center"}}>
               {t("saved_to_diary")}
             </div>
           ):!editing&&(
@@ -10211,7 +10240,7 @@ function FoodVisionScreen({tgId,onBack,mealType,onNav}){
 // ─── NUTRITION ────────────────────────────────────────────────────────────────
 
 function NutritionScreen({tgId,onBack,onNav}){
-  const MEALS=[{type:"breakfast",label:t("meal_breakfast"),icon:"🌅"},{type:"lunch",label:t("meal_lunch"),icon:"☀️"},{type:"dinner",label:t("meal_dinner"),icon:"🌙"},{type:"snack",label:t("meal_snack"),icon:"🍎"}];
+  const MEALS=[{type:"breakfast",label:t("meal_breakfast"),icon:"sunrise"},{type:"lunch",label:t("meal_lunch"),icon:"sun"},{type:"dinner",label:t("meal_dinner"),icon:"moon"},{type:"snack",label:t("meal_snack"),icon:"apple"}];
   const [data,setData]=useState(null);
   const [error,setError]=useState(null);
   // Дата по местному времени — сервер теперь тоже делит питание на сутки по UTC+5.
@@ -10230,6 +10259,27 @@ function NutritionScreen({tgId,onBack,onNav}){
   const [editLogWeight,setEditLogWeight]=useState(300);
   const [editLogBusy,setEditLogBusy]=useState(false);
   const isToday=viewDate===localToday();
+  // «Как вчера»: вчерашний приём пищи одним касанием
+  const [yLogs,setYLogs]=useState([]);
+  const [copying,setCopying]=useState(null);
+  useEffect(()=>{
+    if(!tgId)return;
+    fetch(`${API}/nutrition/${tgId}/history?date=${shiftDay(localToday(),-1)}`).then(r=>r.json())
+      .then(d=>setYLogs((d.logs||d.today_logs||[]).filter(l=>l.meal_type!=="water"))).catch(()=>{});
+  },[tgId]);
+  async function copyYesterday(type){
+    if(copying)return;
+    setCopying(type);
+    try{
+      for(const l of yLogs.filter(x=>x.meal_type===type)){
+        const r=await fetch(`${API}/nutrition/${tgId}`,{method:"POST",headers:{"Content-Type":"application/json"},
+          body:JSON.stringify({meal_name:l.meal_name,kcal:l.kcal||0,protein:l.protein||0,fat:l.fat||0,carb:l.carb||0,meal_type:type})});
+        if(!r.ok)throw new Error("HTTP "+r.status);
+      }
+      haptic.notify("success");
+    }catch(e){alert(t("err_save_failed").replace("{err}",e.message));}
+    finally{setCopying(null);load();}
+  }
 
   // Норма воды: вес(кг) * 30мл / 250мл = стаканов (мин 6, макс 12)
   const waterGoal=data?.water_norm_glasses||8;
@@ -10308,75 +10358,76 @@ function NutritionScreen({tgId,onBack,onNav}){
 
     <div style={{display:"flex",alignItems:"center",gap:8,marginTop:8,marginBottom:16}}>
       <button onClick={()=>setViewDate(shiftDay(viewDate,-1))} aria-label={t("a11y_prev_day")} style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"6px 14px",color:C.text,cursor:"pointer",fontSize:16}}>‹</button>
-      <div aria-live="polite" style={{flex:1,textAlign:"center",fontFamily:"monospace",fontSize:12,color:isToday?C.accent:C.muted}}>{isToday?t("today"):new Date(viewDate+"T12:00:00").toLocaleDateString(dateLocale(),{day:"numeric",month:"short"})}</div>
+      <div aria-live="polite" style={{flex:1,textAlign:"center",fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:isToday?C.accent:C.muted}}>{isToday?t("today"):new Date(viewDate+"T12:00:00").toLocaleDateString(dateLocale(),{day:"numeric",month:"short"})}</div>
       {!isToday&&<button onClick={()=>setViewDate(localToday())} aria-label={t("a11y_to_today")} style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"6px 14px",color:C.text,cursor:"pointer",fontSize:16}}>›</button>}
     </div>
 
-    <Card accent style={{marginBottom:12}}>
-      <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-end",marginBottom:8}}>
-        <Mono>{totals.kcal||0} <span style={{fontSize:13,color:C.muted,fontWeight:400}}>{t("kcal_short")}</span></Mono>
-        <span style={{fontFamily:"monospace",fontSize:11,color:C.muted}}>{t("nut_cel")} {data.target_kcal||2000}</span>
+    <Card style={{marginBottom:12}}>
+      <div style={{display:"flex",justifyContent:"space-between",alignItems:"baseline",marginBottom:10}}>
+        <span style={{fontSize:30,fontWeight:700,color:C.text,fontVariantNumeric:"tabular-nums"}}>{totals.kcal||0} <span style={{fontSize:14,color:C.muted,fontWeight:400}}>/ {data.target_kcal||2000} {t("kcal_short")}</span></span>
+        {(data.target_kcal||2000)>(totals.kcal||0)&&<span style={{fontSize:14,color:C.accent}}>{t("v2_left").replace("{n}",(data.target_kcal||2000)-(totals.kcal||0))}</span>}
       </div>
       <ProgressBar pct={pct}/>
-      <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:6,marginTop:10}}>
-        {[{l:t("u_prot"),v:totals.protein||0},{l:t("u_fat"),v:totals.fat||0},{l:t("u_carb"),v:totals.carb||0}].map((m,i)=><div key={i} style={{textAlign:"center"}}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{m.l} {t("nut_g")}</div><Mono size={13}>{Math.round(m.v)}</Mono></div>)}
+      <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr",gap:8,marginTop:14}}>
+        {[{l:t("v2_prot"),v:totals.protein||0},{l:t("v2_fat"),v:totals.fat||0},{l:t("v2_carb"),v:totals.carb||0}].map((m,i)=><div key={i}><div style={{fontSize:13,color:C.muted}}>{m.l}</div><div style={{fontSize:17,fontWeight:600,color:C.text,marginTop:1}}>{Math.round(m.v)} {t("u_g")}</div></div>)}
       </div>
     </Card>
 
-    <Card style={{marginBottom:16}}>
-      <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:10}}>
-        <Kicker>{t("water_label")}</Kicker>
-        <span style={{fontFamily:"monospace",fontSize:11,color:C.muted}}>{glasses}/{waterGoal} {t("glasses_unit")} · {waterGoal*250}{t("nut_ml")}</span>
+    <Card style={{marginBottom:12}}>
+      <div style={{display:"flex",alignItems:"center",gap:8,marginBottom:10}}>
+        <Icon name="drop" size={20} color="#4DB8FF"/>
+        <span style={{fontSize:15,fontWeight:600,color:C.text}}>{t("v2_water")}</span>
+        <span style={{marginLeft:"auto",fontSize:13,color:C.muted}}>{glasses} / {waterGoal} {t("glasses_unit")}</span>
       </div>
-      <div style={{display:"flex",gap:6,flexWrap:"wrap",marginBottom:glasses===0&&isToday?8:0}}>
+      <div style={{display:"flex",gap:5}}>
         {Array.from({length:waterGoal},(_,i)=>(
           <button key={i} onClick={()=>isToday&&setWater(i<glasses?i:i+1)}
             aria-label={t("a11y_glass").replace("{n}",i+1)} aria-pressed={i<glasses} aria-disabled={!isToday||undefined}
-            style={{width:36,height:36,borderRadius:8,
-              border:`0.5px solid ${i<glasses?"rgba(0,180,255,0.5)":C.border}`,
-              background:i<glasses?"rgba(0,180,255,0.25)":"rgba(0,180,255,0.05)",
-              fontSize:16,cursor:isToday?"pointer":"default",
-              color:i<glasses?"rgba(0,180,255,1)":"rgba(0,180,255,0.3)"}}>
-            {i<glasses?"💧":"◯"}
-          </button>
+            style={{flex:1,minWidth:0,height:46,padding:0,borderRadius:"5px 5px 11px 11px",border:`1px solid ${i<glasses?"#4DB8FF":"#444444"}`,
+              background:i<glasses?"#4DB8FF":"none",cursor:isToday?"pointer":"default"}}/>
         ))}
       </div>
-      {glasses===0&&isToday&&<div style={{fontSize:11,color:"rgba(0,180,255,0.85)",fontFamily:"monospace"}}>{t("water_tap_hint")}</div>}
     </Card>
 
     {MEALS.map(meal=>{
       const ml=logsFor(meal.type);const mt=totalFor(meal.type);
-      return<Card key={meal.type} style={{marginBottom:12}}>
-        <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",marginBottom:ml.length>0?10:0}}>
-          <div style={{display:"flex",alignItems:"center",gap:8}}>
-            <span aria-hidden="true" style={{fontSize:20}}>{meal.icon}</span>
-            <div>
-              <div style={{fontWeight:600,fontSize:14,color:C.text}}>{meal.label}</div>
-              {ml.length>0&&<div style={{fontSize:10,color:C.muted,fontFamily:"monospace"}}>{mt.kcal} {t("kcal_unit")} · {t("u_prot")}{Math.round(mt.protein)} {t("u_fat")}{Math.round(mt.fat)} {t("u_carb")}{Math.round(mt.carb)}</div>}
+      const yl=isToday&&!ml.length?yLogs.filter(x=>x.meal_type===meal.type):[];
+      const act={width:44,height:44,borderRadius:10,border:"none",background:"#303030",display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer",padding:0};
+      return<Card key={meal.type} pad="10px 12px 10px 16px" style={{marginBottom:8}}>
+        <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",gap:8,marginBottom:ml.length>0?6:0}}>
+          <div style={{display:"flex",alignItems:"center",gap:10,minWidth:0}}>
+            <Icon name={meal.icon} size={21} color="#FFA25E"/>
+            <div style={{minWidth:0}}>
+              <div style={{fontWeight:600,fontSize:15,color:C.text}}>{meal.label}</div>
+              {ml.length>0&&<div style={{fontSize:13,color:C.muted}}>{mt.kcal} {t("kcal_unit")}</div>}
             </div>
           </div>
-          {isToday&&<div style={{display:"flex",gap:6}}>
-            <button onClick={()=>onNav&&onNav("food_vision",{meal_type:meal.type})} aria-label={`${t("a11y_by_photo")}: ${meal.label}`} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:8,padding:"5px 8px",color:C.muted,fontSize:13,cursor:"pointer"}}>📷</button>
-            <button onClick={()=>onNav&&onNav("food_search",{meal_type:meal.type})} aria-label={`${t("a11y_by_search")}: ${meal.label}`} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:8,padding:"5px 8px",color:C.muted,fontSize:13,cursor:"pointer"}}>🔍</button>
-            <button onClick={()=>{setAdding(adding===meal.type?null:meal.type);setForm({meal_name:"",kcal:"",protein:"",fat:"",carb:""}); }} aria-expanded={adding===meal.type} aria-label={adding===meal.type?t("a11y_close"):undefined} style={{background:adding===meal.type?"rgba(200,255,0,0.1)":"none",border:`0.5px solid ${adding===meal.type?C.accent:C.border}`,borderRadius:8,padding:"5px 10px",color:adding===meal.type?C.accent:C.muted,fontSize:12,cursor:"pointer"}}>{adding===meal.type?"✕":t("add_meal")}</button>
+          {isToday&&<div style={{display:"flex",gap:6,flexShrink:0}}>
+            <button onClick={()=>onNav&&onNav("food_vision",{meal_type:meal.type})} aria-label={`${t("a11y_by_photo")}: ${meal.label}`} style={act}><Icon name="camera" size={21} color={C.text}/></button>
+            <button onClick={()=>onNav&&onNav("food_search",{meal_type:meal.type})} aria-label={`${t("a11y_by_search")}: ${meal.label}`} style={act}><Icon name="search" size={21} color={C.text}/></button>
+            <button onClick={()=>{setAdding(adding===meal.type?null:meal.type);setForm({meal_name:"",kcal:"",protein:"",fat:"",carb:""}); }} aria-expanded={adding===meal.type} aria-label={adding===meal.type?t("a11y_close"):`${t("v2_add")}: ${meal.label}`} style={act}><Icon name={adding===meal.type?"close":"plus"} size={21} color={C.text}/></button>
           </div>}
         </div>
+        {yl.length>0&&<button onClick={()=>copyYesterday(meal.type)} disabled={!!copying} style={{width:"100%",minHeight:44,marginTop:8,padding:"6px 12px",borderRadius:10,border:"1px dashed #555555",background:"none",color:C.text,fontFamily:"inherit",fontSize:14,textAlign:"left",display:"flex",alignItems:"center",gap:8,cursor:"pointer",opacity:copying?0.6:1}}>
+          <Icon name="repeat" size={18}/><span style={{color:C.accent,whiteSpace:"nowrap"}}>{t("v2_yesterday")}</span>
+          <span style={{flex:1,minWidth:0,overflow:"hidden",textOverflow:"ellipsis",whiteSpace:"nowrap"}}>{yl.map(x=>x.meal_name).join(", ")}</span>
+          <span style={{color:C.muted,whiteSpace:"nowrap"}}>{yl.reduce((n,x)=>n+(x.kcal||0),0)} {t("kcal_short")}</span></button>}
         {ml.map(l=>(
           <Fragment key={l.id}>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"center",padding:"8px 0",borderTop:`0.5px solid ${C.border}`}}>
             <div style={{flex:1}}>
               <div style={{fontSize:13,color:C.text}}>{l.meal_name}</div>
-              <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginTop:2}}>{t("u_prot")}{l.protein}{t("u_g")} · {t("u_fat")}{l.fat}{t("u_g")} · {t("u_carb")}{l.carb}{t("u_g")}</div>
+              <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:2}}>{t("u_prot")}{l.protein}{t("u_g")} · {t("u_fat")}{l.fat}{t("u_g")} · {t("u_carb")}{l.carb}{t("u_g")}</div>
             </div>
-            <div style={{display:"flex",alignItems:"center",gap:8,flexShrink:0}}>
-              <Mono size={13}>{l.kcal} <span style={{fontSize:10,color:C.muted,fontWeight:400}}>{t("kcal_short")}</span></Mono>
-              {l.id&&isToday&&<button onClick={()=>{setEditingLog(editingLog===l.id?null:l.id);setEditLogText("");setEditLogWeight(300);}} aria-label={`${t("a11y_edit")}: ${l.meal_name}`} aria-expanded={editingLog===l.id} style={{background:"none",border:`0.5px solid ${C.border}`,borderRadius:6,padding:"2px 7px",color:C.muted,fontSize:11,cursor:"pointer"}}>✏️</button>}
-              {l.id&&isToday&&<button onClick={()=>deleteLog(l.id)} aria-label={`${t("a11y_delete")}: ${l.meal_name}`} style={{background:"none",border:`0.5px solid ${C.danger}`,borderRadius:6,padding:"2px 7px",color:C.danger,fontSize:11,cursor:"pointer"}}>✕</button>}
+            <div style={{display:"flex",alignItems:"center",gap:0,flexShrink:0}}>
+              <Mono size={14} color={C.text}>{l.kcal} <span style={{fontSize:12,color:C.muted,fontWeight:400}}>{t("kcal_short")}</span></Mono>
+              {l.id&&isToday&&<button onClick={()=>{setEditingLog(editingLog===l.id?null:l.id);setEditLogText("");setEditLogWeight(300);}} aria-label={`${t("a11y_edit")}: ${l.meal_name}`} aria-expanded={editingLog===l.id} style={{width:40,height:44,background:"none",border:"none",padding:0,display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}><Icon name="edit" size={18} color="#A3A3A3"/></button>}
+              {l.id&&isToday&&<button onClick={()=>deleteLog(l.id)} aria-label={`${t("a11y_delete")}: ${l.meal_name}`} style={{width:40,height:44,background:"none",border:"none",padding:0,display:"flex",alignItems:"center",justifyContent:"center",cursor:"pointer"}}><Icon name="close" size={18} color="#A3A3A3"/></button>}
             </div>
           </div>
           {editingLog===l.id&&(
             <div style={{padding:"8px 0",borderTop:`0.5px solid ${C.border}`}}>
-              <div style={{fontSize:11,color:C.muted,marginBottom:6}}>{t("nut_isprav_nazvanie_sostav_kbzhu")}</div>
+              <div style={{fontSize:12,color:C.muted,marginBottom:6}}>{t("nut_isprav_nazvanie_sostav_kbzhu")}</div>
               <input value={editLogText} maxLength={500} onChange={e=>setEditLogText(e.target.value)} aria-label={t("nut_isprav_nazvanie_sostav_kbzhu")}
                 placeholder={t("nut_naprimer_risovaya_kasha_s")}
                 style={{width:"100%",background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"8px 12px",color:C.text,fontSize:13,outline:"none",marginBottom:8}}/>
@@ -10417,7 +10468,7 @@ function NutritionScreen({tgId,onBack,onNav}){
       {aiOpen&&<div style={{marginTop:12,paddingTop:12,borderTop:`0.5px solid ${C.border}`}}>
         <div style={{display:"flex",gap:8,alignItems:"center",marginBottom:8}}>
           <VoiceRecorder tgId={tgId} disabled={aiLoading} onTranscribed={text=>setAiQ(prev=>prev?prev+" "+text:text)}/>
-          <div style={{fontSize:11,color:C.muted}}>{t("or_write")}</div>
+          <div style={{fontSize:12,color:C.muted}}>{t("or_write")}</div>
         </div>
         <textarea value={aiQ} onChange={e=>setAiQ(e.target.value)} aria-label={t("ask_trainer")}
           placeholder={t("nut_naprimer_chto_mne_ne")}
@@ -10534,7 +10585,7 @@ function LabelScanScreen({tgId,onBack,onNav,mealType}){
     finally{setSaving(false);}
   }
   const field=(k,label,num)=><div style={{flex:1,minWidth:0}}>
-    <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{label}</div>
+    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{label}</div>
     <input value={form[k]} inputMode={num?"decimal":undefined} onChange={e=>{const v=e.target.value;setForm(f=>({...f,[k]:v}));}} aria-label={label}
       style={{width:"100%",background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"9px 8px",color:C.text,
         fontSize:14,outline:"none",boxSizing:"border-box",fontFamily:num?"monospace":"inherit"}}/>
@@ -10555,10 +10606,10 @@ function LabelScanScreen({tgId,onBack,onNav,mealType}){
         <Btn full onClick={()=>inputRef.current?.click()} style={{flex:1}}>{t("other_photo2")}</Btn>
         {!form&&<Btn accent full onClick={read} disabled={loading} style={{flex:2}}>{loading?"…":t("label_read_btn")}</Btn>}
       </div>
-      {quota&&!form&&<div style={{fontSize:11,color:C.muted,textAlign:"center",marginTop:8,fontFamily:"monospace"}}>
+      {quota&&!form&&<div style={{fontSize:12,color:C.muted,textAlign:"center",marginTop:8,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
         {t("food_quota_left").replace("{left}",Math.max(0,quota.limit-quota.used)).replace("{limit}",quota.limit)}</div>}
     </div>}
-    {loading&&<Card style={{marginBottom:12}}><div style={{textAlign:"center",padding:"14px 0",color:C.accent,fontFamily:"monospace",fontSize:12,letterSpacing:2}}>{t("label_reading")}</div></Card>}
+    {loading&&<Card style={{marginBottom:12}}><div style={{textAlign:"center",padding:"14px 0",color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2}}>{t("label_reading")}</div></Card>}
     {error&&<Card style={{marginBottom:12}}>
       <div role="alert" style={{color:C.danger,fontSize:13,textAlign:"center",lineHeight:1.5}}>{error}</div>
       {limitHit&&<PremiumNudge tgId={tgId} kind="food" onNav={onNav} style={{marginTop:8}}/>}
@@ -10577,20 +10628,20 @@ function LabelScanScreen({tgId,onBack,onNav,mealType}){
         </div>
       </Card>
       {done==="only"?<Card accent style={{marginBottom:12}}><div style={{fontSize:13,color:C.accent,textAlign:"center"}}>{t("label_saved_only")}</div></Card>
-      :done==="log"?<div style={{textAlign:"center",color:C.accent,fontFamily:"monospace",fontSize:14,padding:20}}>{t("added_done")}</div>
+      :done==="log"?<div style={{textAlign:"center",color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:14,padding:20}}>{t("added_done")}</div>
       :<Fragment>
         <Kicker>{t("label_portion")}</Kicker>
         <div style={{display:"flex",gap:8,flexWrap:"wrap",margin:"6px 0 8px"}}>
           {[...(form.serving_g?[form.serving_g]:[]),50,100,200,300].filter((x,i,a)=>a.indexOf(x)===i).map(x=>
             <button key={x} onClick={()=>setWeight(String(x))} style={{padding:"6px 12px",borderRadius:8,fontSize:12,cursor:"pointer",
               background:weight===String(x)?C.accent:C.card,border:`0.5px solid ${weight===String(x)?C.accent:C.border}`,
-              color:weight===String(x)?C.bg:C.text,fontFamily:"monospace"}}>
+              color:weight===String(x)?C.bg:C.text,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
               {x===form.serving_g?`${x}${t("u_g")} · ${t("label_pack_portion")}`:`${x}${t("u_g")}`}</button>)}
         </div>
         <input type="number" value={weight} onChange={e=>setWeight(e.target.value)} aria-label={t("label_portion")}
           style={{width:"100%",background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 14px",color:C.text,
             fontSize:14,outline:"none",boxSizing:"border-box",marginBottom:10}}/>
-        {tot&&<div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginBottom:12}}>
+        {tot&&<div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:12}}>
           {t("label_total").replace("{w}",w)}: <span style={{color:C.accent}}>{tot.kcal} {t("kcal_short")}</span> · {t("u_prot")}{tot.p} · {t("u_fat")}{tot.f} · {t("u_carb")}{tot.c}
         </div>}
         <div style={{marginBottom:14}}><Kicker>{t("meal_section")}</Kicker><Sel value={meal} label={t("meal_section")} onChange={setMeal} options={MEAL_OPTS}/></div>
@@ -10676,19 +10727,19 @@ function FoodSearchScreen({tgId,onBack,onNav,mealType}){
       <BackBtn onBack={()=>setSel(null)}/>
       <Kicker>{t("add_product_btn")}</Kicker>
       <Hero style={{marginBottom:16}}>{foodName(sel)}</Hero>
-      {sel.brand&&<div style={{fontFamily:"monospace",fontSize:11,color:C.muted,marginBottom:4}}>{sel.brand}</div>}
+      {sel.brand&&<div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted,marginBottom:4}}>{sel.brand}</div>}
       {sel.supplement_type&&<Tag color={C.accent} style={{marginBottom:12}}>{sel.supplement_type}</Tag>}
 
       <Card accent style={{marginBottom:16}}>
         <div style={{display:"grid",gridTemplateColumns:"1fr 1fr 1fr 1fr",gap:8,textAlign:"center"}}>
           {[{l:t("calories_short"),v:calc.kcal},{l:t("nut_belki"),v:calc.protein+t("u_g")},{l:t("nut_zhiry"),v:calc.fat+t("u_g")},{l:t("carbs_short"),v:calc.carb+t("u_g")}].map((m,i)=>(
-            <div key={i}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:2}}>{m.l}</div><Mono size={14}>{m.v}</Mono></div>
+            <div key={i}><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:2}}>{m.l}</div><Mono size={14}>{m.v}</Mono></div>
           ))}
         </div>
-        <div style={{fontSize:10,color:C.muted,fontFamily:"monospace",textAlign:"center",marginTop:8}}>{t("fs_na")} {weight}{t("u_g")}</div>
+        <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center",marginTop:8}}>{t("fs_na")} {weight}{t("u_g")}</div>
       </Card>
 
-      {sel.serving_size_g&&<div style={{fontFamily:"monospace",fontSize:11,color:C.muted,marginBottom:12}}>
+      {sel.serving_size_g&&<div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted,marginBottom:12}}>
         {t("ui_1_porciya")} {sel.serving_size_g}{t("u_g")}
         {sel.servings_per_pack&&` · ${t("sup_per_pack").replace("{n}",sel.servings_per_pack)}`}
       </div>}
@@ -10704,7 +10755,7 @@ function FoodSearchScreen({tgId,onBack,onNav,mealType}){
               style={{padding:"6px 14px",borderRadius:8,fontSize:12,cursor:"pointer",
                 background:weight===String(w)?C.accent:C.card,
                 border:`0.5px solid ${weight===String(w)?C.accent:C.border}`,
-                color:weight===String(w)?C.bg:C.text,fontFamily:"monospace"}}>
+                color:weight===String(w)?C.bg:C.text,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
               {w===sel.serving_size_g?t("one_portion"):w+t("u_g")}
             </button>
           ))}
@@ -10720,7 +10771,7 @@ function FoodSearchScreen({tgId,onBack,onNav,mealType}){
       </div>
 
       {saved
-        ?<div style={{textAlign:"center",color:C.accent,fontFamily:"monospace",fontSize:14,padding:20}}>{t("added_done")}</div>
+        ?<div style={{textAlign:"center",color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:14,padding:20}}>{t("added_done")}</div>
         :<Btn accent full onClick={logProduct} disabled={saving||!weight||parseFloat(weight)<=0}>
           {saving?t("saving"):t("add_meal2")}
         </Btn>
@@ -10746,7 +10797,7 @@ function FoodSearchScreen({tgId,onBack,onNav,mealType}){
           style={{padding:"5px 12px",borderRadius:16,fontSize:12,cursor:"pointer",
             background:cat===c.v?C.accent:C.card,
             border:`0.5px solid ${cat===c.v?C.accent:C.border}`,
-            color:cat===c.v?C.bg:C.muted,fontFamily:"monospace"}}>
+            color:cat===c.v?C.bg:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
           {c.l}
         </button>
       ))}
@@ -10755,13 +10806,13 @@ function FoodSearchScreen({tgId,onBack,onNav,mealType}){
     {loading&&<Loader text={t("fs_poisk")}/>}
 
     {!loading&&results.length===0&&(q||cat)&&(
-      <div style={{textAlign:"center",color:C.muted,fontFamily:"monospace",fontSize:12,padding:32}}>
+      <div style={{textAlign:"center",color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,padding:32}}>
         {t("not_found_hint").toUpperCase()}
       </div>
     )}
 
     {!loading&&results.length===0&&!q&&!cat&&(
-      <div style={{textAlign:"center",color:C.muted,fontFamily:"monospace",fontSize:12,padding:32}}>
+      <div style={{textAlign:"center",color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,padding:32}}>
         {t("enter_name_or_cat")}
       </div>
     )}
@@ -10771,17 +10822,17 @@ function FoodSearchScreen({tgId,onBack,onNav,mealType}){
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
           <div style={{flex:1,minWidth:0}}>
             <div style={{fontSize:14,color:C.text,fontWeight:600,marginBottom:2}}>{foodName(p)}</div>
-            {p.brand&&<div style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{p.brand}</div>}
-            {p.category==="national"&&p.serving_size_g&&<div style={{fontSize:11,color:C.accent,fontFamily:"monospace"}}>
+            {p.brand&&<div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{p.brand}</div>}
+            {p.category==="national"&&p.serving_size_g&&<div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
               {t("food_portion_approx").replace("{n}",p.serving_size_g)}</div>}
-            <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:4}}>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:4}}>
               {t("u_prot")}{p.protein}{t("u_g")} · {t("u_fat")}{p.fat}{t("u_g")} · {t("u_carb")}{p.carbs}{t("u_g")}
             </div>
           </div>
           <div style={{flexShrink:0,textAlign:"right",marginLeft:12}}>
             <Mono size={15}>{p.calories}</Mono>
-            <div style={{fontSize:10,color:C.muted}}>{t("kcal_100g")}</div>
-            {p.supplement_type&&<Tag color={C.accent} style={{marginTop:4,fontSize:10}}>{p.supplement_type}</Tag>}
+            <div style={{fontSize:12,color:C.muted}}>{t("kcal_100g")}</div>
+            {p.supplement_type&&<Tag color={C.accent} style={{marginTop:4,fontSize:12}}>{p.supplement_type}</Tag>}
           </div>
         </div>
       </Card>
@@ -10832,11 +10883,11 @@ function SportLogScreen({tgId,onBack,initialSport=null}){
     <div style={{padding:"16px 16px 100px",textAlign:"center",paddingTop:60}}>
       <div style={{fontSize:52,marginBottom:16}}>{SPORTS.find(s=>s.v===sport)?.l.split(" ")[0]||"⚽"}</div>
       <Hero style={{textAlign:"center",marginBottom:8}}>{t("record_btn")}</Hero>
-      <div style={{color:C.muted,fontFamily:"monospace",fontSize:13,marginBottom:4}}>
+      <div style={{color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:13,marginBottom:4}}>
         {SPORTS.find(s=>s.v===sport)?.l} · {duration} {t("home_min")}
       </div>
-      {saved>0&&<div style={{color:C.accent,fontFamily:"monospace",fontSize:18,marginBottom:4}}>~{saved} {t("kcal_unit")}</div>}
-      <div style={{color:C.success,fontSize:12,fontFamily:"monospace",marginBottom:24}}>{t("pts_bonus")}</div>
+      {saved>0&&<div style={{color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:18,marginBottom:4}}>~{saved} {t("kcal_unit")}</div>}
+      <div style={{color:C.success,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:24}}>{t("pts_bonus")}</div>
       <div style={{display:"flex",gap:10}}>
         <Btn full onClick={()=>{setSaved(null);setNotes("");setDuration("60");}} style={{flex:1}}>{t("another_one")}</Btn>
         <Btn accent full onClick={onBack} style={{flex:1}}>{t("back")}</Btn>
@@ -10872,7 +10923,7 @@ function SportLogScreen({tgId,onBack,initialSport=null}){
             style={{padding:"6px 14px",borderRadius:8,fontSize:13,cursor:"pointer",
               background:duration===String(d)?C.accent:C.card,
               border:`0.5px solid ${duration===String(d)?C.accent:C.border}`,
-              color:duration===String(d)?C.bg:C.text,fontFamily:"monospace"}}>
+              color:duration===String(d)?C.bg:C.text,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
             {d}
           </button>
         ))}
@@ -10903,7 +10954,7 @@ function SportLogScreen({tgId,onBack,initialSport=null}){
       <input type="date" value={date} onChange={e=>setDate(e.target.value)} aria-label={t("sport_date")}
         style={{colorScheme:"dark",width:"100%",background:C.card,border:`0.5px solid ${C.border}`,
           borderRadius:8,padding:"10px 14px",color:C.accent,fontSize:14,
-          fontFamily:"monospace",outline:"none",marginTop:6}}/>
+          fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none",marginTop:6}}/>
     </div>
 
     <div style={{marginBottom:20}}>
@@ -10953,8 +11004,8 @@ function GamificationScreen({tgId,onBack,user}){
       }</div>
       <div style={{fontSize:22,fontWeight:700,color:rankColor,marginBottom:4}}>{data.rank_name}</div>
       <Mono size={32} color={rankColor}>{data.total_points}</Mono>
-      <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginTop:4}}>{t("pts_label")}</div>
-      <div style={{fontSize:12,color:C.accent,fontFamily:"monospace",marginTop:8}}>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:4}}>{t("pts_label")}</div>
+      <div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:8}}>
         {t("ui_ai_zaprosov_v_den")} {data.ai_limit}
       </div>
     </Card>
@@ -10962,10 +11013,10 @@ function GamificationScreen({tgId,onBack,user}){
     {data.next_rank&&<Card style={{marginBottom:16}}>
       <div style={{display:"flex",justifyContent:"space-between",marginBottom:8}}>
         <Kicker>{t("next_rank")}</Kicker>
-        <span style={{fontFamily:"monospace",fontSize:11,color:C.muted}}>{data.pts_to_next} {t("pts_short")}</span>
+        <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted}}>{data.pts_to_next} {t("pts_short")}</span>
       </div>
       <ProgressBar pct={data.progress_pct}/>
-      <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:6}}>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6}}>
         {t("ui_sleduyuschiy")} {
           {athlete:t("gam_atlet"),champion:t("gam_chempion"),legend:t("gam_legenda")}[data.next_rank]
         } ({data.next_rank_pts} {t("ui_ball")}
@@ -10984,7 +11035,7 @@ function GamificationScreen({tgId,onBack,user}){
           <div key={i} style={{display:"flex",justifyContent:"space-between",padding:"6px 0",
             borderBottom:i<3?`0.5px solid ${C.border}`:"none"}}>
             <span style={{fontSize:13,color:C.text}}>{r.icon} {r.l}</span>
-            <span style={{fontFamily:"monospace",fontSize:13,color:C.accent}}>+{r.pts}</span>
+            <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:13,color:C.accent}}>+{r.pts}</span>
           </div>
         ))}
       </div>
@@ -11006,9 +11057,9 @@ function GamificationScreen({tgId,onBack,user}){
               <div style={{fontSize:13,color:r.unlocked?C.text:C.muted,fontWeight:r.unlocked?600:400}}>
                 {r.name} {r.unlocked?"✓":""}
               </div>
-              <div style={{fontSize:11,color:C.muted}}>{r.desc}</div>
+              <div style={{fontSize:12,color:C.muted}}>{r.desc}</div>
             </div>
-            <span style={{fontFamily:"monospace",fontSize:12,color:r.unlocked?C.accent:C.muted,flexShrink:0}}>
+            <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:r.unlocked?C.accent:C.muted,flexShrink:0}}>
               +{r.pts}
             </span>
           </div>
@@ -11023,7 +11074,7 @@ function GamificationScreen({tgId,onBack,user}){
           <div key={i} style={{display:"flex",justifyContent:"space-between",fontSize:12,padding:"4px 0",
             borderBottom:i<4?`0.5px solid ${C.border}`:"none"}}>
             <span style={{color:C.muted}}>{reasonLabels[r.reason]||r.reason}</span>
-            <span style={{color:C.accent,fontFamily:"monospace"}}>+{r.pts}</span>
+            <span style={{color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>+{r.pts}</span>
           </div>
         ))}
       </div>
@@ -11038,6 +11089,45 @@ function GamificationScreen({tgId,onBack,user}){
 // Свои линейные значки в цвет приложения вместо эмодзи: эмодзи на каждом
 // телефоне свои и спорят с остальным интерфейсом.
 const ICON_PATHS={
+  home:<path d="M3.5 11 12 4l8.500 7v8.200a1 1 0 0 1-1 1H15v-6H9v6H4.500a1 1 0 0 1-1-1Z"/>,
+  food:<path d="M6 3.500v5.300a2.600 2.600 0 0 0 5.200 0V3.500M8.600 11.400v9.100M17.500 20.500v-7h-2.700c0-5 .8-8.300 2.700-10Z"/>,
+  gym:<path d="M6.500 7v10M3.500 9.500v5M17.500 7v10M20.500 9.500v5M6.500 12h11"/>,
+  chart:<path d="M3.500 17.500 9.500 11l4 3.500 7-8M15.500 6.500h5v5"/>,
+  drop:<path d="M12 3.500s6 6.600 6 10.900a6 6 0 0 1-12 0C6 10.100 12 3.500 12 3.500Z"/>,
+  run:<><circle cx="14.500" cy="4.800" r="1.900"/><path d="m7.500 20.500 3.200-4.700-2.700-2.900 2.700-4.500 3.700 2.700 3.600.9M10.700 8.400 7.300 9.700 6.200 13M12.800 14.800l2.700 5.700"/></>,
+  scale:<><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.500 9.500a5 5 0 0 1 7 0L13.500 12h-3Z"/></>,
+  cal:<path d="M4.500 6h15v13.500h-15ZM4.500 10.500h15M8.500 3.500V7M15.500 3.500V7"/>,
+  list:<path d="M8.500 6.500h11M8.500 12h11M8.500 17.500h11M4.500 6.500h.01M4.500 12h.01M4.500 17.500h.01"/>,
+  people:<><circle cx="9" cy="8.500" r="3.200"/><path d="M3 19.500c0-3.600 2.600-5.600 6-5.600s6 2 6 5.600M15.500 5.700a3.200 3.200 0 0 1 0 5.700M17.800 14.500c2 .8 3.200 2.500 3.200 5"/></>,
+  grid:<path d="M4.500 4.500h6v6h-6ZM13.500 4.500h6v6h-6ZM4.500 13.500h6v6h-6ZM13.500 13.500h6v6h-6Z"/>,
+  gear:<><circle cx="12" cy="12" r="3"/><path d="M12 3.500v2.600M12 17.900v2.600M3.500 12h2.600M17.900 12h2.600M6 6l1.800 1.800M16.200 16.200 18 18M18 6l-1.800 1.800M7.800 16.200 6 18"/></>,
+  target:<><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4"/></>,
+  cup:<path d="M7.500 4.500h9v5a4.500 4.500 0 0 1-9 0ZM7.500 6H4.500c0 3 1 4.500 3.300 4.800M16.500 6h3c0 3-1 4.500-3.300 4.800M12 14v3.500M8.500 20h7M9.500 17.500h5"/>,
+  medal:<><circle cx="12" cy="14.500" r="5.500"/><path d="m9 9.800-3-6.300M15 9.800l3-6.300M10 12.900h4"/></>,
+  bars:<path d="M5 19.500v-6M12 19.500v-14M19 19.500v-9.500"/>,
+  gift:<path d="M4.500 11.500h15v8.500h-15ZM3.500 7.500h17v4h-17ZM12 7.500V20M12 7.500c-4.500 0-5-4-2.500-4S12 7.500 12 7.500Zm0 0c4.500 0 5-4 2.500-4S12 7.500 12 7.500Z"/>,
+  globe:<><circle cx="12" cy="12" r="8.500"/><path d="M3.500 12h17M12 3.500c3 3 3 14 0 17M12 3.500c-3 3-3 14 0 17"/></>,
+  help:<><circle cx="12" cy="12" r="8.500"/><path d="M9.700 9.500c.3-3 5-2.700 4.700.2-.2 1.700-2.400 1.800-2.400 3.800M12 16.500h.01"/></>,
+  doc:<path d="M6.500 3.500h7.500l4 4v13h-11.500ZM13.500 3.500V8H18M9.500 12.500h5M9.500 16h5"/>,
+  timer:<><circle cx="12" cy="13.500" r="7"/><path d="M12 10v3.500l2.300 1.500M10 3.500h4"/></>,
+  check:<path d="m5 12.500 4.500 4.500L19 7.500"/>,
+  tape:<path d="M3.500 8.500h17v7h-17ZM7 8.500v3M10.500 8.500v4M14 8.500v3M17.500 8.500v4"/>,
+  bell:<path d="M6 16.500V11a6 6 0 0 1 12 0v5.500l1.500 1.500h-15ZM10 20.500h4"/>,
+  leaf:<path d="M5 19.500c0-9 4-14 14.500-14.500C20 15 15 19.500 8 17M5 19.500 13 11"/>,
+  pill:<path d="M8.200 20.300a4.500 4.500 0 0 1-6-6.400l6.300-6.300M8.500 7.600l2.700-2.700a4.500 4.500 0 0 1 6.400 6.400l-9 9M8.300 8l6.400 6.300"/>,
+  phone:<path d="M7.500 3.500h9v17h-9ZM11 17.500h2"/>,
+  news:<path d="m12 4 1.900 5.100L19 11l-5.100 1.900L12 18l-1.900-5.100L5 11l5.100-1.900ZM19 16.500v4M17 18.500h4"/>,
+  search:<><circle cx="11" cy="11" r="6"/><path d="m15.500 15.500 4.500 4.500"/></>,
+  plus:<path d="M12 5.500v13M5.500 12h13"/>,
+  minus:<path d="M5.500 12h13"/>,
+  edit:<path d="m5 19 .9-3.800L15.800 5.300l2.900 2.900-9.900 9.900Z"/>,
+  close:<path d="m6.500 6.500 11 11M17.500 6.500l-11 11"/>,
+  swap:<path d="M4.500 8.500h13l-3-3M19.500 15.500h-13l3 3"/>,
+  repeat:<path d="M5 11.500a7 7 0 0 1 12.300-4L19.500 10M19.500 5v5h-5M19 12.500a7 7 0 0 1-12.300 4L4.500 14M4.500 19v-5h5"/>,
+  sunrise:<path d="M3.500 18.500h17M7 15a5 5 0 0 1 10 0M12 3.500v3M5 7.500l1.800 1.800M19 7.500l-1.800 1.800"/>,
+  sun:<><circle cx="12" cy="12" r="4"/><path d="M12 3.500v2M12 18.500v2M3.500 12h2M18.500 12h2M6 6l1.400 1.400M16.600 16.600 18 18M18 6l-1.400 1.400M7.400 16.600 6 18"/></>,
+  moon:<path d="M19.500 14.500A8 8 0 0 1 9.500 4.500a8 8 0 1 0 10 10Z"/>,
+  apple:<path d="M12 7.500c-4-2.500-7.500.5-7 5 .5 4 3 7.500 5 7.500 1 0 1.300-.5 2-.5s1 .5 2 .5c2 0 4.500-3.500 5-7.500.5-4.500-3-7.500-7-5ZM12 7.500c0-2 1-3.500 3-4"/>,
   coach:<><path d="M5 4.5h14a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2h-7.5L7 21v-3.5H5a2 2 0 0 1-2-2v-9a2 2 0 0 1 2-2Z"/><circle cx="8.2" cy="11" r="1.05" fill="currentColor" stroke="none"/><circle cx="12" cy="11" r="1.05" fill="currentColor" stroke="none"/><circle cx="15.8" cy="11" r="1.05" fill="currentColor" stroke="none"/></>,
   camera:<><path d="M3 8.6a2 2 0 0 1 2-2h2.6l1.6-2.2h5.6l1.6 2.2H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/><circle cx="12" cy="13.1" r="3.6"/></>,
   bolt:<path d="M13.4 2.8 5 13.6h6.4l-.8 7.6L19 10.4h-6.4l.8-7.6Z"/>,
@@ -11153,7 +11243,7 @@ function PremiumNudge({tgId,kind,onNav,style={}}){
     <div style={{display:"flex",alignItems:"center",gap:10}}>
       <IconTile name="star" size={34}/>
       <span style={{fontSize:13,color:C.text,flex:1,lineHeight:1.4}}>{t(kind==="food"?"premium_nudge_food":"premium_nudge_ai").replace("{n}",n)}</span>
-      <span style={{fontSize:12,color:C.accent,fontFamily:"monospace",whiteSpace:"nowrap"}}>{t("premium_nudge_btn")} ›</span>
+      <span style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",whiteSpace:"nowrap"}}>{t("premium_nudge_btn")} ›</span>
     </div>
   </Card>;
 }
@@ -11176,7 +11266,7 @@ function TermsView({tgId,section}){
   return <div>
     <Kicker>{t("terms_kicker")}</Kicker>
     <Hero style={{fontSize:24}}>{t("terms_title")}</Hero>
-    <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:6}}>{t("terms_updated")}</div>
+    <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6}}>{t("terms_updated")}</div>
     <H>{t("terms_s_general_t")}</H><P>{t("terms_s_general_b")}</P>
     <H>{t("terms_s_data_t")}</H><P>{t("terms_s_data_b")}</P>
     <div ref={premRef} style={{scrollMarginTop:12}}><H>{t("terms_s_prem_t")}</H></div>
@@ -11286,7 +11376,7 @@ function PremiumScreen({tgId,onBack,onNav}){
   const plan=(pl,title,note,badge)=>pl&&<Card key={pl.id} accent={pl.id==="year"} style={{marginBottom:10}}>
     <div style={{display:"flex",alignItems:"baseline",gap:8}}>
       <div style={{fontSize:16,fontWeight:700,color:C.text}}>{title}</div>
-      {badge&&<span style={{fontSize:11,fontFamily:"monospace",color:C.bg,background:C.accent,borderRadius:6,padding:"2px 6px"}}>{badge}</span>}
+      {badge&&<span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.bg,background:C.accent,borderRadius:6,padding:"2px 6px"}}>{badge}</span>}
       <div style={{marginLeft:"auto",display:"flex",alignItems:"center",gap:6}}>
         <Mono size={20}>{pl.stars}</Mono><Icon name="star" size={18} fill="currentColor"/>
       </div>
@@ -11320,7 +11410,7 @@ function PremiumScreen({tgId,onBack,onNav}){
         <IconTile name={x.i}/>
         <div style={{flex:1}}>
           <div style={{fontSize:14,color:C.text,lineHeight:1.4}}>{x.l}</div>
-          {x.n&&<div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginTop:2}}>{x.n}</div>}
+          {x.n&&<div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:2}}>{x.n}</div>}
         </div>
       </div>)}
     </Card>
@@ -11335,7 +11425,7 @@ function PremiumScreen({tgId,onBack,onNav}){
     {msg&&<Card accent={!!msg.ok} style={{marginBottom:12}} pad="12px 14px">
       <div role="status" style={{fontSize:13,color:msg.ok?C.accent:C.text,lineHeight:1.5}}>{msg.text}</div>
     </Card>}
-    <div style={{fontSize:11,color:C.muted,lineHeight:1.6,marginTop:8}}>{t("premium_note")}</div>
+    <div style={{fontSize:12,color:C.muted,lineHeight:1.6,marginTop:8}}>{t("premium_note")}</div>
     {onNav&&<button type="button" onClick={()=>onNav("terms",{section:"premium"})}
       style={{display:"block",background:"none",border:"none",padding:0,font:"inherit",textAlign:"left",fontSize:12,color:C.accent,marginTop:10,cursor:"pointer"}}>{t("terms_premium_link")} ›</button>}
   </div>;
@@ -11452,7 +11542,7 @@ ${data.ref_link}`;
 
     <Card accent style={{marginBottom:16,textAlign:"center",padding:"20px 16px"}}>
       <Kicker>{t("referral_your_code")}</Kicker>
-      <div style={{fontSize:32,fontWeight:700,fontFamily:"monospace",color:C.accent,
+      <div style={{fontSize:32,fontWeight:700,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",color:C.accent,
         letterSpacing:4,margin:"8px 0"}}>{data.ref_code}</div>
       <div style={{fontSize:12,color:C.muted,marginBottom:12}}>{data.ref_link}</div>
       <div style={{display:"flex",gap:8}}>
@@ -11471,7 +11561,7 @@ ${data.ref_link}`;
       <Card style={{textAlign:"center"}}>
         <Kicker>{t("referral_bonus")}</Kicker>
         <Mono size={28}>{data.bonus_per_referral}</Mono>
-        <div style={{fontSize:11,color:C.muted}}>{t("pts_label")}</div>
+        <div style={{fontSize:12,color:C.muted}}>{t("pts_label")}</div>
       </Card>
     </div>
 
@@ -11486,7 +11576,7 @@ ${data.ref_link}`;
         ].map((s,i)=>(
           <div key={i} style={{display:"flex",gap:10,alignItems:"flex-start"}}>
             <div style={{width:22,height:22,borderRadius:"50%",background:C.accent,
-              color:C.bg,fontSize:11,fontWeight:700,display:"flex",alignItems:"center",
+              color:C.bg,fontSize:12,fontWeight:700,display:"flex",alignItems:"center",
               justifyContent:"center",flexShrink:0}}>{s.n}</div>
             <div style={{fontSize:13,color:C.text,paddingTop:3}}>{s.t}</div>
           </div>
@@ -11502,7 +11592,7 @@ ${data.ref_link}`;
             padding:"6px 0",borderBottom:i<data.referrals.length-1?`0.5px solid ${C.border}`:"none"}}>
             <span style={{fontSize:13,color:C.text}}>{r.name}{r.username?` @${r.username}`:""}</span>
             {/* Баллы приглашающему — после первой тренировки друга */}
-            <span style={{fontSize:11,fontFamily:"monospace",textAlign:"right",color:r.rewarded===false?C.muted:C.text}}>
+            <span style={{fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"right",color:r.rewarded===false?C.muted:C.text}}>
               {r.rewarded===false?t("ref_pending"):<><span style={{color:C.accent}}>+{data.bonus_per_referral}</span>{" · "}</>}
               {r.rewarded===false?"":(r.joined?new Date(r.joined).toLocaleDateString(dateLocale(),{day:"numeric",month:"short"}):"—")}
             </span>
@@ -11526,7 +11616,7 @@ function FoodGuideScreen({onBack}){
     <Card accent style={{marginBottom:10}}>
       <Kicker>{t("food_catalog_kbju")}</Kicker>
       <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:8,marginTop:8}}>
-        {[{l:t("calories_label"),v:sel.kcal,u:t("kcal_unit")},{l:t("fg_belok"),v:sel.protein,u:t("u_g")},{l:t("fats_label"),v:sel.fat,u:t("u_g")},{l:t("carbs_label"),v:sel.carb,u:t("u_g")}].map((m,i)=><div key={i}><div style={{fontSize:9,color:C.muted,fontFamily:"monospace"}}>{m.l}</div><Mono size={14}>{m.v} <span style={{fontSize:11,color:C.muted,fontWeight:400}}>{m.u}</span></Mono></div>)}
+        {[{l:t("calories_label"),v:sel.kcal,u:t("kcal_unit")},{l:t("fg_belok"),v:sel.protein,u:t("u_g")},{l:t("fats_label"),v:sel.fat,u:t("u_g")},{l:t("carbs_label"),v:sel.carb,u:t("u_g")}].map((m,i)=><div key={i}><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{m.l}</div><Mono size={14}>{m.v} <span style={{fontSize:12,color:C.muted,fontWeight:400}}>{m.u}</span></Mono></div>)}
       </div>
     </Card>
     {[{label:t("food_when"),value:sel.timing},{label:t("food_tips"),value:sel.tips},{label:t("food_best"),value:sel.best},{label:t("food_combines"),value:sel.combines},{label:t("food_avoid"),value:sel.avoid}].map((r,i)=><Card key={i} style={{marginBottom:8}}><Kicker>{r.label}</Kicker><div style={{fontSize:13,color:C.text,lineHeight:1.6,marginTop:4}}>{r.value}</div></Card>)}
@@ -11539,7 +11629,7 @@ function FoodGuideScreen({onBack}){
       {cats.map((c,i)=><Card key={i} onClick={()=>setSel(c)}>
         <div style={{display:"flex",gap:14,alignItems:"center"}}>
           <span style={{fontSize:32}}>{c.emoji}</span>
-          <div style={{flex:1}}><div style={{fontWeight:600,fontSize:15,color:C.text}}>{c.name}</div><div style={{fontSize:11,color:C.muted,marginTop:2,fontFamily:"monospace"}}>{c.kcal} {t("kcal_unit")} · {t("u_prot")} {c.protein}{t("u_g")} · {t("u_fat")} {c.fat}{t("u_g")} · {t("u_carb")} {c.carb}{t("u_g")}</div></div>
+          <div style={{flex:1}}><div style={{fontWeight:600,fontSize:15,color:C.text}}>{c.name}</div><div style={{fontSize:12,color:C.muted,marginTop:2,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{c.kcal} {t("kcal_unit")} · {t("u_prot")} {c.protein}{t("u_g")} · {t("u_fat")} {c.fat}{t("u_g")} · {t("u_carb")} {c.carb}{t("u_g")}</div></div>
           <span style={{color:C.accent,fontSize:16}}>→</span>
         </div>
       </Card>)}
@@ -11619,12 +11709,12 @@ function SupplementsScreen({onBack,user,onRetry=null}){
       <BackBtn onBack={()=>setSel(null)}/>
       <div style={{fontSize:40,marginBottom:8}}>{sel.icon}</div>
       <Kicker>{t("supps_cat")}</Kicker><Hero>{sel.name}</Hero>
-      <div style={{marginTop:8,marginBottom:16,fontSize:12,color:C.muted,fontFamily:"monospace"}}>{sel.evidence}</div>
+      <div style={{marginTop:8,marginBottom:16,fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{sel.evidence}</div>
       {warnings.length>0&&warnings.map((w,i)=><div key={i} style={{background:"#FF444422",border:`0.5px solid ${C.danger}`,borderRadius:10,padding:"10px 14px",marginBottom:10,fontSize:13,color:C.danger}}>{w}</div>)}
       <Card accent style={{marginBottom:10}}>
         <div style={{display:"flex",flexDirection:"column",gap:10}}>
-          <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{t("supp_dose_label")}{weight?" "+t("sup_your_weight").replace("{w}",weight):""}</div><div style={{fontSize:14,color:C.accent,fontWeight:600}}>{personalDose(sel)}</div></div>
-          <div><div style={{fontSize:9,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{t("when_take_section")}</div><div style={{fontSize:14,color:C.accent,fontWeight:600}}>{sel.timing}</div></div>
+          <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{t("supp_dose_label")}{weight?" "+t("sup_your_weight").replace("{w}",weight):""}</div><div style={{fontSize:14,color:C.accent,fontWeight:600}}>{personalDose(sel)}</div></div>
+          <div><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{t("when_take_section")}</div><div style={{fontSize:14,color:C.accent,fontWeight:600}}>{sel.timing}</div></div>
         </div>
       </Card>
       <Card style={{marginBottom:10}}><Kicker>{t("supp_desc")}</Kicker><div style={{fontSize:14,color:C.text,lineHeight:1.6,marginTop:6}}>{sel.tips}</div></Card>
@@ -11634,8 +11724,8 @@ function SupplementsScreen({onBack,user,onRetry=null}){
 
   return <div style={{padding:"16px 16px 100px"}}>
     <BackBtn onBack={onBack}/><Kicker>{t("supps_ref")}</Kicker><Hero>{t("supps_title2")}</Hero>
-    {user&&<div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginTop:6,marginBottom:8}}>{t("section_profile")} · {user.weight}{t("home_kg")} · {getLevelLabel(user.fitness_level)}</div>}
-    <div style={{background:"#FFB80015",border:`0.5px solid ${C.warn}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontSize:11,color:C.warn,lineHeight:1.6}}>
+    {user&&<div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginTop:6,marginBottom:8}}>{t("section_profile")} · {user.weight}{t("home_kg")} · {getLevelLabel(user.fitness_level)}</div>}
+    <div style={{background:"#FFB80015",border:`0.5px solid ${C.warn}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontSize:12,color:C.warn,lineHeight:1.6}}>
       {t("ui_primenenie_vitaminov_i_dobavok")}
     </div>
     <div style={{height:4}}/>
@@ -11650,8 +11740,8 @@ function SupplementsScreen({onBack,user,onRetry=null}){
                 <div style={{fontWeight:600,fontSize:15,color:C.text}}>{tSport(s)||s.name}</div>
                 {warnings.length>0&&<span style={{fontSize:14}}>⚠️</span>}
               </div>
-              <div style={{fontSize:11,color:C.muted,marginTop:2,fontFamily:"monospace"}}>{personalDose(s)}</div>
-              <div style={{fontSize:10,color:C.muted,marginTop:2}}>{s.evidence}</div>
+              <div style={{fontSize:12,color:C.muted,marginTop:2,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{personalDose(s)}</div>
+              <div style={{fontSize:12,color:C.muted,marginTop:2}}>{s.evidence}</div>
             </div>
             <span style={{color:C.accent,fontSize:16}}>→</span>
           </div>
@@ -11691,30 +11781,30 @@ function MeasurementsScreen({onBack,tgId}){
     <BackBtn onBack={onBack}/><Kicker>{t("measurements_cat")}</Kicker><Hero>{t("measurements_title2")}</Hero>
     <div style={{display:"flex",gap:0,margin:"16px 0",border:`0.5px solid ${C.border}`,borderRadius:10,overflow:"hidden"}}>
       {[{id:"add",label:t("add")},{id:"history",label:t("measurements_history")}].map(t=>(
-        <button key={t.id} onClick={()=>setView(t.id)} style={{flex:1,padding:"10px",background:view===t.id?C.accent:C.card,border:"none",color:view===t.id?C.bg:C.muted,fontFamily:"monospace",fontSize:11,fontWeight:700,cursor:"pointer"}}>
+        <button key={t.id} onClick={()=>setView(t.id)} style={{flex:1,padding:"10px",background:view===t.id?C.accent:C.card,border:"none",color:view===t.id?C.bg:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,fontWeight:700,cursor:"pointer"}}>
           {t.label}
         </button>
       ))}
     </div>
 
     {view==="add"&&<>
-      {saved&&<div style={{background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontFamily:"monospace",fontSize:12,color:C.success}}>{t("measurements_saved")}</div>}
+      {saved&&<div style={{background:"#00CC6622",border:`0.5px solid ${C.success}`,borderRadius:10,padding:"10px 14px",marginBottom:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.success}}>{t("measurements_saved")}</div>}
       <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:16}}>
         {fields.map(f=><Card key={f.key}>
           <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}>
             <div>
-              <div style={{fontSize:13,color:C.muted,fontFamily:"monospace",marginBottom:6}}>{f.label.toUpperCase()}</div>
+              <div style={{fontSize:13,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:6}}>{f.label.toUpperCase()}</div>
               <input type="number" value={form[f.key]} onChange={e=>setForm(p=>({...p,[f.key]:e.target.value}))} placeholder="0" aria-label={f.label}
-                style={{background:"none",border:"none",color:C.accent,fontSize:22,fontFamily:"monospace",fontWeight:700,width:80,outline:"none"}}/>
+                style={{background:"none",border:"none",color:C.accent,fontSize:22,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:80,outline:"none"}}/>
             </div>
-            <span style={{fontFamily:"monospace",fontSize:14,color:C.muted}}>{t("meas_sm")}</span>
+            <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:14,color:C.muted}}>{t("meas_sm")}</span>
           </div>
         </Card>)}
       </div>
       <Btn accent full onClick={save} disabled={saving||!Object.values(form).some(v=>v)}>
         {saving?t("saving"):t("save_measurements")}
       </Btn>
-      <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",textAlign:"center",marginTop:8}}>{t("measurements_hint")}</div>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center",marginTop:8}}>{t("measurements_hint")}</div>
     </>}
 
     {view==="history"&&(
@@ -11725,8 +11815,8 @@ function MeasurementsScreen({onBack,tgId}){
           <Kicker>{new Date(h.logged_at||h.created_at).toLocaleDateString(dateLocale(),{day:"numeric",month:"long"})}</Kicker>
           <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:"6px 16px",marginTop:8}}>
             {fields.map(f=>h[f.key]?<div key={f.key}>
-              <span style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{f.label}: </span>
-              <Mono size={13}>{h[f.key]} <span style={{fontSize:11,color:C.muted,fontWeight:400}}>{t("meas_sm")}</span></Mono>
+              <span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{f.label}: </span>
+              <Mono size={13}>{h[f.key]} <span style={{fontSize:12,color:C.muted,fontWeight:400}}>{t("meas_sm")}</span></Mono>
             </div>:null)}
           </div>
         </Card>)}
@@ -11763,25 +11853,25 @@ function CheckinScreen({onBack,tgId}){
     </Card>
     <div style={{height:8}}/>
     {sent
-      ?<Card accent><div style={{textAlign:"center",padding:"20px 0"}}><div style={{fontSize:32,color:C.accent}}>✓</div><div style={{fontFamily:"monospace",fontSize:13,color:C.accent,marginTop:8}}>{t("checkin_saved")}</div><div style={{fontSize:12,color:C.muted,marginTop:6}}>{t("checkin_ai_hint")}</div></div></Card>
+      ?<Card accent><div style={{textAlign:"center",padding:"20px 0"}}><div style={{fontSize:32,color:C.accent}}>✓</div><div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:13,color:C.accent,marginTop:8}}>{t("checkin_saved")}</div><div style={{fontSize:12,color:C.muted,marginTop:6}}>{t("checkin_ai_hint")}</div></div></Card>
       :<>
         <div style={{display:"grid",gridTemplateColumns:"1fr 1fr",gap:10,marginBottom:12}}>
           <Card>
-            <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("weight_kg")}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("weight_kg")}</div>
             <input type="number" step="0.1" value={form.weight} onChange={e=>setForm(p=>({...p,weight:e.target.value}))} placeholder="0.0" aria-label={t("weight_kg")}
-              style={{background:"none",border:"none",color:C.accent,fontSize:26,fontFamily:"monospace",fontWeight:700,width:"100%",outline:"none"}}/>
+              style={{background:"none",border:"none",color:C.accent,fontSize:26,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",outline:"none"}}/>
           </Card>
           <Card>
-            <div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginBottom:8}}>{t("sleep_hours")}</div>
+            <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:8}}>{t("sleep_hours")}</div>
             <input type="number" step="0.5" min="0" max="24" value={form.sleep_hours} onChange={e=>setForm(p=>({...p,sleep_hours:e.target.value}))} placeholder="7.5" aria-label={t("sleep_hours")}
-              style={{background:"none",border:"none",color:C.accent,fontSize:26,fontFamily:"monospace",fontWeight:700,width:"100%",outline:"none"}}/>
+              style={{background:"none",border:"none",color:C.accent,fontSize:26,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontWeight:700,width:"100%",outline:"none"}}/>
           </Card>
         </div>
         <div style={{display:"flex",flexDirection:"column",gap:10,marginBottom:16}}>
           {sliders.map(s=>(
             <Card key={s.key}>
               <div style={{display:"flex",justifyContent:"space-between",marginBottom:8}}>
-                <span style={{fontSize:12,color:C.muted,fontFamily:"monospace"}}>{s.label.toUpperCase()}</span>
+                <span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{s.label.toUpperCase()}</span>
                 <Mono size={14}>{form[s.key]}/5</Mono>
               </div>
               <div style={{display:"flex",gap:6,alignItems:"center"}}>
@@ -11809,7 +11899,7 @@ function LanguageScreen({tgId,user,onBack,onUserUpdated}){
     <BackBtn onBack={onBack}/><Kicker>{t("settings_title")}</Kicker><Hero>{t("language_section")}</Hero><div style={{height:16}}/>
     <div style={{display:"flex",flexDirection:"column",gap:10}}>
       {langs.map(l=><Card key={l.code} onClick={()=>setLang(l.code)} accent={cur===l.code}>
-        <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}><span style={{fontSize:16,color:C.text,fontWeight:cur===l.code?700:400}}>{l.label}</span>{cur===l.code&&<span style={{color:C.accent,fontFamily:"monospace",fontSize:12}}>{t("current_lang")}</span>}{saving===l.code&&<span style={{color:C.muted,fontFamily:"monospace",fontSize:11}}>...</span>}</div>
+        <div style={{display:"flex",justifyContent:"space-between",alignItems:"center"}}><span style={{fontSize:16,color:C.text,fontWeight:cur===l.code?700:400}}>{l.label}</span>{cur===l.code&&<span style={{color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12}}>{t("current_lang")}</span>}{saving===l.code&&<span style={{color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12}}>...</span>}</div>
       </Card>)}
     </div>
   </div>;
@@ -11839,12 +11929,12 @@ function SupportScreen({onBack,tgId}){
   }
   return <div style={{padding:"16px 16px 100px"}}>
     <BackBtn onBack={onBack}/><Kicker>{t("support_cat")}</Kicker><Hero>{t("support_title2")}</Hero><div style={{height:16}}/>
-    {sent?<Card accent><div style={{textAlign:"center",padding:"20px 0"}}><div style={{fontSize:32,color:C.accent}}>✓</div><div style={{fontFamily:"monospace",fontSize:13,color:C.accent,marginTop:8}}>{t("sent")}</div></div></Card>:<>
-      <Card style={{marginBottom:16}}><div style={{fontSize:12,color:C.muted,fontFamily:"monospace",marginBottom:10}}>{t("support_problem")}</div><textarea value={msg} maxLength={4000} onChange={e=>setMsg(e.target.value)} placeholder={t("support_placeholder")} rows={5} style={{width:"100%",background:"none",border:"none",color:C.text,fontSize:14,lineHeight:1.6,resize:"none",outline:"none",boxSizing:"border-box"}}/></Card>
+    {sent?<Card accent><div style={{textAlign:"center",padding:"20px 0"}}><div style={{fontSize:32,color:C.accent}}>✓</div><div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:13,color:C.accent,marginTop:8}}>{t("sent")}</div></div></Card>:<>
+      <Card style={{marginBottom:16}}><div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:10}}>{t("support_problem")}</div><textarea value={msg} maxLength={4000} onChange={e=>setMsg(e.target.value)} placeholder={t("support_placeholder")} rows={5} style={{width:"100%",background:"none",border:"none",color:C.text,fontSize:14,lineHeight:1.6,resize:"none",outline:"none",boxSizing:"border-box"}}/></Card>
       <Btn accent full onClick={send} disabled={saving||!msg.trim()}>
               {saving?t("sending"):t("send_btn")}
             </Btn>
-            {error&&<div style={{marginTop:10,fontSize:12,color:C.danger,fontFamily:"monospace",textAlign:"center"}}>{error}</div>}
+            {error&&<div style={{marginTop:10,fontSize:12,color:C.danger,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",textAlign:"center"}}>{error}</div>}
     </>}
   </div>;
 }
@@ -11862,7 +11952,7 @@ function GoalsScreen({tgId,onBack}){
     <Card style={{marginBottom:16}}><Kicker>{t("new_goal")}</Kicker><div style={{display:"flex",flexDirection:"column",gap:10,marginTop:8}}>
       <input value={form.description} onChange={e=>setForm(p=>({...p,description:e.target.value}))} placeholder={t("goal_desc")} style={{background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.text,fontSize:14,outline:"none"}}/>
       <div style={{display:"flex",gap:8}}>
-        <input type="number" value={form.target_value} onChange={e=>setForm(p=>({...p,target_value:e.target.value}))} placeholder={t("goal_target")} style={{flex:2,background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.accent,fontSize:14,fontFamily:"monospace",outline:"none"}}/>
+        <input type="number" value={form.target_value} onChange={e=>setForm(p=>({...p,target_value:e.target.value}))} placeholder={t("goal_target")} style={{flex:2,background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.accent,fontSize:14,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",outline:"none"}}/>
         <input value={form.unit} onChange={e=>setForm(p=>({...p,unit:e.target.value}))} placeholder={t("goal_unit")} style={{flex:1,background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.muted,fontSize:14,outline:"none"}}/>
       </div>
       <input type="date" value={form.deadline} onChange={e=>setForm(p=>({...p,deadline:e.target.value}))} aria-label={t("a11y_deadline")} style={{colorScheme:"dark",background:C.bg,border:`0.5px solid ${C.border}`,borderRadius:8,padding:"10px 12px",color:C.muted,fontSize:13,outline:"none"}}/>
@@ -11872,7 +11962,7 @@ function GoalsScreen({tgId,onBack}){
     {active.map(g=><Card key={g.id} style={{marginBottom:8}}>
       <div style={{display:"flex",justifyContent:"space-between",marginBottom:6}}><div style={{fontWeight:600,fontSize:14,color:C.text,flex:1}}>{g.description}</div><Mono size={12}>{g.pct}%</Mono></div>
       <div style={{marginBottom:6}}><ProgressBar pct={g.pct}/></div>
-      <div style={{display:"flex",justifyContent:"space-between"}}><span style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>{g.current_value}/{g.target_value} {g.unit}</span>{g.days_left!=null&&<span style={{fontSize:11,color:g.days_left<7?C.danger:C.muted,fontFamily:"monospace"}}>{g.days_left} {t("alt_days")}</span>}</div>
+      <div style={{display:"flex",justifyContent:"space-between"}}><span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{g.current_value}/{g.target_value} {g.unit}</span>{g.days_left!=null&&<span style={{fontSize:12,color:g.days_left<7?C.danger:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>{g.days_left} {t("alt_days")}</span>}</div>
     </Card>)}
     {done.length>0&&<><Kicker style={{marginTop:16}}>{t("goal_achieved")}</Kicker>{done.map(g=><Card key={g.id} style={{marginBottom:8,opacity:0.6}}><div style={{display:"flex",justifyContent:"space-between"}}><span style={{fontSize:14,color:C.success}}>✓ {g.description}</span><Mono size={12} color={C.success}>100%</Mono></div></Card>)}</>}
   </div>;
@@ -11887,14 +11977,14 @@ function RemindersScreen({tgId,onBack,onNav}){
     <BackBtn onBack={onBack}/><Kicker>{t("reminders_cat")}</Kicker><Hero>{t("reminders_title2")}</Hero><div style={{height:16}}/>
     <Card style={{marginBottom:16}}><div style={{fontSize:13,color:C.muted,lineHeight:1.6}}>{t("bot_reminds2")} <span style={{color:C.accent}}>{t("hour_1")}</span> {t("before_workout")}<br/>{t("plateau_schedule")}</div></Card>
     <Kicker>{t("upcoming_workouts")}</Kicker>
-    {data.reminders.length===0?<Card><div style={{textAlign:"center",padding:"16px 0"}}><div style={{color:C.muted,fontSize:14}}>{t("no_reminders")}</div><button onClick={()=>onNav("plan_workout")} style={{marginTop:10,background:"none",border:`0.5px solid ${C.accent}`,borderRadius:8,padding:"8px 16px",color:C.accent,fontSize:12,fontFamily:"monospace",cursor:"pointer"}}>{t("add_plan")}</button></div></Card>:
+    {data.reminders.length===0?<Card><div style={{textAlign:"center",padding:"16px 0"}}><div style={{color:C.muted,fontSize:14}}>{t("no_reminders")}</div><button onClick={()=>onNav("plan_workout")} style={{marginTop:10,background:"none",border:`0.5px solid ${C.accent}`,borderRadius:8,padding:"8px 16px",color:C.accent,fontSize:12,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",cursor:"pointer"}}>{t("add_plan")}</button></div></Card>:
     <div style={{display:"flex",flexDirection:"column",gap:8}}>{data.reminders.map((r,i)=><Card key={i} onClick={()=>r.id&&onNav&&onNav("planned_detail",{pwId:r.id})} style={{cursor:r.id?"pointer":"default"}}>
         <div style={{display:"flex",justifyContent:"space-between",alignItems:"flex-start"}}>
           <div>
             <div style={{fontWeight:600,fontSize:14,color:C.text,marginBottom:4}}>{r.title}</div>
-            <div style={{fontSize:12,color:C.accent,fontFamily:"monospace"}}>🔔 {fmt(r.dt)}</div>
+            <div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>🔔 {fmt(r.dt)}</div>
           </div>
-          {r.id&&<span style={{fontSize:11,color:C.muted,fontFamily:"monospace"}}>→</span>}
+          {r.id&&<span style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>→</span>}
         </div>
       </Card>)}</div>}
   </div>;
@@ -11924,10 +12014,10 @@ function LeaderboardScreen({tgId,onBack}){
 
     {/* Моя позиция */}
     {data.me&&<Card accent style={{marginBottom:16,textAlign:"center"}}>
-      <div style={{fontSize:11,color:C.muted,fontFamily:"monospace",marginBottom:4}}>{t("my_position")}</div>
+      <div style={{fontSize:12,color:C.muted,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:4}}>{t("my_position")}</div>
       <div style={{fontSize:32,fontWeight:700,color:C.accent}}>#{data.my_position}</div>
       <div style={{fontSize:13,color:C.text,marginTop:4}}>{data.me.name} · {data.me.pts} {t("pts_short")}</div>
-      <div style={{fontSize:11,color:C.muted,marginTop:2}}>{data.me.rank}</div>
+      <div style={{fontSize:12,color:C.muted,marginTop:2}}>{data.me.rank}</div>
     </Card>}
 
     {/* Топ лидеров */}
@@ -11941,20 +12031,20 @@ function LeaderboardScreen({tgId,onBack}){
             <div style={{width:32,textAlign:"center",flexShrink:0}}>
               {i<3
                 ?<span style={{fontSize:22}}>{medals[i]}</span>
-                :<span style={{fontFamily:"monospace",fontSize:14,color:C.muted}}>#{l.position}</span>
+                :<span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:14,color:C.muted}}>#{l.position}</span>
               }
             </div>
             <div style={{flex:1,minWidth:0}}>
               <div style={{fontWeight:600,fontSize:14,color:l.is_me?C.accent:C.text}}>
                 {l.name}{l.is_me?" "+t("lb_ty"):""}
               </div>
-              <div style={{fontSize:11,color:C.muted,marginTop:2}}>
+              <div style={{fontSize:12,color:C.muted,marginTop:2}}>
                 {l.rank}
               </div>
             </div>
             <div style={{textAlign:"right",flexShrink:0}}>
               <Mono size={16}>{l.pts}</Mono>
-              <div style={{fontSize:10,color:C.muted}}>{t("pts_short")}</div>
+              <div style={{fontSize:12,color:C.muted}}>{t("pts_short")}</div>
             </div>
           </div>
         </Card>
@@ -11986,7 +12076,7 @@ function AchievementsScreen({tgId,onBack}){
     <BackBtn onBack={onBack}/>
     <Kicker>{t("gamification_title2")}</Kicker>
     <Hero style={{marginBottom:8}}>{t("achievements_title2")}</Hero>
-    <div style={{fontFamily:"monospace",fontSize:12,color:C.muted,marginBottom:20}}>
+    <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted,marginBottom:20}}>
       {t("unlocked_label")} {data.unlocked_count} / {data.total}
     </div>
 
@@ -11994,7 +12084,7 @@ function AchievementsScreen({tgId,onBack}){
     <Card style={{marginBottom:16}}>
       <div style={{display:"flex",justifyContent:"space-between",marginBottom:8}}>
         <Kicker>{t("progress_title")}</Kicker>
-        <span style={{fontFamily:"monospace",fontSize:11,color:C.accent}}>
+        <span style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.accent}}>
           {Math.round(data.unlocked_count/data.total*100)}%
         </span>
       </div>
@@ -12008,7 +12098,7 @@ function AchievementsScreen({tgId,onBack}){
           <div style={{display:"flex",alignItems:"center",gap:12}}>
             <span style={{fontSize:32}}>{a.emoji}</span>
             <div>
-              <div style={{fontSize:11,color:C.accent,fontFamily:"monospace",marginBottom:2}}>{t("new_achievement")}</div>
+              <div style={{fontSize:12,color:C.accent,fontFamily:"inherit",fontVariantNumeric:"tabular-nums",marginBottom:2}}>{t("new_achievement")}</div>
               <div style={{fontWeight:700,fontSize:15,color:C.text}}>{tField(a,"name")||a.name}</div>
               <div style={{fontSize:12,color:C.muted,marginTop:2}}>{tField(a,"desc")||a.desc} · +{a.pts} {t("pts_short")}</div>
             </div>
@@ -12025,9 +12115,9 @@ function AchievementsScreen({tgId,onBack}){
           <Card key={i} style={{border:`0.5px solid ${C.accent}33`}}>
             <div style={{fontSize:28,marginBottom:6}}>{a.emoji}</div>
             <div style={{fontWeight:600,fontSize:13,color:C.text,marginBottom:3}}>{tField(a,"name")||a.name}</div>
-            <div style={{fontSize:11,color:C.muted,lineHeight:1.4,marginBottom:6}}>{tField(a,"desc")||a.desc}</div>
-            <div style={{fontFamily:"monospace",fontSize:11,color:C.accent}}>+{a.pts} {t("pts_short")}</div>
-            {a.unlocked_at&&<div style={{fontSize:10,color:C.muted,marginTop:4,fontFamily:"monospace"}}>
+            <div style={{fontSize:12,color:C.muted,lineHeight:1.4,marginBottom:6}}>{tField(a,"desc")||a.desc}</div>
+            <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.accent}}>+{a.pts} {t("pts_short")}</div>
+            {a.unlocked_at&&<div style={{fontSize:12,color:C.muted,marginTop:4,fontFamily:"inherit",fontVariantNumeric:"tabular-nums"}}>
               {new Date(a.unlocked_at).toLocaleDateString(dateLocale(),{day:"numeric",month:"short"})}
             </div>}
           </Card>
@@ -12043,8 +12133,8 @@ function AchievementsScreen({tgId,onBack}){
           <Card key={i} style={{opacity:0.5}}>
             <div style={{fontSize:28,marginBottom:6,filter:"grayscale(1)"}}>🔒</div>
             <div style={{fontWeight:600,fontSize:13,color:C.muted,marginBottom:3}}>{tField(a,"name")||a.name}</div>
-            <div style={{fontSize:11,color:C.muted,lineHeight:1.4,marginBottom:6}}>{tField(a,"desc")||a.desc}</div>
-            <div style={{fontFamily:"monospace",fontSize:11,color:C.muted}}>+{a.pts} {t("pts_short")}</div>
+            <div style={{fontSize:12,color:C.muted,lineHeight:1.4,marginBottom:6}}>{tField(a,"desc")||a.desc}</div>
+            <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,color:C.muted}}>+{a.pts} {t("pts_short")}</div>
           </Card>
         ))}
       </div>
@@ -12063,7 +12153,7 @@ function AchievementsScreen({tgId,onBack}){
 // (since = версия выкладки) и WN_VERSION = эта версия. Правки и исправления
 // ошибок слайдов не получают. Кто видел прошлую подборку, увидит только новые
 // слайды; новичок и «Сервисы» → «Что нового» — все.
-const WN_VERSION="2026-12-25";
+const WN_VERSION="2026-12-26";
 const wnKey=tgId=>`gymbot_wn_seen_${tgId||0}`;
 function wnLocalSeen(tgId){try{return localStorage.getItem(wnKey(tgId))||"";}catch{return "";}}
 function wnStoreSeen(tgId,v){try{localStorage.setItem(wnKey(tgId),v);}catch{}}
@@ -12103,6 +12193,10 @@ function whatsNewSlides(prem,hs){
     points:[t("wn_rep_1"),t("wn_rep_2"),t("wn_rep_3")],cta:t("wn_rep_b"),go:"my_workouts_detail",since:"2026-12-14"});
   s.push({key:"history_repeat",icon:"↻",title:t("wn_hrep_t"),text:t("wn_hrep_d"),
     points:[t("wn_hrep_1"),t("wn_hrep_2"),t("wn_hrep_3")],cta:t("wn_rep_b"),go:"workout_archive",since:"2026-12-25"});
+  s.push({key:"quick_food",icon:"💧",title:t("wn_qf_t"),text:t("wn_qf_d"),
+    points:[t("wn_qf_1"),t("wn_qf_2"),t("wn_qf_3")],cta:t("wn_qf_b"),go:"nutrition",since:"2026-12-26"});
+  s.push({key:"whole_week",icon:"📊",title:t("wn_ww_t"),text:t("wn_ww_d"),
+    points:[t("wn_ww_1"),t("wn_ww_2"),t("wn_ww_3")],cta:t("wn_ww_b"),go:"progress",since:"2026-12-26"});
   if(premOn&&!prem.active){
     const pk=prem.perks||{};
     const points=[];
@@ -12164,7 +12258,7 @@ function WhatsNew({tgId,newUser,seen=null,onClose,onGo}){
       padding:"calc(14px + max(var(--gb-top, 0px), env(safe-area-inset-top, 0px))) 20px calc(20px + var(--gb-bottom, 0px))",boxSizing:"border-box",outline:"none"}}>
     <style>{"@keyframes wnIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}"}</style>
     <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:12}}>
-      <div style={{fontFamily:"monospace",fontSize:11,letterSpacing:2,color:C.accent}}>{t(newUser?"wn_kicker_new":"wn_kicker")} · {idx+1}/{slides.length}</div>
+      <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2,color:C.accent}}>{t(newUser?"wn_kicker_new":"wn_kicker")} · {idx+1}/{slides.length}</div>
       {/* Новый слайд по «Далее»/свайпу — диктор зачитает его заголовок */}
       <span aria-live="polite" style={SR_ONLY}>{idx>0?`${idx+1}/${slides.length}. ${sl.title}`:""}</span>
       <button type="button" onClick={onClose} style={{background:"none",border:"none",color:C.muted,fontSize:13,cursor:"pointer",padding:"10px 0 10px 16px"}}>{t("wn_skip")}</button>
@@ -12187,6 +12281,38 @@ function WhatsNew({tgId,newUser,seen=null,onClose,onGo}){
     <Btn accent full onClick={()=>{if(sl.go==="home_screen"){addHome();onClose();}else onGo(sl.go,sl.params||{});}}>{sl.cta}</Btn>
     <Btn full onClick={()=>last?onClose():go(1)} style={{marginTop:10}}>{last?t("wn_done"):t("wn_next")}</Btn>
   </div>;
+}
+
+/** Движение выключено: «Уменьшить движение» в телефоне или слабый Android
+ *  (Telegram пишет класс устройства в конце User-Agent: «…; LOW)»). */
+function motionOff(){
+  try{return window.matchMedia("(prefers-reduced-motion: reduce)").matches||/;\s*LOW\)/.test(navigator.userAgent);}
+  catch{return false;}
+}
+/** Вглубь — экран подъезжает справа, назад — слева, между вкладками — мягкое
+ *  проявление без сдвига. Анимируем обёртку, а не key: экран не пересоздаётся,
+ *  лишних запросов нет. fill не ставим: оставшийся transform сломал бы
+ *  position:fixed у шторок и поля ввода внутри экрана. */
+function playScreenMove(el,kind){
+  if(!el?.animate||motionOff())return;
+  try{
+    el.getAnimations?.().forEach(a=>a.cancel());
+    const x=kind==="forward"?28:kind==="back"?-28:0;
+    el.animate(x?[{opacity:0,transform:`translateX(${x}px)`},{opacity:1,transform:"none"}]:[{opacity:0},{opacity:1}],
+      {duration:x?240:160,easing:"cubic-bezier(0.2, 0.8, 0.2, 1)"});
+  }catch{}
+}
+/** Ставит прокрутку. Данные экрана могут прийти позже, и страница ещё короткая —
+ *  ждём нужной высоты до 1,5 с, но бросаем, как только человек сам коснулся экрана. */
+function restoreScroll(y){
+  window.scrollTo(0,y);
+  if(!y||Math.abs(window.scrollY-y)<2)return;
+  let raf=0;const until=Date.now()+1500;
+  const stop=()=>{cancelAnimationFrame(raf);["touchstart","wheel"].forEach(e=>window.removeEventListener(e,stop));};
+  const tick=()=>{window.scrollTo(0,y);if(Math.abs(window.scrollY-y)<2||Date.now()>until)stop();else raf=requestAnimationFrame(tick);};
+  ["touchstart","wheel"].forEach(e=>window.addEventListener(e,stop,{passive:true}));
+  raf=requestAnimationFrame(tick);
+  return stop;
 }
 
 export default function App(){
@@ -12221,8 +12347,24 @@ export default function App(){
   const wnAsked=useRef(false);
   const deepLinked=useRef(startsWithDeepLink());
 
-  function push(tab,screen,params={}){const s={_g:true,tab,screen,params};window.history.pushState(s,"");setNav(s);}
-  function replace(tab,screen,params={}){const s={_g:true,tab,screen,params};window.history.replaceState(s,"");setNav(s);}
+  // Переход между экранами: вид движения и место прокрутки. Место уходящего
+  // экрана лежит в его записи истории, поэтому «Назад» возвращает туда же.
+  const stageRef=useRef(null);
+  const navMove=useRef(null);
+  function push(tab,screen,params={}){
+    const cur=window.history.state;
+    if(cur?._g)window.history.replaceState({...cur,y:window.scrollY},"");
+    navMove.current={kind:screen?"forward":"tab",y:0};
+    const s={_g:true,tab,screen,params};window.history.pushState(s,"");setNav(s);
+  }
+  function replace(tab,screen,params={}){navMove.current={kind:"tab",y:0};const s={_g:true,tab,screen,params};window.history.replaceState(s,"");setNav(s);}
+  useLayoutEffect(()=>{
+    const m=navMove.current;
+    if(!m)return;
+    navMove.current=null;
+    playScreenMove(stageRef.current,m.kind);
+    return restoreScroll(m.y);
+  },[nav]);
   // Номер последнего запроса профиля. Ответы приходят не по порядку: при
   // медленном старте человек успевает сменить язык, и запоздавший первый ответ
   // со старым языком перебил бы новый. Применяем только ответ на последний запрос.
@@ -12307,7 +12449,8 @@ export default function App(){
     swrSweep(tgId,LANG_STORE.current||"ru");
     loadUser();
     if(!window.history.state?._g)window.history.replaceState({_g:true,tab:"menu",screen:null,params:{}},"");
-    function onPop(e){const s=e.state;if(s&&s._g){setNav(s);if(s.tab==="menu"&&!s.screen)setMenuRefresh(r=>r+1);}else{const h={_g:true,tab:"menu",screen:null,params:{}};window.history.replaceState(h,"");setNav(h);}}
+    function onPop(e){const s=e.state;navMove.current={kind:"back",y:s?.y||0};if(s&&s._g){setNav(s);if(s.tab==="menu"&&!s.screen)setMenuRefresh(r=>r+1);}else{const h={_g:true,tab:"menu",screen:null,params:{}};window.history.replaceState(h,"");setNav(h);}}
+    try{window.history.scrollRestoration="manual";}catch{}
     window.addEventListener("popstate",onPop);
     return()=>window.removeEventListener("popstate",onPop);
   },[]);
@@ -12418,9 +12561,14 @@ export default function App(){
     }
   },[tab]);
 
-  function handleTabChange(t){push(t,null,{});if(t==="menu")setMenuRefresh(r=>r+1);}
+  function handleTabChange(t){
+    // Повторное касание открытой вкладки — плавно наверх, без новой записи в истории
+    if(t===tab&&!screen&&window.scrollY>0){window.scrollTo({top:0,behavior:motionOff()?"auto":"smooth"});return;}
+    push(t,null,{});if(t==="menu")setMenuRefresh(r=>r+1);}
   function handleNav(s,p={}){
     if(s==="my_workouts"){push("workout",null,{});return;}
+    if(s==="nutrition"){push("nutrition",null,{});return;}
+    if(s==="tab_catalog"){push("catalog",null,{});return;}
     if(s==="tab_ai"){push("ai",null,{});return;}
     if(s==="repeat_last"){
       if(!tgId)return;
@@ -12492,10 +12640,11 @@ export default function App(){
     if(screen==="rest_timer")return <StandaloneTimer onBack={goBack}/>;
     if(screen==="language")return <LanguageScreen tgId={tgId} user={user} onBack={goBack} onUserUpdated={(code)=>{loadUser();if(code)setLang(code);}}/>;
     if(screen==="support")return <SupportScreen onBack={goBack} tgId={tgId}/>;
-    if(screen==="whats_new")return <WhatsNew tgId={tgId} newUser={false} onClose={()=>{wnMarkSeen(tgId);goBack();}} onGo={(s,p)=>{wnMarkSeen(tgId);if(s==="workout_archive")replace("workout",null,{wtab:"history"});else replace("menu",s,p||{});}}/>;
+    if(screen==="whats_new")return <WhatsNew tgId={tgId} newUser={false} onClose={()=>{wnMarkSeen(tgId);goBack();}} onGo={(s,p)=>{wnMarkSeen(tgId);if(s==="workout_archive")replace("workout",null,{wtab:"history"});else if(s==="nutrition"||s==="progress")replace(s,null,{});else replace("menu",s,p||{});}}/>;
     if(tab==="menu")return <MenuScreen key={lang+"_"+menuRefresh} user={user} onNav={handleNav} activeWorkout={hasResumableActiveWorkout()}/>;
     if(tab==="workout")return <WorkoutHistoryScreen workouts={workouts} onNav={handleNav} tgId={tgId} refreshToken={plannedRefresh} initialTab={p.wtab||null}/>;
     if(tab==="progress")return <ProgressScreen stats={stats} tgId={tgId} onNav={handleNav}/>;
+    if(tab==="nutrition")return <NutritionScreen tgId={tgId} onNav={handleNav}/>;
     if(tab==="catalog")return <CatalogScreen exercises={exercises} muscleGroups={muscleGroups} onNav={handleNav}/>;
     if(tab==="ai")return <AIScreen user={user} tgId={tgId} onNav={handleNav} exercises={exercises}/>;
   }
@@ -12515,15 +12664,16 @@ export default function App(){
   return <div style={{background:C.bg,minHeight:"calc(100vh - var(--gb-top, 0px))",color:C.text,fontFamily:"-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif",position:"relative"}}>
     <div style={{
       position:"fixed",inset:0,zIndex:0,pointerEvents:"none",
-      backgroundImage:"url(/gymbot-miniapp/watermark.png)",
+      backgroundImage:tab==="ai"&&!screen?"url(/gymbot-miniapp/watermark.png)":"none",
       backgroundRepeat:"no-repeat",
       backgroundPosition:"center 30%",
       backgroundSize:"min(420px, 90vw)",
     }}/>
     <div style={{position:"relative",zIndex:1}}>
-      <main>
-        {render()}
-        {wn&&tab==="menu"&&!screen&&<WhatsNew tgId={tgId} newUser={wn.newUser} seen={wn.seen} onClose={closeWn} onGo={(s,p)=>{closeWn();if(s==="workout_archive")push("workout",null,{wtab:"history"});else push("menu",s,p||{});}}/>}
+      {/* clip: сдвиг экрана при переходе не расширяет страницу вбок */}
+      <main style={{overflowX:"clip"}}>
+        <div ref={stageRef} className="gb-stage">{render()}</div>
+        {wn&&tab==="menu"&&!screen&&<WhatsNew tgId={tgId} newUser={wn.newUser} seen={wn.seen} onClose={closeWn} onGo={(s,p)=>{closeWn();if(s==="workout_archive")push("workout",null,{wtab:"history"});else if(s==="nutrition"||s==="progress")push(s,null,{});else push("menu",s,p||{});}}/>}
       </main>
       <NavBar active={tab} onChange={handleTabChange}/>
     </div>

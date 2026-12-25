@@ -46,12 +46,12 @@ const PLAN_ARCHIVE = { planned: [], archive: [{ id: 501, title: "Всё тело
 const PLAN_501 = { id: 501, title: "Всё тело — возврат в зал", planned_datetime: "2026-10-03T05:00:00", status: "missed",
   exercises: [{ ...catalog[0], order: 1, ai_tip: "Лопатки сведены" }, { ...catalog[1], order: 2, ai_tip: null }] };
 const SCREENS = [
-  ["home", { tab: "menu", screen: null, net: N({ home: HOME, premium: PREMIUM }) }, p => p.getByText("Каталог", { exact: true }).waitFor()],
+  ["home", { tab: "menu", screen: null, net: N({ home: HOME, premium: PREMIUM }) }, p => p.getByText("Прогресс", { exact: true }).waitFor()],
   ["more", { tab: "menu", screen: "more", net: N({ premium: PREMIUM }) }, p => p.getByText("Правила использования").first().waitFor()],
-  ["workout_set", {}, p => p.getByText("ПОДХОД 2 / 4").waitFor()],
+  ["workout_set", {}, p => p.getByText("Подход 2 из 4").waitFor()],
   ["technique_sheet", {}, async p => { await p.getByRole("button", { name: /ТЕХНИКА ВЫПОЛНЕНИЯ/ }).click(); await p.getByRole("dialog").waitFor(); await p.getByText(/Контроль опускания/).waitFor(); }],
-  ["rest_timer", {}, async p => { await p.getByText("ПОДХОД 2 / 4").waitFor(); await tapSetDone(p); await p.getByText("ПОДХОД 3 / 4").waitFor(); }],
-  ["workout_finish", {}, async p => { await p.getByText("ПОДХОД 2 / 4").waitFor(); await p.getByRole("button", { name: "ЗАВЕРШИТЬ", exact: true }).first().click(); await p.getByText("ПОДЕЛИТЬСЯ").waitFor(); await p.waitForTimeout(800); }],
+  ["rest_timer", {}, async p => { await p.getByText("Подход 2 из 4").waitFor(); await tapSetDone(p); await p.getByText("Подход 3 из 4").waitFor(); }],
+  ["workout_finish", {}, async p => { await p.getByText("Подход 2 из 4").waitFor(); await p.getByRole("button", { name: "ЗАВЕРШИТЬ", exact: true }).first().click(); await p.getByText("ПОДЕЛИТЬСЯ").waitFor(); await p.waitForTimeout(800); }],
   ["workouts_tab", { tab: "workout", screen: null }, p => p.waitForTimeout(800)],
   ["workout_detail", { tab: "menu", screen: "workout_detail", params: { workoutId: 555 } }, p => p.getByText(/Жим штанги лёжа/).first().waitFor()],
   ["catalog", { tab: "catalog", screen: null }, p => p.getByText("Жим штанги лёжа").first().waitFor()],

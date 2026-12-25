@@ -37,6 +37,19 @@
       }
       #splash.hidden { opacity: 0; pointer-events: none; }
 
+      /* Плавность: отклик на нажатие, мягкое появление данных, шторки снизу.
+         Движение самих экранов — playScreenMove в App.jsx */
+      button { -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+        transition: transform 0.12s ease-out, background-color 0.2s, border-color 0.2s, color 0.2s, opacity 0.2s; }
+      button:active:not(:disabled) { transform: scale(0.97); }
+      @keyframes gb-fade { from { opacity: 0; } to { opacity: 1; } }
+      @keyframes gb-up { from { transform: translateY(40px); } to { transform: none; } }
+      .gb-stage > div > * { animation: gb-fade 0.18s ease-out; }
+      .gb-fade { animation: gb-fade 0.18s ease-out; }
+      .gb-sheet { animation: gb-up 0.26s cubic-bezier(0.2, 0.8, 0.2, 1); }
+      /* Надпись «загрузка» — только если ждать дольше 0,2 с: быстрый ответ не мигает */
+      .gb-stage .gb-late, .gb-late { animation: gb-fade 0.2s ease-out 0.2s backwards; }
+
       /* «Уменьшить движение» в настройках телефона: без анимаций и плавных переходов */
       @media (prefers-reduced-motion: reduce) {
         *, *::before, *::after {

@@ -16,12 +16,12 @@ const scenario = makeScenario(browser, results);
 
 for (const vp of VIEWPORTS) {
   await scenario("01_set_screen", vp, {}, async (page) => {
-    await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+    await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
     return { hasPhoto: await page.locator('button[aria-label^="ТЕХНИКА ВЫПОЛНЕНИЯ"] img').count(), lastTime: await page.getByText(/Прошлый раз · 2 дн\. назад/).count(), weightPrefill: await page.locator('input[type=number]').first().inputValue() };
   });
 }
 await scenario("01b_set_screen_scrolled", VIEWPORTS[0], {}, async (page) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await page.mouse.wheel(0, 600); await page.waitForTimeout(300);
 });
 await scenario("02_sheet", VIEWPORTS[1], {}, async (page, net) => {
@@ -44,10 +44,10 @@ await scenario("03_photo_missing", VIEWPORTS[1], { curIdx: 2 }, async (page) => 
   return { fallbackRow: await page.getByRole("button", { name: /ТЕХНИКА ВЫПОЛНЕНИЯ/ }).count(), brokenImg: await page.locator('img[src*="missing"]').count() };
 });
 await scenario("04_set_offline_queue", VIEWPORTS[1], { setFails: true }, async (page, net) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   const t0 = Date.now();
   await tapSetDone(page);
-  await page.getByText("ПОДХОД 3 / 4").waitFor({ timeout: 1500 });
+  await page.getByText("Подход 3 из 4").waitFor({ timeout: 1500 });
   const instantMs = Date.now() - t0;
   await page.getByText(/Ждут отправки: 1/).waitFor({ timeout: 6000 });
   const queued = await page.evaluate(() => JSON.parse(localStorage.getItem("gymbot_set_queue") || "[]").length);
@@ -64,9 +64,9 @@ await scenario("05_kz", VIEWPORTS[1], { lang: "kz" }, async (page) => {
 });
 
 await scenario("06_log_then_next", VIEWPORTS[1], {}, async (page) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await tapSetDone(page);
-  await page.getByText("ПОДХОД 3 / 4").waitFor({ timeout: 4000 });
+  await page.getByText("Подход 3 из 4").waitFor({ timeout: 4000 });
   await page.waitForTimeout(300);
   const inputs = page.locator('input[type=number]');
   const afterLog = [await inputs.nth(0).inputValue(), await inputs.nth(1).inputValue()];
@@ -78,7 +78,7 @@ await scenario("06_log_then_next", VIEWPORTS[1], {}, async (page) => {
 });
 
 await scenario("07_requests_per_workout", VIEWPORTS[1], {}, async (page, net) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await page.waitForTimeout(800);
   for (let k = 0; k < 2; k++) {
     await tapSetDone(page);
@@ -97,7 +97,7 @@ await scenario("07_requests_per_workout", VIEWPORTS[1], {}, async (page, net) =>
 
 await scenario("08_cancel_after_set", VIEWPORTS[1], {}, async (page, net) => {
   net.delaySet = 1500;
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await page.waitForTimeout(500);
   await tapSetDone(page);
   await page.waitForTimeout(150);
@@ -106,12 +106,12 @@ await scenario("08_cancel_after_set", VIEWPORTS[1], {}, async (page, net) => {
   return { order: net.order, sets: net.setBodies.length, ageMs: net.setBodies[0]?.age_ms };
 });
 await scenario("09_double_tap", VIEWPORTS[1], {}, async (page, net) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await page.waitForTimeout(500);
   // Второе касание доходит до приложения раньше, чем Telegram успел спрятать кнопку
   await tapSetDone(page); await page.waitForTimeout(150); await tapSetDone(page);
   await page.waitForTimeout(2000);
-  return { setsSent: net.setBodies.map(x => x.set_number), screenSet: await page.getByText(/ПОДХОД \d \/ 4/).innerText() };
+  return { setsSent: net.setBodies.map(x => x.set_number), screenSet: await page.getByText(/Подход \d из 4/).innerText() };
 });
 
 await scenario("10_home_instant_from_disk", VIEWPORTS[1], { tab: "menu", screen: null, swr: { [API + "/home/" + TG_ID]: HOME, [API + "/user/" + TG_ID]: { id: 1, telegram_id: TG_ID, first_name: "Игорь", profile_complete: true, lang: "ru", consents: { terms: true, basic: true }, ai_requests_today: 0 } }, net: { setMode: "ok", setBodies: [], counts: {}, homeDelay: 3000, home: HOME } }, async (page, net) => {
@@ -127,7 +127,7 @@ await scenario("11_home_no_disk_cache", VIEWPORTS[1], { tab: "menu", screen: nul
 await scenario("12_offline_start_keeps_cached_user", VIEWPORTS[1], { tab: "menu", screen: null, swr: { [API + "/home/" + TG_ID]: HOME, [API + "/user/" + TG_ID]: { id: 1, telegram_id: TG_ID, first_name: "Игорь", profile_complete: true, lang: "ru", consents: { terms: true, basic: true }, ai_requests_today: 0 } }, net: { setMode: "ok", setBodies: [], counts: {}, userFail: true, home: HOME } }, async (page, net) => {
   await page.waitForTimeout(1500);
   const disk = await page.evaluate(() => Object.keys(localStorage).filter(k => k.startsWith("gymbot_swr:")));
-  return { consentGate: await page.getByText(/СОГЛАС/i).count(), navBar: await page.getByText(/КАТАЛОГ/i).count(), disk };
+  return { consentGate: await page.getByText(/СОГЛАС/i).count(), navBar: await page.getByText("Питание",{exact:true}).count(), disk };
 });
 await scenario("13_health_not_on_disk", VIEWPORTS[1], { tab: "menu", screen: null, net: { setMode: "ok", setBodies: [], counts: {}, home: HOME } }, async (page, net) => {
   await page.waitForTimeout(1500);
@@ -205,14 +205,14 @@ await scenario("22_quota_keeps_technique", VIEWPORTS[1], { tab: "menu", screen: 
 await scenario("26_closed_elsewhere", VIEWPORTS[1], { net: { setMode: "ok", setBodies: [], counts: {}, activeNotFound: true } }, async (page, net) => {
   await page.getByText(/Прошлая тренировка уже завершена/).waitFor({ timeout: 5000 });
   const ls = await page.evaluate(() => { try { return JSON.parse(localStorage.getItem("gymbot_active_workout") || "null"); } catch { return "bad"; } });
-  return { notice: 1, localWorkoutId: ls ? ls.workoutId ?? null : null, setScreen: await page.getByText(/ПОДХОД \d \/ 4/).count(), statePuts: net.counts["PUT /workout/77/state"] || 0 };
+  return { notice: 1, localWorkoutId: ls ? ls.workoutId ?? null : null, setScreen: await page.getByText(/Подход \d из 4/).count(), statePuts: net.counts["PUT /workout/77/state"] || 0 };
 });
 await scenario("27_offline_first_start", VIEWPORTS[1], { tab: "menu", screen: null, net: { setMode: "ok", setBodies: [], counts: {}, userFail: true, home: HOME } }, async (page, net) => {
   await page.getByRole("button", { name: "ПОВТОРИТЬ" }).waitFor({ timeout: 5000 });
   const consent = await page.getByText(/СОГЛАСИЕ/).count();
   net.userFail = false;
   await page.getByRole("button", { name: "ПОВТОРИТЬ" }).click();
-  await page.getByText("Каталог", { exact: true }).waitFor({ timeout: 5000 });
+  await page.getByText("Питание", { exact: true }).waitFor({ timeout: 5000 });
   return { offlineShown: 1, consent, recovered: 1 };
 });
 for (const [name, limit] of [["28_food_quota_ok", false], ["29_food_limit_reached", true]]) {
@@ -256,7 +256,7 @@ await scenario("33_workout_detail_en", VIEWPORTS[1], { lang: "en", tab: "menu", 
 // Разбор тренера на экране завершения — потоком; если поток не завёлся — обычным запросом
 for (const [name, streamFail] of [["34_finish_review_stream", false], ["35_finish_review_fallback", true]]) {
   await scenario(name, VIEWPORTS[1], { net: { setMode: "ok", setBodies: [], counts: {}, streamFail } }, async (page, net) => {
-    await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+    await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
     await page.getByRole("button", { name: "ЗАВЕРШИТЬ", exact: true }).first().click();
     await page.getByText(streamFail ? "Запасной разбор тренировки." : "Хорошая работа: жим прибавил 2,5 кг.").waitFor({ timeout: 5000 });
     await page.waitForTimeout(400);
@@ -266,7 +266,7 @@ for (const [name, streamFail] of [["34_finish_review_stream", false], ["35_finis
 
 // Сервер сказал «пустая» — без разбора тренера, с пояснением
 await scenario("36_finish_empty_workout", VIEWPORTS[1], { net: { setMode: "ok", setBodies: [], counts: {}, finishEmpty: true } }, async (page, net) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await page.getByRole("button", { name: "ЗАВЕРШИТЬ", exact: true }).first().click();
   await page.getByText(/тренировка не засчитана/).waitFor({ timeout: 5000 });
   await page.waitForTimeout(400);
@@ -287,7 +287,7 @@ await scenario("38_premium_trial", VIEWPORTS[1], { tab: "menu", screen: "premium
   return { trials: (net.trials || []).length, trialBtn: await page.getByRole("button", { name: /попробовать/i }).count() };
 });
 await scenario("39_finish_share", VIEWPORTS[1], {}, async (page, net) => {
-  await page.getByText("ПОДХОД 2 / 4").waitFor({ timeout: 5000 });
+  await page.getByText("Подход 2 из 4").waitFor({ timeout: 5000 });
   await page.getByRole("button", { name: "ЗАВЕРШИТЬ", exact: true }).first().click();
   await page.getByText("ПОДЕЛИТЬСЯ").waitFor({ timeout: 5000 });
   await page.getByRole("button", { name: /в историю/i }).click();
@@ -433,15 +433,72 @@ await scenario("57_team_join_board", VIEWPORTS[1], { tab: "menu", screen: "socia
   return { joins: net.joins || [], owner: await page.getByText("владелец").count(), invite: await page.getByRole("button", { name: /Позвать в команду/ }).count() };
 });
 
+// ── Переходы: «Назад» возвращает на то же место, новый экран открывается сверху, движение экрана ──
+const MOVE_SPY = async (page) => page.addInitScript(() => {
+  window.__moves = [];
+  const orig = Element.prototype.animate;
+  Element.prototype.animate = function (kf, o) { if (this.classList?.contains("gb-stage")) window.__moves.push(kf[0].transform || "fade"); return orig.call(this, kf, o); };
+});
+const moveRun = async (page) => {
+  await page.waitForTimeout(600);
+  await page.evaluate(() => window.scrollTo(0, 300));
+  await page.waitForTimeout(100);
+  const from = await page.evaluate(() => Math.round(window.scrollY));
+  await page.getByText("Программы тренировок", { exact: true }).first().dispatchEvent("click");
+  await page.waitForTimeout(500);
+  const opened = await page.evaluate(() => window.scrollY);
+  await page.goBack();
+  await page.waitForTimeout(700);
+  const back = await page.evaluate(() => Math.round(window.scrollY));
+  await page.getByRole("navigation").getByRole("button", { name: "Питание" }).click();
+  await page.waitForTimeout(400);
+  return { from, opened, back, moves: await page.evaluate(() => window.__moves),
+           stuck: await page.evaluate(() => getComputedStyle(document.querySelector(".gb-stage")).transform) };
+};
+const MOVE_NET = () => ({ setMode: "ok", setBodies: [], counts: {}, premium: PREMIUM, programs: PROG_LIST });
+await scenario("100_moves_and_scroll", VIEWPORTS[0], { tab: "menu", screen: "more", before: MOVE_SPY, net: MOVE_NET() }, moveRun);
+await scenario("101_moves_reduced", VIEWPORTS[0], { tab: "menu", screen: "more", net: MOVE_NET(),
+  before: async (page) => { await page.emulateMedia({ reducedMotion: "reduce" }); await MOVE_SPY(page); } }, moveRun);
+
+// ── Быстрые записи: «Как вчера» и стакан воды с главной; неделя в «Прогрессе» ──
+const jsonRoute = (rt, b) => rt.fulfill({ status: 200, contentType: "application/json", headers: { "access-control-allow-origin": "*", "access-control-allow-headers": "*" }, body: JSON.stringify(b) });
+const foodRoutes = (sent, week) => async (page) => page.route(u => u.href.startsWith(API) && /\/nutrition\/|\/progress\/week\//.test(u.pathname), rt => {
+  const req = rt.request(), p = new URL(req.url()).pathname;
+  if (req.method() === "OPTIONS") return jsonRoute(rt, {});
+  if (req.method() === "POST") { sent.push([p.endsWith("/water") ? "water" : "food", req.postDataJSON()]); return jsonRoute(rt, { ok: true }); }
+  if (p.includes("/progress/week/")) return week ? jsonRoute(rt, week) : rt.fulfill({ status: 404, headers: { "access-control-allow-origin": "*" }, body: "{}" });
+  if (p.endsWith("/history")) return jsonRoute(rt, { logs: [{ id: 9, meal_type: "dinner", meal_name: "Куриный шашлык", kcal: 620, protein: 52, fat: 28, carb: 30 }], totals: {} });
+  return jsonRoute(rt, { tdee: 2500, target_kcal: 2500, water_norm_glasses: 8, today_logs: [{ id: 5, meal_type: "water", kcal: 4 }], today_totals: { kcal: 0, protein: 0, fat: 0, carb: 0 } });
+});
+const sentFood = [], sentWater = [];
+await scenario("102_same_as_yesterday", VIEWPORTS[0], { tab: "nutrition", screen: null, before: foodRoutes(sentFood) }, async (page) => {
+  await page.getByText("Как вчера").first().click();
+  await page.waitForTimeout(500);
+  return { sent: sentFood };
+});
+await scenario("103_home_water_tap", VIEWPORTS[0], { tab: "menu", screen: null, before: foodRoutes(sentWater), net: { setMode: "ok", setBodies: [], counts: {} } }, async (page) => {
+  await page.waitForTimeout(600);
+  const plus = page.locator("button[aria-label*='Вода'], button[aria-label*='стакан']").last();
+  await plus.click();
+  await page.waitForTimeout(500);
+  return { sent: sentWater };
+});
+const WEEK = { kcal_goal: 2500, water_goal: 8, days: [[2300, 6, true], [0, 0, false], [2100, 7, true]].map(([kcal, water, active]) => ({ kcal, water, active, future: false })).concat(Array(4).fill({ kcal: 0, water: 0, active: false, future: true })) };
+for (const [n, w] of [["104_progress_week", WEEK], ["105_progress_week_old_api", null]])
+  await scenario(n, VIEWPORTS[0], { tab: "progress", screen: null, before: foodRoutes([], w) }, async (page) => {
+    await page.waitForTimeout(800);
+    return { block: await page.getByText("Эта неделя", { exact: true }).count(), avg: await page.getByText("2200 ккал в среднем").count(), gym: await page.getByText("Тренажёрный зал", { exact: true }).count() };
+  });
+
 // ── «Что нового» ──
 await scenario("58_whats_new_tour", VIEWPORTS[1], { tab: "menu", screen: null, net: WN_NET() }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const first = await page.getByText("ЧТО НОВОГО · 1/11").count();
+  const first = await page.getByText("ЧТО НОВОГО · 1/13").count();
   const title1 = await page.locator("#wn-title").textContent();
   const levels = await page.getByText("от «Старт» до «Элита»", { exact: false }).count();
   const bb = await page.evaluate(() => window.Telegram.WebApp.BackButton.isVisible);
   const titles = [title1];
-  for (let k = 0; k < 10; k++) { await page.getByRole("button", { name: "ДАЛЕЕ" }).click(); await page.waitForTimeout(120); titles.push(await page.locator("#wn-title").textContent()); }
+  for (let k = 0; k < 12; k++) { await page.getByRole("button", { name: "ДАЛЕЕ" }).click(); await page.waitForTimeout(120); titles.push(await page.locator("#wn-title").textContent()); }
   const trialCta = await page.getByRole("button", { name: /Попробовать 7 дн\. бесплатно/i }).count();
   const perks = await page.getByText("До 30 вопросов AI-тренеру в день").count();
   await page.screenshot({ path: path.join(OUT, "58b_whats_new_premium.png") });
@@ -463,7 +520,7 @@ await scenario("59_whats_new_cta_opens_feature", VIEWPORTS[0], { tab: "menu", sc
 });
 await scenario("60_whats_new_swipe_and_back", VIEWPORTS[2], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-01-01", new_user: true } } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const kicker = await page.getByText("ПОЛЕЗНО ЗНАТЬ · 1/11").count();
+  const kicker = await page.getByText("ПОЛЕЗНО ЗНАТЬ · 1/13").count();
   const box = await page.getByRole("dialog").boundingBox();
   const swipe = async (from, to) => {
     await page.dispatchEvent('[role="dialog"]', "touchstart", { touches: [{ identifier: 1, clientX: from, clientY: 400 }], changedTouches: [{ identifier: 1, clientX: from, clientY: 400 }] });
@@ -471,14 +528,14 @@ await scenario("60_whats_new_swipe_and_back", VIEWPORTS[2], { tab: "menu", scree
     await page.waitForTimeout(150);
   };
   await swipe(box.width - 40, 60);
-  const afterLeft = await page.getByText("ПОЛЕЗНО ЗНАТЬ · 2/11").count();
+  const afterLeft = await page.getByText("ПОЛЕЗНО ЗНАТЬ · 2/13").count();
   await swipe(60, box.width - 40);
-  const afterRight = await page.getByText("ПОЛЕЗНО ЗНАТЬ · 1/11").count();
+  const afterRight = await page.getByText("ПОЛЕЗНО ЗНАТЬ · 1/13").count();
   await page.evaluate(() => window.Telegram.WebApp.BackButton._h.forEach(f => f()));
   await page.waitForTimeout(300);
   return { kicker, afterLeft, afterRight, dialogAfterBack: await page.getByRole("dialog").count(), posts: net.wnPosts || [] };
 });
-await scenario("61_whats_new_not_again", VIEWPORTS[1], { tab: "menu", screen: null, ls: { gymbot_wn_seen_123456789: "2026-12-25" }, net: WN_NET() }, async (page, net) => {
+await scenario("61_whats_new_not_again", VIEWPORTS[1], { tab: "menu", screen: null, ls: { gymbot_wn_seen_123456789: "2026-12-26" }, net: WN_NET() }, async (page, net) => {
   await page.waitForTimeout(800);
   return { gets: net.wnGets || 0, dialog: await page.getByRole("dialog").count() };
 });
@@ -489,7 +546,7 @@ await scenario("62_whats_new_not_over_deeplink", VIEWPORTS[1], { tab: "menu", sc
 await scenario("63_whats_new_from_more_uz", VIEWPORTS[0], { lang: "uz", tab: "menu", screen: "more", net: { ...WN_NET(), wn: { seen: "2099-01-01", new_user: false } } }, async (page, net) => {
   await page.getByText("Yangiliklar", { exact: true }).click();
   await page.getByRole("dialog").waitFor({ timeout: 4000 });
-  const kicker = await page.getByText("YANGILIKLAR · 1/11").count();
+  const kicker = await page.getByText("YANGILIKLAR · 1/13").count();
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth);
   await page.getByRole("button", { name: "MENING DARAJAM" }).click();
   await page.waitForTimeout(400);
@@ -499,7 +556,7 @@ await scenario("63_whats_new_from_more_uz", VIEWPORTS[0], { lang: "uz", tab: "me
 // ── «Что нового»: видел прошлую подборку — только новый слайд ──
 await scenario("64_whats_new_only_new", VIEWPORTS[1], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-10-25", new_user: false }, social: SOCIAL_NUDGE, feed: FEED } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const only = await page.getByText("ЧТО НОВОГО · 1/6").count();
+  const only = await page.getByText("ЧТО НОВОГО · 1/8").count();
   const title = await page.locator("#wn-title").textContent();
   await page.screenshot({ path: path.join(OUT, "64b_whats_new_nudge.png") });
   await page.getByRole("button", { name: "Открыть друзей" }).click();
@@ -544,7 +601,7 @@ await scenario("66_friend_nudge_errors", VIEWPORTS[1], { tab: "menu", screen: "s
 // ── «Что нового»: видел подборку с напоминаниями — только слайд настроек ──
 await scenario("67_whats_new_friends_settings", VIEWPORTS[0], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-10-25b", new_user: false }, social: SOCIAL_NUDGE, feed: FEED } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const only = await page.getByText("ЧТО НОВОГО · 1/5").count();
+  const only = await page.getByText("ЧТО НОВОГО · 1/7").count();
   const title = await page.locator("#wn-title").textContent();
   await page.screenshot({ path: path.join(OUT, "67b_whats_new_friends_settings_360x740.png") });
   await page.getByRole("button", { name: "Открыть настройки" }).click();
@@ -591,7 +648,7 @@ await scenario("70_team_hidden_member", VIEWPORTS[0], { tab: "menu", screen: "so
 // ── «Что нового»: достижения за друзей; кнопка открывает экран приглашения ──
 await scenario("72_whats_new_referral_achievements", VIEWPORTS[0], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-10-25c", new_user: false } } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const only = await page.getByText("ЧТО НОВОГО · 1/4").count();
+  const only = await page.getByText("ЧТО НОВОГО · 1/6").count();
   const title = await page.locator("#wn-title").textContent();
   await page.screenshot({ path: path.join(OUT, "72b_whats_new_referral_achievements_360x740.png") });
   await page.getByRole("button", { name: "Пригласить друга" }).click();
@@ -680,7 +737,7 @@ await scenario("76_progress_week_multi", VIEWPORTS[0], { tab: "progress", screen
 // ── «Что нового»: значок на главном экране — кнопка открывает окно Telegram ──
 await scenario("77_whats_new_home_screen", VIEWPORTS[0], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-10-25d", new_user: false } } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const only = await page.getByText("ЧТО НОВОГО · 1/3").count();
+  const only = await page.getByText("ЧТО НОВОГО · 1/5").count();
   const title = await page.locator("#wn-title").textContent();
   await page.screenshot({ path: path.join(OUT, "77b_whats_new_home_screen_360x740.png") });
   await page.getByRole("button", { name: "Добавить значок" }).click();
@@ -693,14 +750,14 @@ await scenario("78_whats_new_home_screen_already", VIEWPORTS[0], { tab: "menu", 
   before: async (page) => { await page.addInitScript(() => { window.__hsStatus = "added"; }); },
   net: { ...WN_NET(), wn: { seen: "2026-10-25d", new_user: false } } }, async (page, net) => {
   await page.waitForTimeout(1200);
-  return { dialog: await page.getByRole("dialog").count(), only: await page.getByText("ЧТО НОВОГО · 1/2").count(),
+  return { dialog: await page.getByRole("dialog").count(), only: await page.getByText("ЧТО НОВОГО · 1/4").count(),
            title: await page.locator("#wn-title").textContent().catch(() => null), hs: await page.getByText("GymBot на главном экране").count() };
 });
 await scenario("79_whats_new_desktop", VIEWPORTS[1], { tab: "menu", screen: null,
   before: async (page) => { await page.addInitScript(() => { window.__noHomeScreen = true; }); },
   net: { ...WN_NET(), wn: { seen: "2026-10-25d", new_user: false } } }, async (page, net) => {
   await page.waitForTimeout(1200);
-  return { dialog: await page.getByRole("dialog").count(), only: await page.getByText("ЧТО НОВОГО · 1/2").count(),
+  return { dialog: await page.getByRole("dialog").count(), only: await page.getByText("ЧТО НОВОГО · 1/4").count(),
            hs: await page.getByText("GymBot на главном экране").count() };
 });
 // «Сервисы»: пункт есть, пока значка нет; после добавления пропадает
@@ -746,7 +803,7 @@ await scenario("82_settings_home_screen_desktop", VIEWPORTS[1], { tab: "menu", s
 
 // ── iPhone: полный экран, контент ниже выреза и кнопок Telegram; Android — как было ──
 const FS_PROBE = async (page) => {
-  await page.getByText("Фото еды").first().waitFor({ timeout: 5000 });
+  await page.getByText("Записать спорт").first().waitFor({ timeout: 5000 });
   await page.waitForTimeout(200);
   return page.evaluate(() => ({
     calls: (window.__tgCalls || []).map(c => c[0]).filter(n => ["requestFullscreen", "disableVerticalSwipes", "setHeaderColor"].includes(n)),
@@ -823,7 +880,7 @@ await scenario("88_planned_repeat_error_uz", VIEWPORTS[0], { lang: "uz", tab: "m
 });
 await scenario("89_whats_new_repeat_slide", VIEWPORTS[1], { tab: "menu", screen: null, net: { ...WN_NET(), wn: { seen: "2026-11-08", new_user: false }, planned: PLAN_ARCHIVE, plannedDetail: { 501: PLAN_501 } } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const only = await page.getByText("ЧТО НОВОГО · 1/2").count();
+  const only = await page.getByText("ЧТО НОВОГО · 1/4").count();
   const title = await page.locator("#wn-title").textContent();
   await page.screenshot({ path: path.join(OUT, "89b_whats_new_repeat_390x844.png") });
   await page.getByRole("button", { name: "Открыть архив" }).click();
@@ -933,7 +990,7 @@ await scenario("95_history_repeat_schedule", VIEWPORTS[1], { tab: "workout", scr
 await scenario("96_whats_new_history_repeat", VIEWPORTS[1], { tab: "menu", screen: null, before: withArchive,
   net: { ...WN_NET(), wn: { seen: "2026-12-14", new_user: false } } }, async (page, net) => {
   await page.getByRole("dialog").waitFor({ timeout: 5000 });
-  const only = await page.getByText("ЧТО НОВОГО · 1/1").count();
+  const only = await page.getByText("ЧТО НОВОГО · 1/3").count();
   const title = await page.locator("#wn-title").textContent();
   await page.screenshot({ path: path.join(OUT, "96b_whats_new_history_repeat_390x844.png") });
   await page.getByRole("button", { name: "Открыть архив" }).click();
