@@ -1,4 +1,4 @@
-import { useState, useEffect, useLayoutEffect, useRef, Fragment } from "react";
+import { useState, useMemo, useEffect, useLayoutEffect, useRef, Fragment } from "react";
 
 const tg = window.Telegram?.WebApp;
 // Адрес API задаётся при сборке (VITE_API_URL) — для тестового контура.
@@ -4068,6 +4068,40 @@ const T = {
 };
 // ── Тексты обновления интерфейса ──
 for(const [k,v] of Object.entries({
+"yr_kicker":["ИТОГИ {y}", "YOUR {y}", "{y} YAKUNLARI", "{y} ЖЫЛ"],
+"yr_my":["{name}, ваш {y}", "{name}, your {y}", "{name}, sizning {y}", "{name}, сіздің {y}"],
+"yr_my0":["Ваш {y}", "Your {y}", "Sizning {y}", "Сіздің {y}"],
+"yr_days_d":["Столько дней в году вы были в зале или занимались спортом.", "That’s how many days you trained or played sport this year.", "Yil davomida shuncha kun zalda bo‘ldingiz yoki sport bilan shug‘ullandingiz.", "Жыл бойы осынша күн залда болдыңыз немесе спортпен айналыстыңыз."],
+"yr_food_hero_d":["Столько дней вы записывали, что ели.", "That’s how many days you logged your food.", "Shuncha kun nima yeganingizni yozdingiz.", "Осынша күн не жегеніңізді жаздыңыз."],
+"yr_water_hero_d":["Столько воды вы отметили за год.", "That’s how much water you logged this year.", "Yil davomida shuncha suv belgiladingiz.", "Жыл бойы осынша су белгіледіңіз."],
+"yr_streak":["Лучшая серия: {n} подряд", "Best streak: {n} in a row", "Eng uzun seriya: ketma-ket {n}", "Ең ұзақ серия: қатарынан {n}"],
+"yr_month_t":["Самый активный месяц: {m}", "Most active month: {m}", "Eng faol oy: {m}", "Ең белсенді ай: {m}"],
+"yr_month_d":["{n} за месяц. Вот как шёл весь год.", "{n} in one month. Here is your whole year.", "Bir oyda {n}. Butun yil mana shunday o‘tdi.", "Бір айда {n}. Бүкіл жыл осылай өтті."],
+"yr_gym_t":["Зал", "Gym", "Zal", "Зал"],
+"yr_volume":["поднято за год", "lifted this year", "yil davomida ko‘tarildi", "жыл бойы көтерілді"],
+"yr_growth":["Сильнее всего вырос результат", "Your biggest gain", "Eng ko‘p o‘sgan natija", "Ең көп өскен нәтиже"],
+"yr_sport_t":["Спорт", "Sport", "Sport", "Спорт"],
+"yr_fav":["Чаще всего", "Most often", "Ko‘pincha", "Көбіне"],
+"yr_habits_t":["Полезные привычки", "Good habits", "Foydali odatlar", "Пайдалы әдеттер"],
+"yr_gift_t":["Месяц Premium в\u00a0подарок", "A month of Premium, our gift", "Bir oylik Premium sovg‘a", "Бір ай Premium сыйлық"],
+"yr_gift_until":["Уже включён, действует до {d}.", "Already on, runs until {d}.", "Yoqilgan, {d} gacha amal qiladi.", "Қосулы, {d} дейін жарамды."],
+"yr_gift_1":["{n} вопросов AI-тренеру в день", "{n} AI coach questions a day", "Kuniga AI murabbiyga {n} ta savol", "Күніне AI жаттықтырушыға {n} сұрақ"],
+"yr_gift_2":["{n} фото еды в день", "{n} food photos a day", "Kuniga {n} ta ovqat surati", "Күніне {n} тамақ суреті"],
+"yr_gift_3":["Платить не нужно, сам не продлится", "Nothing to pay, it won’t renew by itself", "To‘lash shart emas, o‘zi uzaytirilmaydi", "Төлеудің қажеті жоқ, өздігінен ұзартылмайды"],
+"yr_forever":["Ваш Premium и дальше действует без срока.", "Your Premium stays on with no end date.", "Premium muddatsiz amal qilaveradi.", "Premium мерзімсіз жарамды болып қалады."],
+"yr_ny":["С Новым годом!", "Happy New Year!", "Yangi yil bilan!", "Жаңа жылмен!"],
+"yr_ny_d":["Хороший повод начать. Хватит одной записи в день.", "A good time to start. One entry a day is enough.", "Boshlash uchun yaxshi fursat. Kuniga bitta yozuv kifoya.", "Бастауға жақсы сәт. Күніне бір жазба жеткілікті."],
+"yr_ny_1":["Прогулка, падел или зал", "A walk, padel or the gym", "Sayr, padel yoki zal", "Серуен, падел немесе зал"],
+"yr_ny_2":["Фото обеда вместо подсчёта калорий", "A lunch photo instead of counting calories", "Kaloriya sanash o‘rniga tushlik surati", "Калория санаудың орнына түскі ас суреті"],
+"yr_ny_3":["Вопрос AI-тренеру", "A question to the AI coach", "AI murabbiyga savol", "AI жаттықтырушыға сұрақ"],
+"yr_t":["т", "t", "t", "т"],
+"yr_kg":["кг", "kg", "kg", "кг"],
+"wn_yr_d":["Ваш год в цифрах: что получилось и что выросло.", "Your year in numbers: what you did and what grew.", "Yilingiz raqamlarda: nima qildingiz va nima o‘sdi.", "Жылыңыз сандармен: не істедіңіз және не өсті."],
+"wn_yr_t":["Итоги {y} года", "Your {y} in review", "{y}-yil yakunlari", "{y} жыл қорытындысы"],
+"wn_yr_1":["Активные дни и лучший месяц", "Active days and your best month", "Faol kunlar va eng yaxshi oy", "Белсенді күндер мен ең жақсы ай"],
+"wn_yr_2":["Зал, спорт, еда и вода", "Gym, sport, food and water", "Zal, sport, ovqat va suv", "Зал, спорт, тамақ және су"],
+"wn_yr_3":["Только ваши записи, видите их только вы", "Only your own entries, visible only to you", "Faqat o‘z yozuvlaringiz, ularni faqat siz ko‘rasiz", "Тек өз жазбаларыңыз, оларды тек сіз көресіз"],
+"wn_yr_b":["Посмотреть итоги", "See my year", "Yakunlarni ko‘rish", "Қорытындыны көру"],
 "wn_qf_t":["Еда и вода быстрее","Food and water, faster","Ovqat va suv tezroq","Тамақ пен су жылдамырақ"],
 "wn_qf_d":["«Питание» теперь в нижнем меню, а частое записывается одним касанием.","Food is now in the bottom menu, and everyday entries take one tap.","«Ovqat» endi pastki menyuda, tez-tez yoziladiganlar bir bosishda yoziladi.","«Тамақ» енді төменгі мәзірде, жиі жазылатыны бір түртумен жазылады."],
 "wn_qf_1":["Стакан воды — кнопкой «+» на главной","A glass of water: the “+” button on Home","Bir stakan suv — Asosiydagi «+» tugmasi","Бір стақан су — Басты беттегі «+» түймесі"],
@@ -12163,7 +12197,7 @@ function AchievementsScreen({tgId,onBack}){
 // (since = версия выкладки) и WN_VERSION = эта версия. Правки и исправления
 // ошибок слайдов не получают. Кто видел прошлую подборку, увидит только новые
 // слайды; новичок и «Сервисы» → «Что нового» — все.
-const WN_VERSION="2026-12-25b";
+const WN_VERSION="2026-12-31";
 const wnKey=tgId=>`gymbot_wn_seen_${tgId||0}`;
 function wnLocalSeen(tgId){try{return localStorage.getItem(wnKey(tgId))||"";}catch{return "";}}
 function wnStoreSeen(tgId,v){try{localStorage.setItem(wnKey(tgId),v);}catch{}}
@@ -12176,7 +12210,7 @@ function startsWithDeepLink(){
   const sp=tg?.initDataUnsafe?.start_param||new URLSearchParams(window.location.search).get("startapp")||"";
   return /^(pw_|fr_|tm_)/.test(sp)||["premium","friends","terms","terms_premium","profile"].includes(sp);
 }
-function whatsNewSlides(prem,hs){
+function whatsNewSlides(prem,hs,year){
   const premOn=!!prem?.visible;
   const V1="2026-10-25";
   const s=[
@@ -12207,6 +12241,11 @@ function whatsNewSlides(prem,hs){
     points:[t("wn_qf_1"),t("wn_qf_2"),t("wn_qf_3")],cta:t("wn_qf_b"),go:"nutrition",since:"2026-12-25b"});
   s.push({key:"whole_week",icon:"📊",title:t("wn_ww_t"),text:t("wn_ww_d"),
     points:[t("wn_ww_1"),t("wn_ww_2"),t("wn_ww_3")],cta:t("wn_ww_b"),go:"progress",since:"2026-12-25b"});
+  // Итоги года — пока их отдаёт сервер (новогодние недели). При входе они открываются
+  // сами, поэтому во всплывающей подборке слайда нет: второй раз звать незачем
+  if(year?.available)
+    s.push({key:"year_review",icon:"🎄",title:t("wn_yr_t").replace("{y}",year.year),text:t("wn_yr_d"),
+      points:[t("wn_yr_1"),t("wn_yr_2"),t("wn_yr_3")],cta:t("wn_yr_b"),go:"year_review",since:"2026-12-31"});
   if(premOn&&!prem.active){
     const pk=prem.perks||{};
     const points=[];
@@ -12218,16 +12257,43 @@ function whatsNewSlides(prem,hs){
   }
   return s;
 }
-function WhatsNew({tgId,newUser,seen=null,onClose,onGo}){
+function WhatsNew({tgId,newUser,seen=null,popup=false,onClose,onGo}){
+  const year=useYearReview(popup?null:tgId);
   const [prem]=usePremium(tgId);
   const [hs,addHome]=useHomeScreen();
   // Видел прошлую подборку — только то, что появилось после неё
-  const all=whatsNewSlides(prem,hs);
+  const all=whatsNewSlides(prem,hs,year);
   const fresh=seen&&!newUser?all.filter(x=>x.since>seen):all;
   // Новое было только про то, что на этом телефоне недоступно (значок уже стоит,
   // компьютер) — не показываем старые слайды заново, просто отмечаем просмотр
   const nothingNew=!!seen&&!newUser&&!fresh.length&&hs!=="checking";
   const slides=fresh.length?fresh:all;
+  useEffect(()=>{if(nothingNew)onClose();},[nothingNew]);
+  // Пока Telegram не ответил, есть ли значок, — не мелькаем слайдом, который тут же исчезнет
+  if(nothingNew||(hs==="checking"&&seen&&!newUser))return null;
+  return <Pages slides={slides} kicker={t(newUser?"wn_kicker_new":"wn_kicker")} onClose={onClose}
+    render={sl=><>
+      <div aria-hidden="true" style={{width:84,height:84,borderRadius:24,display:"flex",alignItems:"center",justifyContent:"center",fontSize:42,marginBottom:24,
+        background:"rgba(200,255,0,0.08)",border:"0.5px solid rgba(200,255,0,0.35)",boxShadow:"0 0 48px rgba(200,255,0,0.12)"}}>{sl.icon}</div>
+      <Hero><span id="wn-title">{sl.title}</span></Hero>
+      <div style={{fontSize:15,color:C.text,opacity:0.85,lineHeight:1.55,marginTop:12}}>{sl.text}</div>
+      <PagePoints points={sl.points}/>
+    </>}
+    footer={(sl,last,next)=><>
+      <Btn accent full onClick={()=>{if(sl.go==="home_screen"){addHome();onClose();}else onGo(sl.go,sl.params||{});}}>{sl.cta}</Btn>
+      <Btn full onClick={next} style={{marginTop:10}}>{last?t("wn_done"):t("wn_next")}</Btn>
+    </>}/>;
+}
+function PagePoints({points}){
+  return <div style={{marginTop:20,display:"flex",flexDirection:"column",gap:10}}>
+    {points.map((p,k)=><div key={k} style={{display:"flex",gap:10,alignItems:"flex-start",fontSize:14,color:C.text,lineHeight:1.45}}>
+      <span aria-hidden="true" style={{color:C.accent,fontWeight:700,flexShrink:0}}>✓</span><span>{p}</span>
+    </div>)}
+  </div>;
+}
+/** Страницы поверх приложения: «Что нового» и «Итоги года». Листаются свайпом и
+ *  кнопкой, закрываются «Пропустить», Escape и системной «Назад» в Telegram. */
+function Pages({slides,kicker,render,footer,onClose}){
   const [i,setI]=useState(0);
   const idx=Math.min(i,slides.length-1);
   const sl=slides[idx];
@@ -12241,7 +12307,7 @@ function WhatsNew({tgId,newUser,seen=null,onClose,onGo}){
   useEffect(()=>{
     const prevOverflow=document.body.style.overflow;
     document.body.style.overflow="hidden";
-    // Системная «Назад» в Telegram закрывает подборку, а не приложение
+    // Системная «Назад» в Telegram закрывает страницы, а не приложение
     const bb=tg?.BackButton;
     let bbOk=false;
     try{bbOk=!!bb&&!!tg?.isVersionAtLeast?.("6.1");}catch{}
@@ -12252,15 +12318,12 @@ function WhatsNew({tgId,newUser,seen=null,onClose,onGo}){
       if(bbOk){try{bb.offClick(onBack);bb.hide();}catch{}}
     };
   },[]);
-  useEffect(()=>{if(nothingNew)closeRef.current();},[nothingNew]);
   function go(d){
     const n=idx+d;
     if(n<0||n>=slides.length)return;
     setI(n);
     try{tg?.HapticFeedback?.selectionChanged();}catch{}
   }
-  // Пока Telegram не ответил, есть ли значок, — не мелькаем слайдом, который тут же исчезнет
-  if(nothingNew||(hs==="checking"&&seen&&!newUser))return null;
   return <div ref={dlgRef} tabIndex={-1} role="dialog" aria-modal="true" aria-labelledby="wn-title"
     onTouchStart={e=>{touchX.current=e.touches[0].clientX;}}
     onTouchEnd={e=>{const x0=touchX.current;touchX.current=null;if(x0==null)return;const dx=e.changedTouches[0].clientX-x0;if(dx<-50)go(1);else if(dx>50)go(-1);}}
@@ -12268,29 +12331,156 @@ function WhatsNew({tgId,newUser,seen=null,onClose,onGo}){
       padding:"calc(14px + max(var(--gb-top, 0px), env(safe-area-inset-top, 0px))) 20px calc(20px + var(--gb-bottom, 0px))",boxSizing:"border-box",outline:"none"}}>
     <style>{"@keyframes wnIn{from{opacity:0;transform:translateX(18px)}to{opacity:1;transform:none}}"}</style>
     <div style={{display:"flex",alignItems:"center",justifyContent:"space-between",gap:12}}>
-      <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2,color:C.accent}}>{t(newUser?"wn_kicker_new":"wn_kicker")} · {idx+1}/{slides.length}</div>
+      <div style={{fontFamily:"inherit",fontVariantNumeric:"tabular-nums",fontSize:12,letterSpacing:2,color:C.accent}}>{kicker} · {idx+1}/{slides.length}</div>
       {/* Новый слайд по «Далее»/свайпу — диктор зачитает его заголовок */}
       <span aria-live="polite" style={SR_ONLY}>{idx>0?`${idx+1}/${slides.length}. ${sl.title}`:""}</span>
-      <button type="button" onClick={onClose} style={{background:"none",border:"none",color:C.muted,fontSize:13,cursor:"pointer",padding:"10px 0 10px 16px"}}>{t("wn_skip")}</button>
+      <button type="button" onClick={onClose} style={{background:"none",border:"none",color:C.muted,fontSize:13,cursor:"pointer",whiteSpace:"nowrap",padding:"10px 0 10px 16px"}}>{t("wn_skip")}</button>
     </div>
-    <div key={sl.key} style={{flex:1,display:"flex",flexDirection:"column",justifyContent:"center",padding:"20px 0 24px",animation:"wnIn .25s ease"}}>
-      <div aria-hidden="true" style={{width:84,height:84,borderRadius:24,display:"flex",alignItems:"center",justifyContent:"center",fontSize:42,marginBottom:24,
-        background:"rgba(200,255,0,0.08)",border:"0.5px solid rgba(200,255,0,0.35)",boxShadow:"0 0 48px rgba(200,255,0,0.12)"}}>{sl.icon}</div>
-      <Hero><span id="wn-title">{sl.title}</span></Hero>
-      <div style={{fontSize:15,color:C.text,opacity:0.85,lineHeight:1.55,marginTop:12}}>{sl.text}</div>
-      <div style={{marginTop:20,display:"flex",flexDirection:"column",gap:10}}>
-        {sl.points.map((p,k)=><div key={k} style={{display:"flex",gap:10,alignItems:"flex-start",fontSize:14,color:C.text,lineHeight:1.45}}>
-          <span aria-hidden="true" style={{color:C.accent,fontWeight:700,flexShrink:0}}>✓</span><span>{p}</span>
-        </div>)}
-      </div>
-    </div>
+    <div key={sl.key} style={{flex:1,display:"flex",flexDirection:"column",justifyContent:"center",padding:"20px 0 24px",animation:"wnIn .25s ease"}}>{render(sl)}</div>
     <div aria-hidden="true" style={{display:"flex",justifyContent:"center",gap:6,marginBottom:16}}>
       {slides.map((s,k)=><span key={s.key} onClick={()=>setI(k)} style={{width:k===idx?22:8,height:8,borderRadius:4,cursor:"pointer",
         background:k===idx?C.accent:C.border,transition:"width .2s"}}/>)}
     </div>
-    <Btn accent full onClick={()=>{if(sl.go==="home_screen"){addHome();onClose();}else onGo(sl.go,sl.params||{});}}>{sl.cta}</Btn>
-    <Btn full onClick={()=>last?onClose():go(1)} style={{marginTop:10}}>{last?t("wn_done"):t("wn_next")}</Btn>
+    {footer(sl,last,()=>last?onClose():go(1))}
   </div>;
+}
+
+// ── Итоги года ──────────────────────────────────────────────────────────────
+// Страницы при первом входе в новогодние недели; цифры и срок показа — сервер
+// (/api/year-review), те же, что в сообщении бота. Открыть заново — «Сервисы» →
+// «Что нового». Нулей не показываем: нет записей по теме — нет и страницы.
+let _yearCache={};
+const yrKey=tgId=>`gymbot_year_seen_${tgId||0}`;
+/** Сезон по часам телефона с запасом в день: вне его сервер не спрашиваем вовсе. */
+function yearSeason(){const d=new Date(),m=d.getMonth();return (m===11&&d.getDate()>=29)||m===0||(m===1&&d.getDate()===1);}
+function yearLocalSeen(tgId){try{return Date.now()-Number(localStorage.getItem(yrKey(tgId))||0)<60*86400000;}catch{return false;}}
+function fetchYearReview(tgId){
+  if(!tgId||!yearSeason())return Promise.resolve(null);
+  const k=tgId+"_"+LANG_STORE.current;
+  if(_yearCache[k])return Promise.resolve(_yearCache[k]);
+  return fetch(`${API}/year-review/${tgId}?lang=${LANG_STORE.current||"ru"}`).then(r=>r.ok?r.json():null)
+    .then(d=>{if(d)_yearCache[k]=d;return d;}).catch(()=>null);
+}
+function yearMarkSeen(tgId){
+  try{localStorage.setItem(yrKey(tgId),String(Date.now()));}catch{}
+  if(tgId)fetch(`${API}/year-review/${tgId}`,{method:"POST"}).catch(()=>{});
+}
+function useYearReview(tgId){
+  const [d,setD]=useState(null);
+  useEffect(()=>{let on=true;if(tgId)fetchYearReview(tgId).then(x=>{if(on&&x)setD(x);});return()=>{on=false;};},[tgId]);
+  return d;
+}
+const YR_WORDS={
+  days:{ru:["активный день","активных дня","активных дней"],en:["active day","active days"],uz:["faol kun"],kz:["белсенді күн"]},
+  day:{ru:["день","дня","дней"],en:["day","days"],uz:["kun"],kz:["күн"]},
+  workouts:{ru:["тренировка","тренировки","тренировок"],en:["workout","workouts"],uz:["mashg‘ulot"],kz:["жаттығу"]},
+  sport:{ru:["занятие","занятия","занятий"],en:["session","sessions"],uz:["mashg‘ulot"],kz:["сабақ"]},
+  food:{ru:["день с записью еды","дня с записью еды","дней с записью еды"],en:["day of food logs","days of food logs"],uz:["kun ovqat yozilgan"],kz:["күн тамақ жазылды"]},
+  water:{ru:["стакан воды","стакана воды","стаканов воды"],en:["glass of water","glasses of water"],uz:["stakan suv"],kz:["стақан су"]},
+  awards:{ru:["достижение","достижения","достижений"],en:["achievement","achievements"],uz:["yutuq"],kz:["жетістік"]},
+};
+function yrWord(kind,n){
+  const l=T[LANG_STORE.current]?LANG_STORE.current:"ru",w=YR_WORDS[kind][l];
+  if(l==="ru"){const a=n%10,b=n%100;return a===1&&b!==11?w[0]:a>=2&&a<=4&&(b<12||b>14)?w[1]:w[2];}
+  return l==="en"&&n!==1?w[1]:w[0];
+}
+const yrNum=(n,frac=0)=>{const l=LANG_STORE.current;const s=Number(n).toFixed(frac).replace(/\.0+$/,"");
+  const [a,b]=s.split(".");return a.replace(/\B(?=(\d{3})+$)/g,"\u00a0")+(b?(l==="en"?".":",")+b:"");};
+/** Месяц словом: у Chromium нет казахских и узбекских названий на части телефонов — свои. */
+const YR_MONTHS={
+  ru:["январь","февраль","март","апрель","май","июнь","июль","август","сентябрь","октябрь","ноябрь","декабрь"],
+  en:["January","February","March","April","May","June","July","August","September","October","November","December"],
+  uz:["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktabr","noyabr","dekabr"],
+  kz:["қаңтар","ақпан","наурыз","сәуір","мамыр","маусым","шілде","тамыз","қыркүйек","қазан","қараша","желтоқсан"]};
+const yrMonth=i=>(YR_MONTHS[LANG_STORE.current]||YR_MONTHS.ru)[i];
+/** Одна буква под столбиком: двенадцать сокращений на узком экране не помещаются. */
+const yrMonthLetter=i=>yrMonth(i).charAt(0).toUpperCase();
+/** Дата цифрами: словами часть телефонов пишет «2027 M01 30», а русское «г.» даёт две точки. */
+const yrDate=iso=>{const d=utcToLocal(iso);return d?[d.getDate(),d.getMonth()+1].map(x=>String(x).padStart(2,"0")).join(".")+"."+d.getFullYear():"";};
+function yearPages(d){
+  const y=d.year,p=[];
+  const my=d.name?t("yr_my").replace("{name}",d.name):t("yr_my0");
+  const streak=d.streak>=3?t("yr_streak").replace("{n}",`${yrNum(d.streak)} ${yrWord("day",d.streak)}`):null;
+  if(d.kind==="empty")
+    p.push({key:"start",title:t("yr_ny"),big:String(y+1),text:t("yr_ny_d"),points:[t("yr_ny_1"),t("yr_ny_2"),t("yr_ny_3")]});
+  else if(d.kind==="active")
+    p.push({key:"days",title:my.replace("{y}",y),big:yrNum(d.days),unit:yrWord("days",d.days),text:t("yr_days_d"),note:streak});
+  else{
+    const food=d.food_days>0;
+    p.push({key:"days",title:my.replace("{y}",y),big:yrNum(food?d.food_days:d.water),unit:yrWord(food?"food":"water",food?d.food_days:d.water),text:t(food?"yr_food_hero_d":"yr_water_hero_d")});
+  }
+  if((d.months||[]).filter(Boolean).length>=2){
+    const top=Math.max(...d.months);
+    p.push({key:"months",title:t("yr_month_t").replace("{m}",yrMonth(d.months.indexOf(top))),months:d.months,
+      text:t("yr_month_d").replace("{n}",`${yrNum(top)} ${yrWord("days",top)}`)});
+  }
+  if(d.workouts){
+    const tiles=[];
+    if(d.volume>=1000)tiles.push([`${yrNum(d.volume/1000,d.volume<100000?1:0)} ${t("yr_t")}`,t("yr_volume")]);
+    p.push({key:"gym",title:t("yr_gym_t"),big:yrNum(d.workouts),unit:yrWord("workouts",d.workouts),tiles,growth:d.growth});
+  }
+  if(d.sport)p.push({key:"sport",title:t("yr_sport_t"),big:yrNum(d.sport),unit:yrWord("sport",d.sport),
+    tiles:d.sport_name?[[d.sport_name,t("yr_fav")]]:[]});
+  const habits=[];
+  if(d.food_days&&d.kind==="active")habits.push([yrNum(d.food_days),yrWord("food",d.food_days)]);
+  if(d.water&&(d.kind==="active"||d.food_days))habits.push([yrNum(d.water),yrWord("water",d.water)]);
+  if(d.awards)habits.push([yrNum(d.awards),yrWord("awards",d.awards)]);
+  if(habits.length)p.push({key:"habits",title:t("yr_habits_t"),tiles:habits,tall:true});
+  if(d.gift)p.push({key:"gift",gift:d.gift,title:d.gift.until?t("yr_gift_t"):t("yr_ny")});
+  return p;
+}
+function YearReview({tgId,data,onClose}){
+  const [prem]=usePremium(tgId);
+  const pk=prem?.perks||{};
+  const slides=useMemo(()=>yearPages(data),[data]);
+  const small={fontSize:15,color:C.text,opacity:0.85,lineHeight:1.55,marginTop:12};
+  return <Pages slides={slides} kicker={t("yr_kicker").replace("{y}",data.year)} onClose={onClose}
+    render={sl=>{
+      const top=sl.months?Math.max(...sl.months):0;
+      return <>
+        {sl.gift&&<div aria-hidden="true" style={{width:84,height:84,borderRadius:24,display:"flex",alignItems:"center",justifyContent:"center",marginBottom:24,
+          color:C.accent,background:"rgba(200,255,0,0.08)",border:"0.5px solid rgba(200,255,0,0.35)"}}><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" strokeLinecap="round">{ICON_PATHS.gift}</svg></div>}
+        <Hero><span id="wn-title" style={{overflowWrap:"anywhere"}}>{sl.title}</span></Hero>
+        {sl.big&&<div style={{marginTop:20}}>
+          <div data-yr-big="" style={{fontSize:sl.big.length>4?88:128,lineHeight:0.95,fontWeight:800,letterSpacing:-4,color:C.accent,fontVariantNumeric:"tabular-nums"}}>{sl.big}</div>
+          {sl.unit&&<div style={{fontSize:22,fontWeight:700,color:C.text,marginTop:8}}>{sl.unit}</div>}
+        </div>}
+        {sl.months&&<div role="img" aria-label={sl.months.map((v,k)=>v?`${yrMonth(k)}: ${v}`:"").filter(Boolean).join(", ")}
+          style={{display:"grid",gridTemplateColumns:"repeat(12,minmax(0,1fr))",gap:5,alignItems:"end",marginTop:28}}>
+          {sl.months.map((v,k)=><div key={k} style={{textAlign:"center"}}>
+            <div style={{fontSize:12,lineHeight:"18px",color:v===top?C.text:C.muted,fontVariantNumeric:"tabular-nums"}}>{v||""}</div>
+            <div style={{height:v?Math.max(8,Math.round(170*v/top)):4,borderRadius:v?6:2,background:v===top?C.accent:v?"rgba(200,255,0,0.42)":C.border}}/>
+            <div style={{fontSize:12,lineHeight:"16px",marginTop:6,color:v===top?C.text:C.muted}}>{yrMonthLetter(k)}</div>
+          </div>)}
+        </div>}
+        {sl.text&&<div style={small}>{sl.text}</div>}
+        {sl.note&&<div style={{alignSelf:"flex-start",marginTop:16,padding:"10px 14px",borderRadius:10,background:C.card,border:`0.5px solid ${C.border}`,fontSize:14,color:C.text}}>{sl.note}</div>}
+        {sl.tiles?.length>0&&<div style={{display:"flex",flexDirection:"column",gap:10,marginTop:24}}>
+          {sl.tiles.map(([v,l],k)=><div key={k} style={{background:C.card,border:`0.5px solid ${C.border}`,borderRadius:14,padding:sl.tall?"18px 18px":"14px 18px"}}>
+            <div style={{fontSize:sl.tall?40:26,lineHeight:1.1,fontWeight:700,color:sl.tall?C.accent:C.text,fontVariantNumeric:"tabular-nums",overflowWrap:"anywhere"}}>{v}</div>
+            <div style={{fontSize:14,color:C.muted,marginTop:4}}>{l}</div>
+          </div>)}
+        </div>}
+        {sl.growth&&<div style={{background:C.card,border:"0.5px solid rgba(200,255,0,0.35)",borderRadius:14,padding:"14px 18px",marginTop:10}}>
+          <div style={{fontSize:14,color:C.muted}}>{t("yr_growth")}</div>
+          <div style={{fontSize:16,fontWeight:600,color:C.text,marginTop:6,lineHeight:1.35}}>{sl.growth.name}</div>
+          <div style={{fontSize:26,fontWeight:700,color:C.text,marginTop:4,fontVariantNumeric:"tabular-nums"}}>{yrNum(sl.growth.a,1)} → <span style={{color:C.accent}}>{yrNum(sl.growth.b,1)} {t("yr_kg")}</span></div>
+        </div>}
+        {sl.points&&<PagePoints points={sl.points}/>}
+        {sl.gift&&<>
+          <div style={small}>{sl.gift.until?t("yr_gift_until").replace("{d}",yrDate(sl.gift.until)):t("yr_forever")}</div>
+          {sl.gift.until&&<PagePoints points={[pk.ai_premium&&t("yr_gift_1").replace("{n}",pk.ai_premium),pk.food_premium&&t("yr_gift_2").replace("{n}",pk.food_premium),t("yr_gift_3")].filter(Boolean)}/>}
+          {sl.gift.until&&<div style={{fontSize:18,fontWeight:700,color:C.text,marginTop:28}}>{t("yr_ny")}</div>}
+        </>}
+      </>;
+    }}
+    footer={(sl,last,next)=><Btn accent full onClick={next}>{last?t("wn_done"):t("wn_next")}</Btn>}/>;
+}
+/** Итоги, открытые из «Что нового»: данные уже в памяти, иначе — запрос. */
+function YearReviewScreen({tgId,onClose}){
+  const [d,setD]=useState(null);
+  useEffect(()=>{let on=true;fetchYearReview(tgId).then(x=>{if(!on)return;if(x?.available)setD(x);else onClose();});return()=>{on=false;};},[tgId]);
+  return d?<YearReview tgId={tgId} data={d} onClose={onClose}/>:<Loader/>;
 }
 
 /** Движение выключено: «Уменьшить движение» в телефоне или слабый Android
@@ -12357,6 +12547,7 @@ export default function App(){
   const [wn,setWn]=useState(null);
   const wnAsked=useRef(false);
   const deepLinked=useRef(startsWithDeepLink());
+  const [year,setYear]=useState(null);   // итоги года: данные страниц, пока их показываем
 
   // Переход между экранами: вид движения и место прокрутки. Место уходящего
   // экрана лежит в его записи истории, поэтому «Назад» возвращает туда же.
@@ -12606,14 +12797,21 @@ export default function App(){
     if(wnAsked.current||!tgId||!user||user._not_found||user._error||!(user.consents?.terms&&user.consents?.basic))return;
     if(deepLinked.current)return;
     wnAsked.current=true;
+    // Сначала итоги года; в этот же вход подборкой уже не догоняем
+    (yearLocalSeen(tgId)?Promise.resolve(null):fetchYearReview(tgId)).then(y=>{
+      if(y?.available&&!y.seen)setYear(y);else askWhatsNew();
+    });
+  },[user?.telegram_id,user?._not_found,user?._error,user?.consents?.terms,user?.consents?.basic]);
+  function askWhatsNew(){
     if(wnLocalSeen(tgId)>=WN_VERSION)return;
     fetch(`${API}/whats-new/${tgId}`).then(r=>r.ok?r.json():null).then(d=>{
       if(!d)return;
       if(d.seen&&d.seen>=WN_VERSION){wnStoreSeen(tgId,d.seen);return;}
       setWn({newUser:!!d.new_user,seen:d.seen||null});
     }).catch(()=>{});
-  },[user?.telegram_id,user?._not_found,user?._error,user?.consents?.terms,user?.consents?.basic]);
+  }
   function closeWn(){wnMarkSeen(tgId);setWn(null);}
+  function closeYear(){yearMarkSeen(tgId);setYear(null);}
   const goBack=()=>window.history.back();
 
   function render(){
@@ -12651,6 +12849,7 @@ export default function App(){
     if(screen==="rest_timer")return <StandaloneTimer onBack={goBack}/>;
     if(screen==="language")return <LanguageScreen tgId={tgId} user={user} onBack={goBack} onUserUpdated={(code)=>{loadUser();if(code)setLang(code);}}/>;
     if(screen==="support")return <SupportScreen onBack={goBack} tgId={tgId}/>;
+    if(screen==="year_review")return <YearReviewScreen tgId={tgId} onClose={()=>{yearMarkSeen(tgId);goBack();}}/>;
     if(screen==="whats_new")return <WhatsNew tgId={tgId} newUser={false} onClose={()=>{wnMarkSeen(tgId);goBack();}} onGo={(s,p)=>{wnMarkSeen(tgId);if(s==="workout_archive")replace("workout",null,{wtab:"history"});else if(s==="nutrition"||s==="progress")replace(s,null,{});else replace("menu",s,p||{});}}/>;
     if(tab==="menu")return <MenuScreen key={lang+"_"+menuRefresh} user={user} onNav={handleNav} activeWorkout={hasResumableActiveWorkout()}/>;
     if(tab==="workout")return <WorkoutHistoryScreen workouts={workouts} onNav={handleNav} tgId={tgId} refreshToken={plannedRefresh} initialTab={p.wtab||null}/>;
@@ -12684,7 +12883,8 @@ export default function App(){
       {/* clip: сдвиг экрана при переходе не расширяет страницу вбок */}
       <main style={{overflowX:"clip"}}>
         <div ref={stageRef} className="gb-stage">{render()}</div>
-        {wn&&tab==="menu"&&!screen&&<WhatsNew tgId={tgId} newUser={wn.newUser} seen={wn.seen} onClose={closeWn} onGo={(s,p)=>{closeWn();if(s==="workout_archive")push("workout",null,{wtab:"history"});else if(s==="nutrition"||s==="progress")push(s,null,{});else push("menu",s,p||{});}}/>}
+        {year&&tab==="menu"&&!screen&&<YearReview tgId={tgId} data={year} onClose={closeYear}/>}
+        {wn&&tab==="menu"&&!screen&&<WhatsNew popup tgId={tgId} newUser={wn.newUser} seen={wn.seen} onClose={closeWn} onGo={(s,p)=>{closeWn();if(s==="workout_archive")push("workout",null,{wtab:"history"});else if(s==="nutrition"||s==="progress")push(s,null,{});else push("menu",s,p||{});}}/>}
       </main>
       <NavBar active={tab} onChange={handleTabChange}/>
     </div>

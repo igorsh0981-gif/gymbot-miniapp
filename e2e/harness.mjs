@@ -325,6 +325,11 @@ export async function setup(page, { lang = "ru", ls = null, setFails = false, cu
       }
       if (p.startsWith(`/programs/${TG_ID}/`)) return json(route, net.programDetail || {});
       if (p === `/strength/${TG_ID}`) return json(route, net.strength || { lifts: [], missing: [], keys: [], overall: null });
+      if (p === `/year-review/${TG_ID}`) {
+        if (req.method() === "POST") { net.yearPosts = (net.yearPosts || 0) + 1; return json(route, { ok: true }); }
+        net.yearGets = (net.yearGets || 0) + 1;
+        return json(route, net.year || { available: false });
+      }
       if (p === `/whats-new/${TG_ID}`) {
         if (req.method() === "POST") { (net.wnPosts = net.wnPosts || []).push(JSON.parse(req.postData() || "{}").version); return json(route, { ok: true }); }
         net.wnGets = (net.wnGets || 0) + 1;
@@ -416,6 +421,10 @@ export const FEED = { next_before: null, items: [
     records: [{ exercise: "Жим штанги лёжа", weight: 60, prev: 55 }], likes: 2, liked: false },
   { workout_id: 900, user_id: 1, is_me: true, name: "Игорь", date: "2026-10-23T08:00:00", duration_min: 0, volume: 0,
     exercises: ["Планка"], exercises_count: 1, sets: 3, records: [], likes: 0, liked: false } ] };
+export const YEAR = { available: true, seen: false, year: 2026, kind: "active", name: "Игорь", days: 96, workouts: 64, sport: 41, sport_name: "🎾 Падел",
+  volume: 182400, growth: { name: "Жим штанги лёжа", a: 60, b: 82.5 }, food_days: 73, water: 412, awards: 9, streak: 6,
+  months: [0, 0, 4, 7, 9, 6, 11, 8, 12, 18, 13, 8], gift: { days: 30, until: "2027-01-30T04:16:00" } };
+export const YEAR_EMPTY = { ...YEAR, kind: "empty", name: "", days: 0, workouts: 0, sport: 0, sport_name: null, volume: 0, growth: null, food_days: 0, water: 0, awards: 0, streak: 0, months: Array(12).fill(0) };
 export const WN_NET = () => ({ setMode: "ok", setBodies: [], counts: {}, home: HOME, premium: PREMIUM, wn: { seen: null, new_user: false } });
 export const SOCIAL_SETTINGS = { ...SOCIAL_NUDGE, nudges_allowed: true,
   friends: [...SOCIAL_NUDGE.friends, { id: 7, name: "Дана", week: 0, last_workout_at: null, idle_days: 9, inactive: true, can_nudge: false, nudges_off: true, nudged_at: null }] };

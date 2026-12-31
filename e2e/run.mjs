@@ -8,7 +8,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { CHECKS } from "./checks.mjs";
 import { ROOT, OUT, API, TG_ID, catalog, groups, tapSetDone, VIEWPORTS, makeScenario,
-         HOME, PREMIUM, STRENGTH, PROG_LIST, PROG_DETAIL, TEAM, SOCIAL, SOCIAL_NUDGE, FEED, WN_NET, SOCIAL_SETTINGS } from "./harness.mjs";
+         HOME, PREMIUM, STRENGTH, PROG_LIST, PROG_DETAIL, TEAM, SOCIAL, SOCIAL_NUDGE, FEED, WN_NET, SOCIAL_SETTINGS, YEAR, YEAR_EMPTY } from "./harness.mjs";
 
 const results = [];
 const browser = await chromium.launch({ executablePath: process.env.PW_CHROMIUM || undefined });
@@ -535,7 +535,7 @@ await scenario("60_whats_new_swipe_and_back", VIEWPORTS[2], { tab: "menu", scree
   await page.waitForTimeout(300);
   return { kicker, afterLeft, afterRight, dialogAfterBack: await page.getByRole("dialog").count(), posts: net.wnPosts || [] };
 });
-await scenario("61_whats_new_not_again", VIEWPORTS[1], { tab: "menu", screen: null, ls: { gymbot_wn_seen_123456789: "2026-12-25b" }, net: WN_NET() }, async (page, net) => {
+await scenario("61_whats_new_not_again", VIEWPORTS[1], { tab: "menu", screen: null, ls: { gymbot_wn_seen_123456789: "2026-12-31" }, net: WN_NET() }, async (page, net) => {
   await page.waitForTimeout(800);
   return { gets: net.wnGets || 0, dialog: await page.getByRole("dialog").count() };
 });
@@ -1011,6 +1011,48 @@ await scenario("96_whats_new_history_repeat", VIEWPORTS[1], { tab: "menu", scree
   await page.getByRole("button", { name: "Открыть архив" }).click();
   await page.getByRole("button", { name: "↻ Повторить: Жим штанги лёжа" }).waitFor({ timeout: 4000 });
   return { only, title, posts: net.wnPosts || [], dialog: await page.getByRole("dialog").count() };
+});
+
+// ── Итоги года: сами при входе, раньше подборки, один раз ──
+const NY = "2026-12-31T10:00:00+05:00";
+const yearTour = async (page, shot) => {
+  await page.locator("#wn-title").waitFor({ timeout: 5000 });
+  const titles = [], n = Number((await page.getByText(/ · 1\/\d+$/).first().textContent()).split("/")[1]);
+  let overflow = 0;
+  for (let k = 0; k < n; k++) {
+    await page.waitForTimeout(350);
+    titles.push(await page.locator("#wn-title").textContent());
+    overflow += await page.evaluate(() => { const d = document.querySelector('[role="dialog"]'); return d.scrollWidth > d.clientWidth ? 1 : 0; });
+    if (shot) await page.screenshot({ path: path.join(OUT, `${shot}_${k + 1}.png`) });
+    if (k < n - 1) await page.locator('[role="dialog"] button').last().click();
+  }
+  return { titles, overflow };
+};
+await scenario("97_year_review_tour", VIEWPORTS[1], { tab: "menu", screen: null, clock: NY, net: { ...WN_NET(), year: YEAR } }, async (page, net) => {
+  const r = await yearTour(page, "97_year");
+  await page.getByRole("button", { name: "ГОТОВО" }).click();
+  await page.waitForTimeout(400);
+  const dialog = await page.getByRole("dialog").count(), wnGets = net.wnGets || 0;
+  net.year = { ...YEAR, seen: true };
+  await page.reload(); await page.getByRole("dialog").waitFor({ timeout: 5000 });
+  return { ...r, dialog, wnGets, posts: net.yearPosts || 0, then: await page.getByText("ЧТО НОВОГО · 1/13").count(), gets: net.yearGets };
+});
+await scenario("98_year_review_empty", VIEWPORTS[0], { tab: "menu", screen: null, clock: NY, net: { ...WN_NET(), year: YEAR_EMPTY } }, async (page) => yearTour(page, "98_year"));
+for (const lang of ["en", "uz", "kz"])
+  await scenario("99_year_review_" + lang, VIEWPORTS[0], { lang, tab: "menu", screen: null, clock: NY, net: { ...WN_NET(), year: YEAR } }, async (page) => yearTour(page, "99_year_" + lang));
+await scenario("100_year_review_from_whats_new", VIEWPORTS[1], { tab: "menu", screen: "more", clock: NY, net: { ...WN_NET(), wn: { seen: "2099-01-01", new_user: false }, year: { ...YEAR, seen: true } } }, async (page, net) => {
+  await page.getByText("Что нового", { exact: true }).click();
+  await page.getByText("ЧТО НОВОГО · 1/14").waitFor({ timeout: 5000 });
+  while (!(await page.getByRole("button", { name: "Посмотреть итоги" }).count())) { await page.getByRole("button", { name: "ДАЛЕЕ" }).click(); await page.waitForTimeout(100); }
+  await page.getByRole("button", { name: "Посмотреть итоги" }).click();
+  await page.getByText("ИТОГИ 2026 · 1/6").waitFor({ timeout: 5000 });
+  await page.getByRole("button", { name: "Пропустить" }).click();
+  await page.waitForTimeout(500);
+  return { dialog: await page.getByRole("dialog").count(), posts: net.yearPosts || 0 };
+});
+await scenario("101_year_review_off_season", VIEWPORTS[1], { tab: "menu", screen: null, clock: "2027-02-03T10:00:00+05:00", ls: { gymbot_wn_seen_123456789: "2026-12-31" }, net: { ...WN_NET(), year: YEAR } }, async (page, net) => {
+  await page.waitForTimeout(800);
+  return { gets: net.yearGets || 0, dialog: await page.getByRole("dialog").count() };
 });
 
 await browser.close();
